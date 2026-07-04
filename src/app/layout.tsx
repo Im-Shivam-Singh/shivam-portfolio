@@ -4,6 +4,7 @@ import "./globals.css";
 import { Toaster } from "@/components/ui/toaster";
 import { Toaster as SonnerToaster } from "@/components/ui/sonner";
 import { SpotlightBg } from "@/components/portfolio/spotlight-bg";
+import { EnergyBeam } from "@/components/portfolio/energy-beam";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -57,6 +58,7 @@ export default function RootLayout({
         className={`${inter.variable} ${geistMono.variable} min-h-screen bg-background font-sans text-foreground antialiased`}
       >
         <SpotlightBg />
+        <EnergyBeam />
         {children}
         <Toaster />
         <SonnerToaster position="bottom-right" richColors />

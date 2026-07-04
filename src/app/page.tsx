@@ -8,7 +8,7 @@ import { Footer } from "@/components/portfolio/footer";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen flex-col">
+    <div className="relative z-10 flex min-h-screen flex-col">
       <Navbar />
       <main className="flex-1">
         <Hero />
