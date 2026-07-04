@@ -60,16 +60,16 @@ export function Hero() {
           transition={{ duration: 0.6, ease: "easeOut" }}
           className="relative mb-8"
         >
-          <div className="absolute -inset-3 rounded-full bg-primary/20 blur-2xl" />
-          <div className="animate-float relative grid h-32 w-32 place-items-center rounded-full border border-white/10 bg-gradient-to-br from-primary/30 via-card to-cyan-500/20 teal-glow sm:h-40 sm:w-40">
+          <div className="absolute -inset-3 rounded-full bg-white/15 blur-2xl" />
+          <div className="animate-float relative grid h-32 w-32 place-items-center rounded-full border border-white/15 bg-gradient-to-br from-white/25 via-card to-white/10 soft-glow sm:h-40 sm:w-40">
             {/* Monogram */}
-            <span className="bg-gradient-to-br from-white to-primary bg-clip-text font-mono text-5xl font-bold text-transparent sm:text-6xl">
+            <span className="bg-gradient-to-br from-white to-zinc-400 bg-clip-text font-mono text-5xl font-bold text-transparent sm:text-6xl">
               SS
             </span>
             {/* online dot */}
             <span className="absolute bottom-3 right-3 flex h-4 w-4">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
-              <span className="relative inline-flex h-4 w-4 rounded-full border-2 border-[#0a0a0a] bg-emerald-500" />
+              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-white opacity-75" />
+              <span className="relative inline-flex h-4 w-4 rounded-full border-2 border-black bg-white" />
             </span>
           </div>
         </motion.div>

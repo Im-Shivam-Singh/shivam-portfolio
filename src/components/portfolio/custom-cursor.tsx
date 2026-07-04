@@ -89,7 +89,7 @@ export function CustomCursor() {
           marginLeft: -size / 2,
           marginTop: -size / 2,
           background:
-            "radial-gradient(circle, rgba(45,212,191,0.55) 0%, rgba(6,182,212,0.18) 45%, transparent 70%)",
+            "radial-gradient(circle, rgba(255,255,255,0.5) 0%, rgba(255,255,255,0.14) 45%, transparent 70%)",
           mixBlendMode: "screen",
         }}
         animate={{ scale: down ? 0.8 : 1 }}

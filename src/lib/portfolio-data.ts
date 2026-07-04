@@ -83,7 +83,7 @@ export const projects: Project[] = [
     ],
     tags: ["React", "Node.js", "MongoDB", "Express"],
     features: ["Role-based approvals", "Real-time notifications", "Secure auth", "Audit trail"],
-    gradient: "from-emerald-500/20 via-teal-500/10 to-cyan-500/20",
+    gradient: "from-white/12 via-white/5 to-transparent",
     icon: "Wallet",
     liveUrl: "https://finpilot-demo.vercel.app",
     sourceUrl: "https://github.com/shivhere007/FinPilot",
@@ -103,7 +103,7 @@ export const projects: Project[] = [
     ],
     tags: ["JavaScript", "React", "Node.js", "Socket.io"],
     features: ["Real-time tracking", "Driver matching", "Live maps", "Ratings"],
-    gradient: "from-amber-500/20 via-orange-500/10 to-red-500/20",
+    gradient: "from-white/10 via-white/4 to-transparent",
     icon: "Car",
     featured: true,
   },
@@ -121,7 +121,7 @@ export const projects: Project[] = [
     ],
     tags: ["React", "Node.js", "MongoDB", "Cloudinary"],
     features: ["Seller dashboard", "Analytics", "Image management", "Payments"],
-    gradient: "from-fuchsia-500/20 via-purple-500/10 to-indigo-500/20",
+    gradient: "from-white/8 via-white/3 to-transparent",
     icon: "Store",
     featured: true,
   },
@@ -139,7 +139,7 @@ export const projects: Project[] = [
     ],
     tags: ["React", "Node.js", "PostgreSQL"],
     features: ["Curated question banks", "Streaks & leaderboards", "Progress tracking", "Explanations"],
-    gradient: "from-teal-500/20 via-cyan-500/10 to-sky-500/20",
+    gradient: "from-white/12 via-white/6 to-transparent",
     icon: "GraduationCap",
     featured: true,
   },
@@ -157,7 +157,7 @@ export const projects: Project[] = [
     ],
     tags: ["React", "Tailwind CSS", "Framer Motion"],
     features: ["Curated playlists", "Keyboard controls", "Now-playing UI", "Responsive"],
-    gradient: "from-rose-500/20 via-pink-500/10 to-purple-500/20",
+    gradient: "from-white/10 via-white/4 to-transparent",
     icon: "Music",
     featured: true,
   },
@@ -175,7 +175,7 @@ export const projects: Project[] = [
     ],
     tags: ["Python", "React", "AWS"],
     features: ["Image analysis", "Health scoring", "Recommendations", "Cloud storage"],
-    gradient: "from-lime-500/20 via-green-500/10 to-emerald-500/20",
+    gradient: "from-white/8 via-white/3 to-transparent",
     icon: "Leaf",
     featured: false,
   },
@@ -263,7 +263,7 @@ export const testimonials: Testimonial[] = [
     name: "Aarav Mehta",
     role: "Engineering Manager",
     company: "Tata Communications",
-    accent: "from-teal-500/20 to-cyan-500/20",
+    accent: "from-white/15 to-white/5",
   },
   {
     quote:
@@ -271,7 +271,7 @@ export const testimonials: Testimonial[] = [
     name: "Priya Nair",
     role: "Founder",
     company: "PicStore",
-    accent: "from-fuchsia-500/20 to-purple-500/20",
+    accent: "from-white/12 to-white/4",
   },
   {
     quote:
@@ -279,7 +279,7 @@ export const testimonials: Testimonial[] = [
     name: "Rohit Sharma",
     role: "Product Lead",
     company: "RideTech",
-    accent: "from-amber-500/20 to-orange-500/20",
+    accent: "from-white/10 to-white/3",
   },
   {
     quote:
@@ -287,7 +287,7 @@ export const testimonials: Testimonial[] = [
     name: "Sneha Reddy",
     role: "Senior Engineer",
     company: "DevQuizzes",
-    accent: "from-emerald-500/20 to-teal-500/20",
+    accent: "from-white/14 to-white/5",
   },
 ];
 

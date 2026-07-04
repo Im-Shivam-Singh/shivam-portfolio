@@ -53,7 +53,7 @@ export function ScrollProgress() {
       <motion.div
         aria-hidden
         style={{ scaleX }}
-        className="fixed inset-x-0 top-0 z-[60] h-0.5 origin-left bg-gradient-to-r from-primary via-cyan-400 to-primary"
+        className="fixed inset-x-0 top-0 z-[60] h-0.5 origin-left bg-gradient-to-r from-white/60 via-white to-white/60"
       />
 
       {/* Side dot rail (desktop) */}
@@ -73,8 +73,8 @@ export function ScrollProgress() {
               <span
                 className={`block rounded-full transition-all duration-300 ${
                   isActive
-                    ? "h-2.5 w-2.5 bg-primary shadow-[0_0_10px_rgba(45,212,191,0.8)]"
-                    : "h-2 w-2 bg-muted-foreground/40 group-hover:bg-primary/70"
+                    ? "h-2.5 w-2.5 bg-white shadow-[0_0_10px_rgba(255,255,255,0.8)]"
+                    : "h-2 w-2 bg-muted-foreground/40 group-hover:bg-white/70"
                 }`}
               />
               <span className="pointer-events-none absolute right-6 whitespace-nowrap rounded-md border border-white/10 bg-card/90 px-2 py-1 text-xs text-foreground opacity-0 backdrop-blur transition-opacity duration-200 group-hover:opacity-100">
