@@ -1,0 +1,1934 @@
+     1→# Developer Portfolios
+     2→
+     3→A list of developer portfolios for your inspiration
+     4→
+     5→Have you built a portfolio? Are you proud of it?! Open a [Pr](./CONTRIBUTING.md) to this repo and
+     6→
+     7→This repo was inspired by [Ali Spittel'S](https://twitter.com/ASpittel) tweet
+     8→
+     9→<a href="https://twitter.com/ASpittel/status/1171604728951779328">
+    10→        <img width="597" alt="Ali Spittel's inspiring tweet about developer portfolios" src="assets/ASpittel_tweet.png">
+    11→</a>
+    12→
+    13→This repo can serve as inspiration for your portfolio!
+    14→
+    15→[Developer Portfolios Website](https://6e87v.hatchboxapp.com)
+    16→
+    17→## Current Portfolio Count: 1807
+    18→
+    19→**Jump to:** [A](#a) | [B](#b) | [C](#c) | [D](#d) | [E](#e) | [F](#f) | [G](#g) | [H](#h) | [I](#i)
+    20→| [J](#j) | [K](#k) | [L](#l) | [M](#m) | [N](#n) | [O](#o) | [P](#p) | [Q](#q) | [R](#r) | [S](#s)
+    21→| [T](#t) | [U](#u) | [V](#v) | [W](#w) | [X](#x) | [Y](#y) | [Z](#z) |
+    22→[Random Portfolio](https://s111ew.github.io/random-button-redirector)
+    23→
+    24→---
+    25→
+    26→## A
+    27→- [Aaaabad Ahmed](https://sawad.framer.website) [Software Engineer]
+    28→- [Aaabaad Al Aziz](https://red1-for-hek.vercel.app) [Full Stack Engineer]
+    29→- [Aaabad Touk](https://aaabadcode.com) [AI Engineer]
+    30→- [Aabraham James](https://seera.framer.website)
+    31→- [Aabu Sayed](https://aabu-sayed-portfolio.vercel.app) [Software Engineer & Web Developer]
+    32→- [Aaditya Domle](https://aadi.is-a.dev) [Full Stack Developer]
+    33→- [Aahana Bobade](https://aahanabobade.com) [Software Developer]
+    34→- [Aakarsh Bibhaw](https://aakarsh-devhq.vercel.app) [CS Undergrad | Full Stack & AI Eng.]
+    35→- [Aakash Rajbanshi](https://aakashrajbanshi.com.np) [Flutter Developer]
+    36→- [Aakash Sharma](https://aakash-sharma.netlify.app)
+    37→- [Aakhand Tajmirul](https://www.tajmirul.site) [Frontend Engineer] - Animated
+    38→- [Aaleksa Janjic](https://akkila.dev) [Full Stack Developer]
+    39→- [Aanand Madhav](https://aanandmadhav.com) [Senior PM | UX]
+    40→- [Aarab Nishchal](https://aarab.vercel.app) [Engineering Student | Full Stack Developer]
+    41→- [Aarav Gupta](https://aarus2709.me)
+    42→- [Aaron Dunphy](https://aarondunphy.com)
+    43→- [Aaryanna Simonelli](https://ashleighsimonelli.co.uk)
+    44→- [Aashay Wase](https://aashay-dev-ed.develop.my.site.com/AashayWase/s) [Salesforce Developer]
+    45→- [Aashir Khan](https://portfolio-n4sn.vercel.app)
+    46→- [Aashish Jaini](https://aashishjaini.me) [Freelancer | AI & Full Stack Dev]
+    47→- [Aashutosh Rathi](https://aashutosh.dev)
+    48→- [Aathif Zahir](https://az-dev.vercel.app)
+    49→- [Aaweł Szostak](https://pawelszostak.vercel.app) [Full Stack Dev | Freelancer | AI & ML Student]
+    50→- [Aayush Bharti](https://aaabaa-aayush.vercel.app) [Developer | Freelancer | Problem Solver]
+    51→- [Aayush Mishra](https://aayush-mishra.xyz) [Front-End Developer]
+    52→- [Aayush Raj](https://ayushcmd.me) [Full Stack Developer | Problem Solver | AI & ML | React & Node.js Developer]
+    53→- [Aayush Sood](https://www.aayushsood.com)
+    54→- [Abbas Raza](https://abbasraza.dev) [Software Engineer | Freelancer | AI & Blockchain Enthusiast]
+    55→- [Abdalla Elradi](https://aelradi.engineer) [AI Automation Engineer]
+    56→- [Abdalwahed Aldaghir](https://awrs.me/en)[Software Engineer | Flutter Developer | Mobile Developer]
+    57→- [Abdelaziz El Arassi](http://aelarassi.com)
+    58→- [Abdenassar Amimi](https://abdenassar-portfolio-4smfcqph6-abdenassaramimi99-gmailcom.vercel.app)
+    59→- [Abdul Basit](https://abdulbasit-005.vercel.app) [Full Stack Web Developer | MERN Stack | AI Automation (n8n)]
+    60→- [Abdul Jaber](https://aj7.is-a.dev)
+    61→- [Abdul Mannan](https://mannan.io) [Senior Front-end Engineer]
+    62→- [Abdul Momin](https://abdulmomin.dev) [Software Engineer | Full Stack Engineer]
+    63→- [Abdul Quddus](https://quddus.is-a.dev) [Typescript Developer]
+    64→- [Abdul Rahman](https://abdulrahman.id)
+    65→- [Abdul Rauf](https://armujahid.me)
+    66→- [Abdul Rehman Waseem](https://abdulrehmanwaseem.me) [Full Stack Developer | 3D Web Specialist]
+    67→- [Abdul Samad](https://samadd.vercel.app) [Software Developer]
+    68→- [Abdul Wahab Khan](https://wahab-khan.github.io/Abdul-Wahab-Khan) [Mobile Developer]
+    69→- [Abdullah Ahmed](https://abdallaahmed.icu) [Full Stack Developer]
+    70→- [Abdullah Al Monir](https://abdullahalmonir.com) [Full Stack Developer]
+    71→- [Abdullah Ayoola](https://ayooladev.vercel.app)
+    72→- [Abdullah Bozdağ](https://abdullahbozdag.com) [Full Stack Developer]
+    73→- [Abdullah Iqbal](https://abdullah-portfolio-dev.vercel.app) [Full Stack Developer]
+    74→- [Abdullah James](https://portfolio-website-abdullah-jamess.vercel.app) [Ai | Full Stack Developer]
+    75→- [Abdullah Waheed](https://abdullahw-portfolio.vercel.app) [Front-End Developer]
+    76→- [Abdullah Warraich](https://abdullah-warraich-ch.vercel.app)
+    77→- [Abdur Rahman](https://itsmeabdur.in) [Full Stack developer]
+    78→- [Abdusamad Malikov](https://www.abdusamad.uz)
+    79→- [Abhay Rana](https://abhayrana.com) [Full Stack Developer]
+    80→- [Abhijeet Bhale](https://abhijeetbhale.github.io/Portfolio) [Software Engineer]
+    81→- [Abhijeet Singh Parihar](https://abhijeet-singh-parihar-portfolio.vercel.app) [Software Engineer]
+    82→- [Abhijit Mondal](https://abhijitmondal.info) [Full Stack Web Developer | React, Next.js, Python]
+    83→- [Abhinandhan Devadiga](https://abhicodestudio.com)
+    84→- [Abhinav Galodha](https://www.galodha.com)
+    85→- [Abhinav Jaiswal](https://iabhinav.me) [Software Engineer]
+    86→- [Abhinav Jaiswal](https://terminal.iabhinav.me) [Terminal Portfolio]
+    87→- [Abhinav Kumar](https://my-portfolio-flax-kappa.vercel.app)
+    88→- [Abhinay Thakur](https://abhinaythakur.com)
+    89→- [Abhisek Panda](https://abhisekpanda072.vercel.app) [Front-End Developer | MERN Stack Developer | Freelancer]
+    90→- [Abhishek Agrawal](https://abhish0.github.io/My-Portfolio/) [Full Stack Developer]
+    91→- [Abhishek Anand](https://abhishekdev-portfolio.vercel.app) [Software Engineer | Full Stack Developer]
+    92→- [Abhishek Bhardwaj](https://www.imabhishek.site)
+    93→- [Abhishek Ganvir](https://abhishekganvir.vercel.app) [Full Stack Developer]
+    94→- [Abhishek Ghimire](https://www.abhishekg.com.np) [Software Engineer]
+    95→- [Abhishek Kandel](https://abhishekkandel.com.np)
+    96→- [Abhishek Panchal](https://skillstackpanchal.vercel.app)
+    97→- [Abhishek Panthee](https://abhishekpanthee.com.np)
+    98→- [Abhishek Sah](https://www.abhisheksah.dev) [Software Engineer]
+    99→- [Abhishek Singh](https://www.abhishekworks.com) [Full Stack Developer]
+   100→- [Abinash Sharma](https://abinash-sharma.pages.dev) [Software Developer | MCA | Cloud | AI]
+   101→- [Abraham Bankole](https://abrahambankole.dev)[Software Engineer | Full Stack Web Developer]
+   102→- [Abu Suhaib](https://ceo.pronexus.in) [Leading Startup Founder]
+   103→- [Abubakr Mufutau-Oseni](https://abubakrmo.com)
+   104→- [Achyut Katiyar](https://www.achyutkatiyar.com) [Full Stack Developer| UI/UX Desginer]
+   105→- [Adam Alston](https://www.adamalston.com)
+   106→- [Adam Williams](https://adjwilli.github.io)
+   107→- [Adarsh Kumar](https://portfolio-e7gt.onrender.com) [Full Stack Developer | Software Developer]
+   108→- [Adarsh Singh](https://adarshsinghh.vercel.app) [Software Engineer]
+   109→- [Adebanjo Stephen](https://myportfoliome.vercel.app) [Sofware Engineer]
+   110→- [Adham Dannaway](https://www.adhamdannaway.com) [Ux/Ui Designer & Frontend Developer]
+   111→- [Adina Hawaldar](https://www.adinaa.me) [Web Designer & Developer]
+   112→- [Adithya Krishnan](https://www.adithyakrishnan.com)
+   113→- [Aditi Arya](https://aditiarya.netlify.app) [Software Engineer]
+   114→- [Aditya Chaudhary](https://aditya-portfolio-dusky.vercel.app)
+   115→- [Aditya Chauhan](https://aditya-chauhan.vercel.app) [Full Stack Developer]
+   116→- [Aditya Domle](https://adittya.site) [Software Developer | Freelancer]
+   117→- [Aditya Dubey](https://adityacodes.in)
+   118→- [Aditya Dutt Pandey](https://www.adpandey.com) [Founder | Backend Engineer | System Architect]
+   119→- [Aditya Kumar Gupta](https://aditya30051993.github.io/my-portfolio) [Doctor & Developer]
+   120→- [Aditya Kumar Srivastava](https://adityasri.in) [Full Stack Developer (Mern & Java Springboot Developer)]
+   121→- [Aditya Kumar](https://www.adityakr.com)
+   122→- [Aditya Medhe](https://aditya.medhe.in)
+   123→- [Aditya Pillai](https://aditya-pillai.vercel.app) [Computer Science Undergraduate | SWE Intern]
+   124→- [Aditya Poojary](https://adityapoojary.dev) [Software Developer]
+   125→- [Aditya Punmiya](https://adityapunmiya.com) [Software Engineer]
+   126→- [Aditya Rahmad](https://adxxya30.vercel.app) [Software Developer]
+   127→- [Aditya Raj Srivastava](https://portfolio-lilac-eight-33.vercel.app) [Full Stack Developer]
+   128→- [Aditya Seth](https://adityaseth.in) [Software Developer & DevOps Architect]
+   129→- [Aditya Thakur](https://adityathakur.me) [Software Engineer | Full Stack Engineer]
+   130→- [Aditya Vikram Singh](https://www.adityavsingh.com)
+   131→- [Aditya](https://aditya-a-portfolio.vercel.app) [Full Stack Developer | Software Developer]
+   132→- [Adityakumar Sinha](https://aditya113141.github.io)
+   133→- [Adrian Hansen](https://adrian-hansen-dev.github.io/portfolio/) [Software Developer]
+   134→- [Advait Nair](https://advaitnair.org) [Full Stack Engineer]
+   135→- [Adwitya](https://adwityac.netlify.app)
+   136→- [Afam Olie](https://afamolie.com) [Full Stack Developer]
+   137→- [Afaq Awan](https://afaq35202.github.io) [Mobile App Developer]1
+   138→- [Afjal Ansari](https://md-afjal-ansari.onrender.com) [Mern-Stack Developer]
+   139→- [Aftab Alam](https://datasciencefolio.streamlit.app) [An Open-Source, Customizable Portfolio Template For Ai/Ml/Dl Developers And Data Scientists]
+   140→- [Aggelos Ladas](https://aggelosladas.com) [Spring Boot Backend | Android Developer]
+   141→- [Agney Menon](https://agney.dev)
+   142→- [Agrawal Pratham](https://agrawalpratham.in)
+   143→- [Ahamed Kabeer](https://aktech27.github.io) [Mern Full Stack Developer]
+   144→- [Aharon Zilberman](https://ahronsilv.dev) [Full Stack & React Native Engineer | Mobile Infrastructure, Native Integrations & AI-assisted Delivery]
+   145→- [Ahmad Almory](https://ahmedalmory.github.io/portfolio)
+   146→- [Ahmad Awais](https://ahmadawais.com)
+   147→- [Ahmad Faraz](https://theahmadfaraz.com) [Full Stack Developer]
+   148→- [Ahmed Abdelhafiez](https://nevo.is-a.dev) [Front-End Web Developer]
+   149→- [Ahmed Allali](https://portfolio-ahmed-allalis-projects.vercel.app) [Front-End Developer | ahallali.duckdns.org]
+   150→- [Ahmed Tokyo](https://ahmedtokyo.com) [Senior Software Engineer | Ai]
+   151→- [Ahmet Eren Odacı](https://ahmete.ren)
+   152→- [Aishani Pachauri](https://aishanipach.netlify.app)
+   153→- [Aitezaz Sikandar](https://aitezazdev.vercel.app) [Full Stack Developer]
+   154→- [Ajay Kannan](https://ajaykannan.netlify.app)
+   155→- [Ajay Pawar](https://ajay-pawar.vercel.app) [Full Stack Developer]
+   156→- [Ajink Gupta](https://ajinkgupta.vercel.app)
+   157→- [Ajvad Laseen](https://ajvadlaseen.com) [Full Stack Developer]
+   158→- [Akash Balasubhramanyam](https://akashblsbrmnm.github.io) [C Developer]
+   159→- [Akash Kumar](https://portfolio-site-git-main-akash-kumar5s-projects.vercel.app) [Quant Developer | Full Stack]
+   160→- [Akash Rajpurohit](https://akashrajpurohit.com)
+   161→- [Akash Samanta](https://akashcraft.ca) [Full Stack Developer]
+   162→- [Akashkumar Jadav](https://akashjadav.com) [Founder & Senior Full Stack Engineer]
+   163→- [Akhileswar Kamale](https://akhileswar6.github.io/Portfolio/) [Full Stack Developer]
+   164→- [Akhshy Ganesh](https://akhshyganesh.github.io) [Full Stack Developer | Solution Architect]
+   165→- [Akira Yoshiro](https://gungho0619.vercel.app) [Full Stack Developer Web | Blockchain]
+   166→- [Akli Massinissa Sadek](https://sadoukas.com) [Full Stack Developer | Freelance Services]
+   167→- [Akshat Gupta](https://www.akshatvg.com)
+   168→- [Akshat Kotpalliwar Alias Integeralex](https://realtalkportfolio.vercel.app) [Full Stack Developer | Old School Portfolio]
+   169→- [Akshay Abraham](https://akshayabraham.vercel.app?utm_source=github&utm_medium=readme&utm_campaign=dev_portfolios") [Aspiring Physicist | Backend & Research-Oriented Developer| Frontend For Hobby]
+   170→- [Akshay Santhoshkumar](https://akshaysanthoshkumar.vercel.app) [Full Stack 3D Software Developer]
+   171→- [Akshay](https://devakshay.vercel.app)
+   172→- [Al Amin](https://alamin-portfolio-site.vercel.app) [Full Stack Developer]
+   173→- [Alan Hamlett](https://ahamlett.com) [Founder & Ceo @Wakatime]
+   174→- [Alan Khalili](https://www.alan-khalili.com)
+   175→- [Alejandro Gomez](https://alejandro-gomez.vercel.app)
+   176→- [Alejandro Sobko](http://alejandrosobko.com)
+   177→- [Aleksandar Pajić](https://www.aleksandarpajic.co) [Software Developer & Designer]
+   178→- [Aleksei Ross](https://ross.aleksei.digital/98?ref=emmabostian) [Tech Lead & Sr. Software Engineer]
+   179→- [Alestor Aldous](http://alestor123.github.io)
+   180→- [Alex Michailidis](https://alexandros.tech)
+   181→- [Alexandre Fernandes](https://alexandrefernandes.dev) [Software Engineer | AI/ML & Full Stack]
+   182→- [Alexandre Trotel](https://www.alexandretrotel.org)
+   183→- [Alexey Golub](http://tyrrrz.me)
+   184→- [Alexis De Jesus](https://www.aalexis.fr) [Full Stack Developer]
+   185→- [Alfred Dagenais](https://alfreddagenais.com)
+   186→- [Ali Ahtisham](https://aliahtisham.pro) [Professional Web Developer]
+   187→- [Ali Mohsin](https://www.ali-ch.dev) [Architect Of Ai-Driven Systems | Machine Learning, Security, And Full Stack Engineering]
+   188→- [Ali Saleem](https://alisaleem252.com) [Web Developer & Web Programmer]
+   189→- [Allan Im](https://allanim.com) [Software Engineer]
+   190→- [Allan Muturi](https://allanmuturi.vercel.app)
+   191→- [Almaz Bisenbaev](https://almazb.vercel.app) [Web Developer]
+   192→- [Aloys Dillar](https://trolologuy.github.io)
+   193→- [Althruist](https://althruist.fyi) [Game Developer]
+   194→- [Alucard](https://dg.aluc.me) [Full Stack Engineer | AI, Founder]
+   195→- [Alvalens](https://www.alvalens.my.id)
+   196→- [Aman Anku](http://amananku26.github.io)
+   197→- [Aman Bam](https://my-portfolio-d7jf.vercel.app) [Full Stack Developer]
+   198→- [Aman Kumar](https://amankumar.ai) [Product | Ai Engineer]
+   199→- [Aman Mittal](http://amanhimself.dev)
+   200→- [Aman Rai](https://obliviousaman.netlify.app) [Frontend Developer | Vue.js, GSAP Animations, Bilingual English/Japanese Web Apps]
+   201→- [Aman Rawat](https://amanrwt.com) [AI-Native Software Engineer | Frontend Developer]
+   202→- [Aman Shrivastava](https://aman04.netlify.app)
+   203→- [Ameer Muavia Shah](https://maveeshah.github.io/projects.html) [Frappe | Erpnext | Python]
+   204→- [Ameya Ramteke](https://ameyajarvis.qzz.io) [AI & DS Student]
+   205→- [Amine Rebbouh](https://main.dodjas56cfa3.amplifyapp.com)
+   206→- [Amir Akbulut](https://amirdev.nl)
+   207→- [Amirali Rashidi](https://amiralirashidi.github.io) [Front-End Developer]
+   208→- [Amit Kumar Raj](https://amitkumarraj.vercel.app) [Full Stack Developer | MERN]
+   209→- [Amit Sah](https://amit-sah.com.np) [Ios Developer | Backend Engineer (Node.Js, Llms) | Cloud Computing]
+   210→- [Amresh Prasad Sinha](https://amreshsinha.vercel.app)
+   211→- [Amruth Pillai](https://amruthpillai.com)
+   212→- [Ana Sá Oliveira](https://ana.is-a.dev)
+   213→- [Anadi Sharma](https://asharma.tech) [Software Engineer | Cse'25 Iit Jodhpur]
+   214→- [Anamuddin Ahmad](https://github.com/AnamuddinAhmad/Portfolio_1) [Software Engineer & Freelancer]
+   215→- [Anand Thakkar](https://www.anandthakkar.com) [Software Developer & Tech Creator]
+   216→- [Anandhu Sajan](https://anandhusajan.com) [Full Stack Developer | Cybersecurity & Network Forensics Specialist | UI/UX | NextJs • React Native • WordPress • Creative Designer]
+   217→- [Ananya Biswas](https://dub.sh/ananyabiswas)
+   218→- [Anas Boubechra](https://cschad.com)
+   219→- [Anav Chand](https://www.anav.dev) [Software Engineering Student | DevOps & AI Enthusiast.]
+   220→- [Anay Paraswani](https://anayparaswani.dev)
+   221→- [Andrea Ojeda](https://www.andreaoz.com)
+   222→- [Andrej Sharapov](https://sharapov.dev)
+   223→- [Andres Alcaraz](https://andres-alcaraz.netlify.app)
+   224→- [Andrew Smith](https://andrew.codes)
+   225→- [Andrew Woods](https://andrewwoods.net)
+   226→- [Andrey Perestoronin](https://prs2rnn.github.io) [Python Backend Developer]
+   227→- [Andrianaivo Blaise Ismael](https://andrianaivo-ismael.vercel.app/admin)
+   228→- [Andrii Ponomarienko](https://andriiponomarenko.vercel.app) [Frontend Developer | React, Vue, Typescript]
+   229→- [Andrii Zontov](https://lwjerri.dev)
+   230→- [André De Faria](https://andredfaria.github.io)
+   231→- [André Souza](https://an3dree.dev) [Backend Developer]
+   232→- [Andy Bell](https://andy-bell.design)
+   233→- [Andy Wong](https://www.andy-hk.com) [Full Stack Developer | Mobile App Developer]
+   234→- [Aneeth Kumaar](https://akwastaken.github.io) [Graphic Designer | Programmer]
+   235→- [Angkon Kar](https://angkonkar.netlify.app) [‍Frontend Engineer | 👨🏽‍💻 Computer Engineering Student]
+   236→- [Anh Duong](https://dhlananh-dev-portfolio.vercel.app) [‍Frontend Developer]
+   237→- [Anh Nguyen](https://anhnq15.github.io) [Software Engineer]
+   238→- [Anik Ahammed Khan](https://anikahammedkhan.com)
+   239→- [Aniket Joshi](https://aniketj.dev) [Software Architect]
+   240→- [Aniket Kudale](https://aniket.co)
+   241→- [Anil Khatri](https://imkaka.github.io)
+   242→- [Anil Peter](https://anilpeter.vercel.app) [[‍Frontend Developer]
+   243→- [Anirban Banerjee](https://anirban-portfolio-delta.vercel.app) [Data Architect | Data & AI Engineer]
+   244→- [Anish Biswas](https://anish7.me) [Full Stack Dev]
+   245→- [Anish Navalgund](https://anishknavalgund.vercel.app) [AI, Robotics and Automation]
+   246→- [Ankit Dey](https://dub.sh/ankitdey)
+   247→- [Ankit Jha](https://ankitjha.vercel.app) [MERN stack developer]
+   248→- [Ankit Mohanty](https://ankitmohanty.vercel.app) [Software Developer]
+   249→- [Ankit Raj](https://neokit.app) [Full Stack Developer | Web & App | DevOps]
+   250→- [Ankit Roy](https://ankit-roy.netlify.app) [Software | Backend | Bot Developer and AI Automation]
+   251→- [Ankur Bag](https://www.ankurbag.tech) [Full Stack Dev with GenAI]
+   252→- [Ankush Minda](http://ankushminda.com)
+   253→- [Ankush Rathour](https://ankushrathour.com) [Software Engineer | Full Stack Specialist]
+   254→- [Anshul Chauhan](https://anshulchauhan.dev) [Full Stack Developer | Ios-Style Portfolio]
+   255→- [Anshul Dev](https://github.com/AnshulGora/portfolio_template_v1) [Software Developer | Web Solutions]
+   256→- [Anshul Gora](https://anshulwork.netlify.app)
+   257→- [Anshul Raman](https://www.anshulraman.com)
+   258→- [Anshuman Jha](https://anshuman-jha.vercel.app)
+   259→- [Anthony MAHEFASOA](https://thony32.tech)
+   260→- [Anthony Odumodu](https://antonodu.netlify.app)
+   261→- [Antoine Dangleterre](https://antoinedangleterre.com)
+   262→- [Anton Bojko](https://mrtoxas.github.io/cv/portfolio)
+   263→- [Anton Manaev](https://antonmanaev.name) [AI | Full Stack Developer | Designer]
+   264→- [Antonio Ferreiro](https://toniferr.github.io)
+   265→- [Antonio Ranivoarison](https://tsioryantonio.vercel.app) [Full Stack Developer & Aspiring AI / Ml Engineer]
+   266→- [Antony Jude Shaman](https://antonyjudeshaman.vercel.app)
+   267→- [Antônio Junior](https://portfolio-antonio-ten.vercel.app)
+   268→- [Anubhav Singh](https://mylivecv.com/mylivecv/pf-anubhav) [Fullstack Developer]
+   269→- [Anuj Magar](https://anujmagar.com.np) [Full Stack Developer]
+   270→- [Anukool Patel](https://anukool.me) [Full Stack Developer | AI]
+   271→- [Anup Pradhan](https://www.anuppradhan.in) [Full Stack Developer | Terminal Portfolio]
+   272→- [Anurag Affection](https://anuragaffection.vercel.app)
+   273→- [Anurag Zete](https://portfolio-anuragzete.web.app) [Software Engineer]
+   274→- [Anushka Isuranga](https://anushkaisuranga.github.io) [Full Stack Developer]
+   275→- [Anuvab Das](https://anvv.tech) [Full Stack App/Web and Embedded Systems Engineer]
+   276→- [Anzhelika Kostyuk](https://a-coderr.github.io/portfolio-website) [Software Developer]
+   277→- [Aprameya Kannan](https://aprameyak.vercel.app)) [Software Engineer]
+   278→- [Aradhya Pavan](https://aradhyapavan.github.io) [Full Stack Web Dev & Aspiring Ai / Ml Engineer]
+   279→- [Aradhya Puneeth](https://aradhyapuneeth.github.io) [DevOps Engineer]
+   280→- [Arafat Hossan](https://arafat.com.bd) [Full Stack Developer]
+   281→- [Aravinthaprasath Venkataramanan](https://aravinthvr.github.io/portfolio/?utm_source=github&utm_medium=developer-portfolios&utm_campaign=personal_branding&utm_content=v1_27_07_25) [Software Engineer | Aspiring Data Scientist]
+   282→- [Arbaz Ansari](https://arbazansari.dev) [Full Stack Software Engineer | Exploring GenAi & Systems Design]
+   283→- [Arctan2](https://arctan2.github.io) [Full Stack | Frontend Heavy | Software Generalist]
+   284→- [Areeb Ahmed](https://areebahmed-portfolio.netlify.app)
+   285→- [Arhaan Siddiquee](https://arhaan-dev.vercel.app) [Full Stack Developer]
+   286→- [Ariel Andrade](https://sudoariel.github.io)
+   287→- [Aries Chang](https://ariesjchang.com) [Software Engineer]
+   288→- [Arjad Gohar](https://arjad-portfolio.netlify.app) [Full Stack Developer]
+   289→- [Arjun Ganesan](https://arjunganesan.com)
+   290→- [Arka Mahajan](https://arkamahajan.in) [Robotics Engineer | IOT Enthusiast]
+   291→- [Armel Munyaneza](https://munyaneza.vercel.app)
+   292→- [Arne Jacob](https://dudeldups.dev) [Full Stack Developer]
+   293→- [Arsh Mishra](https://windows-xp-portfolio-tau.vercel.app) [Full Stack Engineer | Systems Builder | Event-Driven System Design | Full Stack Application Architecture | AI-Integrated Data Processing Pipelines]
+   294→- [Arshad Mq](https://arshadmq.com) [Sr. Full Stack Developer And Freelancer]
+   295→- [Arshdeep Singh](https://arshdeepsingh.me)
+   296→- [Arslan Sarfraz](https://arslansarfraz.github.io/portfolio)
+   297→- [Artem Okhten](https://okhten.com) [Applied Mathematics | Machine Learning & Software Engineering]
+   298→- [Arthur Rasera](https://raseraa0.github.io) [Software Engineer]
+   299→- [Artur Bień](https://expensive.toys) [Ui & Frontend Developer]
+   300→- [Arup Mandal](https://arupmandal.github.io)
+   301→- [Aryan Gupta](https://aryancodes.tech) [Backend Developer | Golang | PostgreSQL]
+   302→- [Aryan Hooda](https://personal-portfolio-gamma-gold-55.vercel.app) [Full Stack Web Developer]
+   303→- [Aryan Maurya](https://amsrportfolio.netlify.app) [Full Stack Web + App + Game Developer]
+   304→- [Aryan Raj](https://www.aryanraj.cv) [Machine Learning Engineer]
+   305→- [Aryan Rajguru](https://aryan-r-pfp.netlify.app) [Full Stack Developer (Python + MERN)]
+   306→- [Asad Saeed](https://asad-saeed-portfolio.vercel.app) [Full Stack Developer]
+   307→- [Asad Shah](https://iamasadshah-ibnerafi.vercel.app)
+   308→- [Asamit](https://asamitportfolio.vercel.app)
+   309→- [Asfakur Nariz](https://asfakur-portfolio-nextjs.vercel.app) [Front-end Developer || UI/UX Designer || Full Stack Developer]
+   310→- [Ashak Zahin Hasan](https://aboutzahin.pages.dev)
+   311→- [Ashar DevX](https://ashardevx.com) [Frontend & CMS Developer | WordPress, Shopify & React, Php, Html, CSS]
+   312→- [Ashar Kamran](https://asharkamran.netlify.app) [Full Stack & Cms Developer | Content Creator]
+   313→- [Ashik Saleem](https://ashik.ie) [Full Stack Developer | Data + DevOps]
+   314→- [Ashikur Rahaman](https://portfolio-by-ashik.netlify.app)
+   315→- [Ashim Rudra Paul](https://ashimrudrapaul.com) [Software Engineer | Gen AI Engineer & Cloud Architect]
+   316→- [Ashish Madan](https://ashishmadan.netlify.app) [Senior Software Engineer | Full Stack Developer]
+   317→- [Ashish Mehra](https://ashishmehra.dev)
+   318→- [Ashish Namdeo](https://ashishnamdeo.com)
+   319→- [Ashlok Chaudhary](https://ashlok.dev) [Full Stack Developer || DevOps]
+   320→- [Ashutosh Dhakre](https://thecodehead.com) [Senior Software Engineer | Full Stack Developer]
+   321→- [Ashutosh Pandey](https://about.ashutoshcodes.in) [Backend Developer | Llm And Agentic Ai Engineer | Langchain Expert]
+   322→- [Ashwin Hariharan](https://ashwinhariharan.com/software-engineering) [Full Stack Developer]
+   323→- [Asif Javed](https://asifjaved.dev) [Software Engineer]
+   324→- [Asmaa Abdul-Amin](https://asmaa.dev) [Software Engineering Student | Full Stack Developer]
+   325→- [Aster Li](https://asterjuneli.com)
+   326→- [Astruc Laurent](https://lastbrain.fr) [Freelance [FR] | FullStack Developer]
+   327→- [Aswin](https://www.aswincloud.com) [Software Engineer]
+   328→- [Atal Sairam Kumar Patro](https://itsairamkumar.github.io/portfolio/) [Cloud & DevOps Engineer]
+   329→- [Atanas Atanasov](https://atanas.info)
+   330→- [Ateeb Shahid](https://teebs339.github.io/portfolio) [Rpa Developer | Ai Automation]
+   331→- [Atharva Kote](https://atharvakote.netlify.app) [Full Stack Developer | DevOps]
+   332→- [Atul Gupta](https://atul-portfolio-work.vercel.app) [Full Stack Developer]
+   333→- [Atul Kumar Awasthi](https://atultheportfolio.netlify.app)
+   334→- [Augusto Polonio](https://augustopolonio.vercel.app) [Game Developer | Senior Full Stack Engineer]
+   335→- [Auroob Ahmad](https://auroob.github.io/dev-port)
+   336→- [Austin Gericke](https://www.austingericke.com)
+   337→- [Austin Pham](https://auspham.dev)
+   338→- [Austin Serb](https://www.austinserb.com) [Full Stack Developer]
+   339→- [Avinash Pauskar](https://avinashhhportfolio.netlify.app)
+   340→- [Avinash Singh](https://www.avinash-singh.in) [Full Stack Developer]
+   341→- [Avinash Suthar](https://avinashsuthar.in) [Full Stack Developer]
+   342→- [Avinash](https://avinash-portfolio-v3.web.app) [Web Dev And Ai Eng.]
+   343→- [Avisek Ray](https://avisek.codeltix.com) [Full Stack Developer]
+   344→- [Avnish Kumar](https://theavnishkumar.in) [Full Stack Developer]
+   345→- [Axel Lönnby Wesselgren](https://axelwesselgren.dev) [Full Stack Developer]
+   346→- [Ayaan Ansari](https://me.aiyu.co.in)
+   347→- [Ayanabha Misra](https://ayanabha.life)
+   348→- [Aycan Öğüt](https://aycan.dev)
+   349→- [Ayfri](https://ayfri.com)
+   350→- [Ayman Ismail](https://aymanismail.com) [Software Engineer | Full Stack Developer]
+   351→- [Ayodele Ayoola](https://www.ayodeleayoola.com) [Software Developer | Frontend Heavy Full Stack]
+   352→- [Ayoub Alahyane](https://aalahyan3.tech)
+   353→- [Ayush Acharya](https://ayushacharya.vercel.app) [Passionate - Full Stack Software Developer]
+   354→- [Ayush Das](https://ayushdas.vercel.app) [Full Stack Developer]
+   355→- [Ayush Kumar Gupta](https://ayyush08.vercel.app) [Full Stack Developer]
+   356→- [Ayush Kumar](https://ayushj.is-a.dev)
+   357→- [Ayush Nighoskar](https://ayushn.netlify.app)
+   358→- [Ayush Patel](https://ayushpatel996.github.io/portfolio/) [Developer | Software Development Engineer II]
+   359→- [Ayush Pradhan](https://ayushpradhan29.netlify.app) [Full Stack Developer | Computer Vision Engineer | Well-versed in modern tech stacks]
+   360→- [Azaan Suhail](https://personal-portfolio-website-seven-teal.vercel.app)
+   361→- [Azel](https:omargpax.vercel.app) [Software Developer - Full Stack]
+   362→- [Azwad Fawad Hasan](https://azwadfawadhasan.github.io/resume/) [SWE | Researcher | Tech Enthusiast]
+   363→
+   364→## B
+   365→
+   366→- [Badhon Ai](https://www.badhon.online)
+   367→- [Badhon Biswas](https://badhonbiswas.vercel.app)
+   368→- [Bakare Afolabi](http://afolabibakare.netlify.app)
+   369→- [Balkrishna](https://balkrishnabk.com.np)
+   370→- [Bana Tawalbeh](https://rknastenka.com) [Computer Engineer | Developer]
+   371→- [Bandi Revanth](https://bandirevanth.github.io) [Ai/Ml Systems Architect & Full Stack Engineer]
+   372→- [Baptiste Miramont](https://baptistemiramont.fr)
+   373→- [Barnabas Varga](https://barnabasvarga.com)
+   374→- [Barnav Mitra Jos](https://jos.gg) [Software, Devops, & UGC Engineer]
+   375→- [Barthélémy Pousset](https://barthelemypousset.com) [Full Stack Developer | DevOps]
+   376→- [Basil Suhail](https://basilsuhail.com) [AI Driven Developer | Apps, Data & Finance]
+   377→- [Bassam Alaraby](https://bassamalaraby.me) [CS Student | Web Dev]
+   378→- [Bastian Asmussen](https://asmussen.tech) [Systems Programmer | Rust, Nix & Linux]
+   379→- [Batuhan Eroğlu](https://batuhan.tech) [Full Stack Developer]
+   380→- [Baymax](https://www.sitaramoli.com.np)
+   381→- [Beatriz Neaime](https://beatrizneaime.com) [Full Stack Web Developer]
+   382→- [Becca Bailey](http://Becca.is)
+   383→- [Bechir Lahoueg](https://www.bechirlahoueg.tech) [Full Stack Developer | React & Node.js]
+   384→- [Befikir Shimelis](https://squidwardcodes.web.app) [Full Stack Developer | Software Engineering Student]
+   385→- [Bejagam Nithilesh](https://nithilesh.vercel.app)
+   386→- [Bekah Hawrot Weigel](http://bekahhw.github.io)
+   387→- [Ben Oldham](https://www.benoldham.dev) [Web Developer]
+   388→- [Ben Rogers](https://benrogers.dev)
+   389→- [Ben Zimmermann](https://benzimmermann.dev) [Security/OSINT Researcher]
+   390→- [Benjamin Cyubahiro](https://beno-portofolio-v2.onrender.com)
+   391→- [Benjamin Dallard](https://github.com/bdallard/ai-resume-portfolio)
+   392→- [Benjamin Lannon](https://lannonbr.com)
+   393→- [Benny Carlsson](https://bennycarlsson.github.io/MyPortfolio-Hacktoberfest2019)
+   394→- [Berat Bozkurt](https://beratbozkurt.net)
+   395→- [Beteab Tefera](https://beteabtefera.com)
+   396→- [Bhagawat Adhikari](https://github.com/bhagawatadhikari)
+   397→- [Bharat Bhandari](https://bharatdev.vercel.app)
+   398→- [Bhavani Ravi](http://bhavaniravi.com)
+   399→- [Bhavesh Gudlani](https://bhaveshgudlani.me) [AI/ML Engineer | Full Stack Development-Android-AI/ML]
+   400→- [Bhavesh Mishra](https://bhaveshmishra.dev)
+   401→- [Bhavya Tomar](https://bhavya.dev)
+   402→- [Bhupendra Singh](https://bhupi2508.netlify.app)
+   403→- [Bhushan Borole](https://bhushan-borole.github.io)
+   404→- [Bhushan Zade](https://bhushanz.netlify.app) [Senior Full Stack Developer (Angular, React, NodeJS)]
+   405→- [Bimql](https://bimql.link) [Indie Developer | Full Stack & Mobile]
+   406→- [Binay Shaw](https://binay-shaw.onrender.com) [Mobile Developer]
+   407→- [Binyam Seyoum](https://binyam.io) [DevOps & Cloud Solutions Engineer]
+   408→- [Bipin](https://bipinmv.netlify.app)
+   409→- [Biplob Sutradhar](https://biplobsd.github.io) [Software Engineer | Android | Web | Chrome
+   410→- [Bishnu Pokhrel](https://bishnupokhrel.netlify.app) [Full Stack Laravel Vue Developer]
+   411→- [Bjorn Melin](https://bjornmelin.io) [Data Scientist]
+   412→- [Blake Karbon](https://balakekarbon.github.io) [Legacy Systems / COBOL, Firmware, AI / Big Data, and Full Stack Developer] ([Written In 100% Cobol](https://medium.com/@karboncodes/writing-web-apps-in-cobol-a18f74dc44f5))
+   413→- [Blanc John Clayton](https://www.johnclaytonblanc.com)
+   414→- [Bluezly](https://www.bluezly.exid.me)
+   415→- [Bob Matyas](https://www.bobmatyas.com)
+   416→- [Boddapu Lokesh](https://boddapulokesh.github.io/portfolio) [Ai-Developer][India]
+   417→- [Bohdan Khvorostovskyi](https://khvorostovskyi.com)
+   418→- [Boris Edison](https://borisedison.in)
+   419→- [Bouwe Westerdijk](https://bouwe.io)
+   420→- [Brad Garropy](https://bradgarropy.com)
+   421→- [Brad Myrick](https://kodr.pro) [Blockchain/Backend Engineer]
+   422→- [Brady Macdonald](https://bradymacdonald.com) [Full Stack Developer]
+   423→- [Brandon Mitchell](https://juncie.com) [Full Stack Developer]
+   424→- [Brendan Lentz](https://brendanlentz.com)
+   425→- [Brendon Van Zanten](https://brendonvanzanten.com) [Full Stack Developer]
+   426→- [Brhane Giday](https://brhane.vercel.app) [Software Engineer | AI Engineer]
+   427→- [Brian Kabbo](https://briankabbo.vercel.app) [Software Engineer | Full Stack Developer]
+   428→- [Brian Kamau](https://brian-portfolio-two.vercel.app) [Full Stack Software Engineer]
+   429→- [Brianna Brockington](https://briannab1997.github.io/BBPortfolio/) [Software Engineer | QA & Support]
+   430→- [Brihadeesh](https://briha.xyz) [Full Stack Developer]
+   431→- [Brijesh Chandrakar](https://brijesh-chandrakar.vercel.app)
+   432→- [Brijesh Patel](https://brijesh.work)
+   433→- [Brittany Chiang](https://brittanychiang.com)
+   434→- [Bryan Elliott](https://elliottprogrammer.com) [Senior/Staff Frontend Leaning Full Stack Software Engineer]
+   435→- [Bryan Smith](https://multikitty.onrender.com)
+   436→Extension]
+   437→
+   438→## C
+   439→
+   440→- [Cade Kynaston](https://cade.codes)
+   441→- [Caiovisuals](https://www.caiovisuals.com) [Front-End Developer]
+   442→- [Camil Bradea](https://bradeac.dev) [Senior Full Stack Engineer | TypeScript, React, Laravel, Docker, AWS]
+   443→- [Capt Michael](https://captmichael.dev) [Mern Full Stack Developer]
+   444→- [Carlos Dubón](https://carlosdubon.dev)
+   445→- [Carlos Gutierrez](https://cargdev.io) [Senior Full Stack Engineer | Python, Typescript, Distributed Systems]
+   446→- [Carlos Rojas](https://carlos-rojas-portfolio.vercel.app) [Full Stack Developer | Aspiring Software Engineer]
+   447→- [Cassiane Nascimento](https://cassymari.github.io/Portfolio-profissional/)
+   448→- [Cecelia Martinez](http://ceceliacreates.com)
+   449→- [Cedric Karungu](https://cedric-karungu.vercel.app)
+   450→- [Cemal Türkcan](https://cemalturkcan.com)
+   451→- [Cesar Gonzalez Anaya](https://www.caesarcode.com.mx/index.html) [Full Stack Developer]
+   452→- [Chaitanya Sai Meka](https://chaitanya-sai-meka.vercel.app) [Full Stack Developer]
+   453→- [Chambrin Alexandre](https://chambrin.dev)
+   454→- [Chamindu Wn](https://chamindu-wn.vercel.app) [Mern Stack Developer | Mobile App Developer (Flutter/ Kotlin/ React Native)| Full Stack Developer]
+   455→- [Chandradithya Janaswami](https://chandradithya.dev) [Undergrad, SWE and OSC]
+   456→- [Chandrakant Sharma](https://ichandrasharma.vercel.app) [Software Engineer | Remote Engineer]
+   457→- [Chanhdai](https://chanhdai.com)
+   458→- [Charles Ouimet](https://ouimet.info) [Backend Developer]
+   459→- [Charles Pustejovsky Iii](https://cpustejovsky.com)
+   460→- [Chetan Padia](https://chetbox.com)
+   461→- [Chetanya Kandhari](https://availchet.github.io)
+   462→- [Chethin Manage](https://www.cmanage.dev)
+   463→- [Chicago It Systems](https://www.chicagoitsystems.com)
+   464→- [ChickyHuynh](https://chickyhuynhprojects.xo.je) [Junior Flutter Dev]
+   465→- [Chirag Bhalotia](https://chirag.codes)
+   466→- [Chirag Samal](http://chiragsamal.github.io)
+   467→- [Chiragchrg](https://chiragchrg.netlify.app) [Full Stack Developer]
+   468→- [Chosensoul](https://chosensoul.kesug.com) [Frontend\Embedded Developer]
+   469→- [Chris Coyier](https://chriscoyier.net) [Co-Founder Of Codepen]
+   470→- [Chris Otto](https://chrisotto.dev)
+   471→- [Chris Poole](https://chrispoole.com)
+   472→- [Chris Ryczke](https://www.chrisryczke.com)
+   473→- [Christian Eckardt](https://eckeecke.github.io) [Full Stack Developer]
+   474→- [Christian Jöcker](https://jocker.dev) [Full Stack Developer]
+   475→- [Christian Kaisermann](https://kaisermann.me)
+   476→- [Christian Toscano](https://achris.me)
+   477→- [Chuck Smith](https://eclecticcoding.com)
+   478→- [Chuckz Okoye](https://chuckzokoye.com)
+   479→- [Chung Nguyen Thanh Chunhthanhde](https://chunhthanhde.github.io)
+   480→- [Cian Goon](https://ciangoon.dev) [Software Engineer, Quant Developer]
+   481→- [Ciro Ciampaglia](https://cirociampaglia.it)
+   482→- [Claudia Freitas](https://icfclaudia.com) [Product Owner | Project Manager | Digital Marketer]
+   483→- [Cleo Balaranjith](https://cleof.us) [SITE bearly wOrKs DONT OPEN it🐺✌️🪫 | brainde*d developer]
+   484→- [Clyde D'Souza](https://clydedsouza.net)
+   485→- [Clément Clix Garcia](https://clixmods.github.io) [Game Developer | Full Stack Developer]
+   486→- [Codervai](https://codervai.vercel.app)
+   487→- [Cole Emeruche](https://coleruche.com)
+   488→- [Colin Lord](https://colinlord.com)
+   489→- [Collins Koech](https://collinskoechportfolio.web.app)
+   490→- [Conor Crutchley](https://portfolio-for-conor-crutchley.vercel.app) [Front-End Developer]
+   491→- [Constance Souville](https://constancesouville.com) [Frontend Developer]
+   492→- [Cornelius Weidmann](https://caweidmann.dev) [Senior Front-End / Full Stack Engineer]
+   493→- [Crisbelo Neto](https://crisbeloneto.github.io) [Software Engineer]
+   494→- [Cristian Barreiro](https://cristianbarreiro.github.io)
+   495→- [Cristian Cezar Moisés](https://ccm.securityops.com.br)
+   496→- [Cristiano Filho](https://cristianofilho.github.io)
+   497→- [Cristopher Coronado Moreira](https://cristopher-coronado-portfolio.vercel.app/?utm_source=github&utm_medium=repository&utm_campaign=developer-portfolios) [Full Stack Developer | .Net/Angular]
+   498→- [Cui Ding](https://cuierd.github.io)
+   499→- [Cyril Aguvasu Kedeng'E](https://cyrilaguvasu.tech)
+   500→
+   501→## D
+   502→
+   503→- [Dale French](https://dalefrench.dev)
+   504→- [Dale Larroder](https://dalelarroder.com)
+   505→- [Daljeet Singh](https://www.daljeetsingh.me)
+   506→- [Damian Markowski](https://damianmarkowski.com)
+   507→- [Damodar Kamani](https://damkam.vercel.app)
+   508→- [Dania Al-Hakim](https://pixeldania.netlify.app)
+   509→- [Danial Khilji](https://danialkhilji.github.io/portfolio/) [Data Scientist | Machine Learning Engineer]
+   510→- [Daniel Andrés Rodríguez](https://danrodd.dev) [Software Developer]
+   511→- [Daniel Grazziotti](https://grazziotti-portfolio.vercel.app)
+   512→- [Daniel Mark](https://thedanielmark.com)
+   513→- [Daniel Michael](https://www.daniel-michael.com)
+   514→- [Daniel Ortiz](https://danielortiz.web.app) [Full Stack Developer]
+   515→- [Daniel Peace](https://concrete.codes) [Web Developer]
+   516→- [Daniel Steele](https://www.danielsteele.dev) [Full Stack Developer]
+   517→- [Danil Gordeev](https://dangor220.github.io/developer-portfolio)
+   518→- [Danilo Castro](https://www.welcomedeveloper.com)
+   519→- [Danilo Silva](https://www.iamdanilo.com)
+   520→- [Daniyal Javadia](https://daniyal-works-portfolio.vercel.app) [Full Stack Developer | Software Engineer]
+   521→- [Danny Montoya](https://danny-portfolio-zeta.vercel.app) [Full Stack AI Engineer]
+   522→- [Darakshan Manower Rasheed](https://darakshanrasheed.in)
+   523→- [Darrell Roberts](https://www.darrellroberts.com)
+   524→- [Darshan Bhuva](https://darshanbhuva.vercel.app) [Full Stack Developer]
+   525→- [Darshan](https://darshan.is-a.dev)
+   526→- [Darya Redkina](https://reddev.in)
+   527→- [Daryl Cletus Fernandes](https://daryl-fernandes.com)
+   528→- [Dat Pham](https://datpham.dev)
+   529→- [Daven Alajid](https://www.garlicbread.space) [Web & Mobile Developer | Laravel | React | TypeScript | Flutter]
+   530→- [David Dolph](https://git.id.au)
+   531→- [David Hérault](https://dherault.com)
+   532→- [Davide Santangelo](https://davidesantangelo.com)
+   533→- [Dax](https://daolanx.com)[Front-End Developer | Freelancer]
+   534→- [Debasish Dutta](https://debasishdutta.is-a.dev)
+   535→- [Debpriyo Ghosal](https://debpriyo.is-a.dev)[Design Engineer]
+   536→- [Declan Chidlow](https://vale.rocks/portfolio) [Front-End Developer]
+   537→- [Decoopman Nicolas](https://ncsdecoopman.github.io) [Data & DevOps]
+   538→- [Deepak Chawla](https://deepak-chawla.com)
+   539→- [Deepak Singh](https://deepaksingh.vercel.app)
+   540→- [Delba](https://delba.dev)
+   541→- [Delvin Khor](https://delvin.portfolio-me.bio)
+   542→- [Delwer Hossain](https://delwer.live)
+   543→- [Demon142](https://demon142.net)
+   544→- [Denil Dominic](https://portfolio.denil-dominic.com)
+   545→- [Denis Tokarev](https://devlato.com)
+   546→- [Dennis Cristian](https://denncriss.com)
+   547→- [Derek Chen](https://www.derekchen.dev)
+   548→- [Dev Jadiya](https://dev-jadiya.web.app)
+   549→- [Dev Patel](https://devpatel-freelancer.netlify.app) [.Net Devloper & Freelancer]
+   550→- [Dev Saini](https://devportfolio001.netlify.app) [Full Stack Developer & AI/ML Engineer]
+   551→- [Devansh Baghel](https://baghel.dev) [Full Stack Developer]
+   552→- [Devi Prasad](https://deviprasadkl.github.io/Portfolio/)
+   553→- [Devi](https://devi-r.com)
+   554→- [Devrim Mehmet Pattabanoğlu](https://devrimmehmet.com)
+   555→- [Dewald Els](https://dewaldels.com)
+   556→- [Dhanush Nehru](https://chat-portfolio-dhanushnehru.netlify.app) [Unique Whatsapp Portfolio]
+   557→- [Dhaval Patel](https://dhavalcode.com)
+   558→- [Dheeraj Gupta](https://dheerajgupta.netlify.app/#)
+   559→- [Dhilip](https://dhilipmpms.github.io/pf/) [Software Engineer | Foss Activist]
+   560→- [Dhiraj Basavaraju](https://portfolio-dhirajb7.vercel.app)
+   561→- [Dhiraj Bhawsar Dhirajtsx Portfolioo 2.O](https://dhirajbhawsar.in)[Full Stack Web Developer & Freelancer]
+   562→- [Dhiraj Bhawsar(Dhirajjsx](https://dhirajbhawsar-portfolio.vercel.app)
+   563→- [Dhruv Mali](https://dhruvmali.netlify.app) [React And Node Devloper]
+   564→- [Dhruv Patel](https://dhruvpatelofficial.vercel.app)
+   565→- [Dhruv Sathe](https://dhruv-alpha.vercel.app) [Software Engineer & Freelancer]
+   566→- [Dhruva Bhat](https://dhruvabhat.netlify.app)
+   567→- [Dhvanit Monpara](https://dhvanitmonpara.in) [Full Stack Developer]
+   568→- [Dhyey Bhandari](https://dhyeybhandari.vercel.app) [Full Stack Developer & Ui/Ux Designer]
+   569→- [Diana Kit](https://winehoused.github.io/my-portfolio) [Front-End Developer]
+   570→- [Diana Pontes](https://martineoficial-portfolio.vercel.app) [Software Engineering Analyst | Full Stack Developer]
+   571→- [Dick Wyn Yong](https://dickwyn.xyz)
+   572→- [Digbijaya Lenka](https://digbijayalenka.vercel.app) [Full Stack Developer]
+   573→- [Digin Dominic](https://digindominic.me)
+   574→- [Dilip Kumar Maurya](https://www.dilipmaurya.in) [Web Developer]
+   575→- [Dillion Megida](http://dillionmegida.com)
+   576→- [Dimitri Pashutskii](https://dpashutskii.com)
+   577→- [Dina Taklit](https://dinataklit.github.io/DinaTaklitPortfolio)
+   578→- [Dinesh Barri](https://dineshbarri-portfolio.vercel.app) [Data Sceintist | Ai Automation Engineer]
+   579→- [Dineshreddy Paidi](https://dineshreddypaidi.vercel.app)
+   580→- [Dino Gomez](https://dinogomez.vercel.app)
+   581→- [Dino Kupinic](https://dino-kupinic.dev) [Software Engineer]
+   582→- [Dinokage](https://dinokage.in)
+   583→- [Dipak Mourya](https://dipakdev.in) [Full Stack Developer]
+   584→- [Dipanshu Singh](https://dipanshusingh.vercel.app) [Full Stack · AI Engineer]
+   585→- [Dipin Yadav](https://dipin-yadav.github.io/dipin/) [Software Engineer | Backend Engineering & Cloud]
+   586→- [Ditom Baroi Antu](https://xtditom.github.io) [Web Developer | Open-Source Contributor]
+   587→- [Divij Shrivastava](https://divij.tech)[Full Stack . Web Developer]
+   588→- [Divyansh Kathuria](https://divyanshkathuria.netlify.app)
+   589→- [Divyasree](https://portfolio-vert-one-18.vercel.app) [Full Stack Developer]
+   590→- [Dongsub Kim](https://dongsubkim.com) [Full Stack Developer]
+   591→- [Donnie Yap](https://d2yap.github.io)
+   592→- [Dor Lugasi-Gal](https://dorlugasigal.netlify.app)
+   593→- [Drew Bredvick](https://drew.tech)
+   594→- [Durgesh Chaudhary](https://yodkwtf.com)
+   595→- [Dustin Brett](https://dustinbrett.com)
+   596→- [Dustin Doan](https://dustindoan-portfolio.vercel.app)
+   597→- [Dustin VanKrimpen](https://dustinvk.com) [Full Stack Web Developer | Platform | Backend]
+   598→- [Dylan Gil Amaro](https://dga-dev.fr)
+   599→- [Dzmitry Drepin](https://linktr.ee/drepin)
+   600→[Ai & Data Science Enthusiast]
+   601→
+   602→## E
+   603→
+   604→- [Edgard Barquero Real](https://barquero.dev)
+   605→- [Edikan Bassey](https://edikan-bassey.vercel.app) [Full Stack Developer]
+   606→- [Eduard-Constantin Ibinceanu](https://eduardconstantin.github.io)
+   607→- [Ehsan Rafee](https://ehsanrafee.ir)
+   608→- [Ekaterine Mitagvaria](https://ekaterine-mitagvaria.vercel.app)
+   609→- [Elango](https://elangodev.com)
+   610→- [Electric Magic Factory](https://electricmagicfactory.com/en)
+   611→- [Elgratio](https://elgratiofc.vercel.app) [Full Stack Developer]
+   612→- [Elio Jordan Lopes](https://developer.vercel.app)
+   613→- [Elliot Négrel-Jerzy](https://bsodium.fr)
+   614→- [Elmo Nickol](https://elmonickcool.vercel.app)
+   615→- [Elon Feng](https://dinq.me/elonfeng) [AI Engineer]
+   616→- [Emanuel Giraldo](https://emanuelgh.dev)
+   617→- [Emanuel Lázaro](https://emanuellcs.vercel.app)
+   618→- [Emilia Sonder](https://isemilia.vercel.app)
+   619→- [Emir Bolat](https://spee.dev)
+   620→- [Emmanuel Adekplovi](https://homescriptone.com)
+   621→- [Emmanuel Alabi](https://emjjkk.tech) [CS Student | Full Stack Web/App]
+   622→- [Emmanuel Ziem Yaan-Tol](https://emmanuelmayne23.vercel.app)
+   623→- [Emre Akçadağ](https://akcadag.dev) [Mobile Developer | Android & Flutter]
+   624→- [Enea Xharja](https://eneaxharja.com)
+   625→- [Enes Hacısağır](https://enesehs.github.io)
+   626→- [Erdal Taşkesen](https://www.erdaltaskesen.com)
+   627→- [Eren Aygün](https://www.erenaygun.com) [Frontend Developer]
+   628→- [Erfan Ramezani](https://erfan-ramezani.ir) [Llm And Agentic Ai Engineer]
+   629→- [Eric Chen](https://ericc.vercel.app)
+   630→- [Eric Zhu](https://eric4048.framer.website)
+   631→- [Erick Namukolo](https://www.ericknamukolo.com)
+   632→- [Erik Henrique Alves Cunha](https://www.erikunha.dev)
+   633→- [Esteban Mansart](https://mansartesteban.vercel.app)
+   634→- [Ethan Lanting](https://ethanlanting.dev/#home) [Developer, Designer, And Creator]
+   635→- [Evandro Antônio Da Costa De Paula](https://eacp.dev) [Software Engineer | Full Stack | Applied AI Engineer] - [GitHub](https://github.com/eacpaula)
+   636→- [Evangelos Pappas](https://hyperautomation.substack.com) [Distributed Systems Engineer — Data & AI Platforms, MLOps, SRE] - [GitHub](https://github.com/epappas)
+   637→- [Eyad Ahmed](https://fezex.vercel.app) [Full Stack Web Engineer]
+   638→- [Ezekiel Ekunola](https://ezekielekunola.com)
+   639→
+   640→## F
+   641→
+   642→- [Fabian Letsch](https://fabianletsch.de) [Full Stack Developer]
+   643→- [Fabian Lugo](https://lugotech.dev) [Full Stack Developer]
+   644→- [Fabien Laurence](https://fabienlaurence.com) [Full Stack Developer | TypeScript / Python / C#]
+   645→- [Fabio Junior Raminhuk](https://fabra.dev)
+   646→- [Fahed Khan](https://fahed-khan.vercel.app)
+   647→- [Fahim Bin Amin](https://www.fahimbinamin.com)
+   648→- [Faisal Saifi](https://faisalsaifi.tech)
+   649→- [Faishal Hakim](https://faishal24.my.id)
+   650→- [Farindra Bhandari](https://fbb.com.np)
+   651→- [Fayaz Bin Salam](https://p32929.github.io)
+   652→- [Fayed Ishtar Chowdhury](https://portfolio-fayed.vercel.app) [Full Stack Developer]
+   653→- [Felipe Mourão](https://mouraocode.com.br)
+   654→- [Felipe Schmidt](https://felipeschmidt.me) [Front-End Developer]
+   655→- [Felix Leupold](https://xiel.dev)
+   656→- [Felix Tellmann](https://flext.dev)
+   657→- [Fernando Andres Raggio](https://raggiodev.vercel.app) [Full Stack Developer & Cibersecurity]
+   658→- [Fernando Morenilla](https://fmorenil.dev) [Front End Developer]
+   659→- [Fidalgo Pedro](http://fidalgo.dev)
+   660→- [Fielding Johnston](https://justfielding.com)
+   661→- [Fikri Izzuddin](https://oyi77.github.io) [Technical Lead | System Architect & Web3]
+   662→- [Fikri Rozan](https://fikrirozan.vercel.app) [Full Stack Developer]
+   663→- [Florian Giacinti](https://florian.giacinti.me) [Software Developer]
+   664→- [Floris Melchers](https://Floriscodes.nl)
+   665→- [Forhad_Khan](https://forhadkhandev.vercel.app) [Front-End Developer]
+   666→- [Frances Coronel](https://francescoronel.com)
+   667→- [Francisco Salido](https://paco.fyi?utm_source=gh) [Software Engineer]
+   668→- [Franck Galliod](https://www.franckwebpro.com) [Full Stack & Webflow Developer]
+   669→- [Franco Ruiz](https://francoruiz.dev) [Staff Frontend Engineer]
+   670→- [Franklin Castellanos](https://onecastell.github.io)
+   671→- [Franklin Huichi Contreras](https://franh20.github.io)
+   672→- [Franklin Ohaegbulam](https://frankiefab.netlify.app)
+   673→- [Freddy Mcloughlan](https://mcloughlan.com) [Backend Developer]
+   674→- [Frederic Henri](https://cloud06.io)
+   675→- [Furkan Kapukaya](https://furkankapukayaa.github.io)
+   676→
+   677→## G
+   678→
+   679→- [Gabriel Carvalho](https://gabrielcarvalho.vercel.app) [👨🏽‍💻 Computer Engineering Student]
+   680→- [Gabriel Jordan](https://jrdan.dev) [Software Engineer]
+   681→- [Gabriel López](https://glpzzz.dev)
+   682→- [Gabriel Machado](https://machado001.github.io)
+   683→- [Gabriel Maggioni](https://maggioni.dev) [Programmer as a hobby - enjoys Linux, Blender, and GameDev.]
+   684→- [Gabriel Tekombo](https://gabrielthecode.com)
+   685→- [Gabriele Corti](https://borntofrappe.github.io)
+   686→- [Gambhir.Dev](https://gambhir.dev) [Full Stack | DevOps]
+   687→- [Ganesh Angadi](https://ganeshangadi.online) [Devops Engineer | System Thinker]
+   688→- [Ganesh Kalyan](https://www.ganeshkalyan.in)
+   689→- [Ganesh Patil](https://hardikjain.netlify.app)
+   690→- [Ganesh](https://ganesh717.netlify.app)
+   691→- [Garima Bhayana](https://garimabhayana.vercel.app)
+   692→- [Garv Nanwani](https://garvnanwani.netlify.app)
+   693→- [Gary Doman / GareBear99 / GareBearProductionz / TizWildin](https://garebear99.github.io/TizWildinEntertainmentHUB/) [Software Developer | Audio DSP | AI Infrastructure | Music Tech]
+   694→- [Gaspare Tortora](https://gaspavar.dev)
+   695→- [Gaurav Bansal](https://gaurav-bansal.vercel.app)
+   696→- [Gaurav Rathva](https://gauravrathva.me) [Full Stack Engineer | Mobile & Agentic AI Systems]
+   697→- [Gaurav Saxena](https://www.gauravsaxena.site) [Full Stack Engineer | AI Engineer]
+   698→- [Gazi Anas](https://gazimdanas.netlify.app) [AI-assisted Developer | Problem Solver]
+   699→- [Geet Trivedi](https://www.geettrivedi.com) [Full Stack Developer | MEAN/MERN]
+   700→- [Genesis Gabiola](https://genesisgabiola.now.sh)
+   701→- [George Christeas](https://chr-ge.com)
+   702→- [George Fincher](https://www.grimfunky.dev)
+   703→- [Georges Atalla](https://www.georgesatalla.com)
+   704→- [Georgi Yanev](https://gyanev.com)
+   705→- [Gerardo Perrucci](https://gperrucci.com)
+   706→- [Ghazi Khan](https://ghazikhan.in)
+   707→- [Ghom Krosmonaute](https://ghomkrosmonaute.github.io/?game)
+   708→- [Ghulam Ahmed](https://gahmed.com)
+   709→- [Ghulam Mujtaba](https://ghulammujtaba.com)
+   710→- [Gianluca Fiore](http://gianlucafiore.it)
+   711→- [Gianluca Galota](https://gianlucagalota.dev)
+   712→- [Gii-DE](https://g-dea.com) [Creative Engineer (AI & Web) | based in Europe]
+   713→- [Gil Itzhaky Gilitz](https://gilitz.com) - `Interactive 3D Protfolio Game` [Frontend Developer]
+   714→- [Giorgio Faini](https://giorgiofaini.com)
+   715→- [Glen Elric Fernandes](https://www.glenelric.space) [Full Stack SDE| Data Science Researcher| Student]
+   716→- [Goh Jun Xiang](https://gohjunx.github.io/GohJunXiang.github.io)
+   717→- [Goh You Sheng](https://shenggg2000.github.io/portfolio)
+   718→- [Gokhul](https://gokhul.dev) - [Full Stack Engineer]
+   719→- [Gokul Raja](https://gokul-raja84.github.io)
+   720→- [Gokul Suresh](https://gokulsuresh.vercel.app) [ Project Lead]
+   721→- [Gokul](https://gokul.ink) - [Front end Engineer]
+   722→- [Gowtham Sridhar](https://www.gowthamsridhar.com) [AI engineer, HCI Scientist + robots]
+   723→- [Grace Snow](https://gracesnowdesign.co.uk)
+   724→- [Greta Macri](https://gretamacri.com)
+   725→- [Guna Teja](https://tejafolio.dev) [AI ML Student]
+   726→- [Gunasree](https://gunasree-portfolio.vercel.app) [AI Engineer | Technical Expertise]
+   727→- [Gunjan Ghate](http://techggdev.vercel.app) - [Full Stack Web2/Web3 Developer]
+   728→- [Gustavo Gutierrez](https://gutierrez-cv.vercel.app) - [Fullstack/Ai&Ml Developer]
+   729→- [Guyon Emeric](https://emericguyon.com) [Freelance Full Stack Developer]
+   730→
+   731→## H
+   732→
+   733→- [Hafeez Mohamad](https://haffee.vercel.app) [Software Engineer | Full Stack Developer | AI Engineer]
+   734→- [Hafid Ziti](https://www.hafidziti.dev)
+   735→- [Hafiq Iqmal](https://hafiq.dev) [Software Engineer | Backend & API Engineering | DevSecOps]
+   736→- [Hamish Williams](https://hamishw.com)
+   737→- [Hamza Ehsan](https://www.hamzaehsan.com)
+   738→- [Hamza Naseem](https://hamzanaseem.vercel.app)
+   739→- [Hanan Bhatti](https://hanan-bhatti.site) [Full Stack Developer | Creator]
+   740→- [Hangga Aji Sayekti](https://hangga.web.id) [Software Engineer · Security Researcher · Tech Author]
+   741→- [Hanif Yuli Abdillah](https://hanifabdlh.vercel.app) [Ai Software Engineer And Data Science]
+   742→- [Hansana Prabath](https://hansana.is-a.dev)
+   743→- [Hanumant Jain](https://hanumantjain.tech) [Software Developer | Full Stack Developer]
+   744→- [Hanzla Tauqeer](https://github.com/1hanzla100/developer-portfolio)
+   745→- [Hareesh Bhittam](https://hareesh.is-a.dev) [Full Stack Developer]
+   746→- [Haris Priantury](https://harispriantury.netlify.app) [Web Developer]
+   747→- [Harlon Garcia](https://harlon.netlify.app)
+   748→- [Haroon Khalid](https://haronkhalid.github.io/portfolio) [Software Engineer & Digital Creator]
+   749→- [Harsh Banka](https://harshbanka.tech) [Ai/Ml & Software Engineer]
+   750→- [Harsh Doshi](https://iamharshdoshi.com) [Cloud Architect | Software Engineer | Agile Certified | Photographer | Entrepreneur]
+   751→- [Harsh Prajapati](https://harsh-prajapati54-github-io.vercel.app) [AI|ML Engineer]
+   752→- [Harsh Singhvi](https://harshsinghvi.com)
+   753→- [Harsh Vardhan Singh](https://hvsingh.vercel.app) [Full Stack Developer]
+   754→- [Harshit Singh](https://eharshit.cfd) [Data Science]
+   755→- [Harwin Dan](https://itscrazydev.netlify.app)
+   756→- [Hasan Ashab](https://hasan-ashab.vercel.app) [Cloud Architect | DevOps Engineer | Backend Developer]
+   757→- [Hasan Aydoğdu](https://haydogdu1990.github.io/resume-json-css)
+   758→- [Hasan](https://hasansiddiqui.netlify.app)
+   759→- [Hasnat Amir](https://hasnatdev.com) [Full Stack Developer | Node.js/React.js/Next.js/Typescript]
+   760→- [Hassan Ahmed](https://www.hassanahmed.net)
+   761→- [Hassan Ali](https://hassan-ali-portfolio-nine.vercel.app) [Full Stack AI Developer | DevOps Engineer]
+   762→- [Hassan Rj](https://hassanrj.vercel.app) [Hassan RJ Full Stack Next.js Developer
+   763→- [Hassan Tech](https://hassanx.tech) [Web Developer]
+   764→- [Hemang Yadav](https://zemerik.vercel.app) [Passionate Developer]
+   765→- [Hemanth Chakravarthy Kancharla](https://hemanth-chakravarthy.netlify.app) [Engineering Student | Full Stack Developer]
+   766→- [Henry Lee](https://dragonwarrior.vercel.app)
+   767→- [Herman Starikov](http://starikov.dev)
+   768→- [Herve Mbilo](https://diliwo.github.io) [Cloud-Native Software Engineer]
+   769→- [Hesbon Angwenyi](https://hezy.netlify.app) [Full Stack Developer | DevOps Engineer]
+   770→- [Hien Dao](https://hiendao.dev) [Software Engineer | Backend]
+   771→- [Himanshu Kumar Mishra](https://hemanshu-mishra.vercel.app) [Full Stack Developer | Web Developer]
+   772→- [Himavanth Kumar Perni](http://himavanth-kumar-perni-portfolio.vercel.app) [Full Stack Developer]
+   773→- [Hisami Kurita](https://hsmkrt1996.com) [Frontend Developer]
+   774→- [Hitesh Sahu](https://hiteshsahu.com) [Full Stack Developer | Frontend/Mobile | Backend | Cloud Infra]
+   775→- [Ho Van Hoa](https://hovanhoa.net) [Software Engineer]
+   776→- [Houssam Bouzid](https://houssambouzid.dev) [Software Engineer]
+   777→- [Hozaifa Ali](https://hozi-web3.site) [Software Engineer | Flutter Developer]
+   778→- [Hrithik Dhakrey](https://iamdhakrey.dev) [Backend Developer]
+   779→- [Hugo Calmels](https://hugo-calmels.fr) [Web Developper | React/Next.js/SpringBoot]
+   780→- [Hugo Damion](https://hugo-damion.me)
+   781→- [Hugo Folloni](https://hugofolloni.com)
+   782→- [Humanshu Jaglan](https://humanshu-jaglan.vercel.app)
+   783→- [Hungry Bear Studio](https://www.hungrybearstudios.com)
+   784→- [Hussein Sarea](https://ho011.vercel.app)
+   785→
+   786→## I
+   787→
+   788→- [Ian Lunn](https://ianlunn.co.uk) [Frontend Developer | Responsive Web Specialist]
+   789→- [Ibrahim Hizlioglu](https://www.ibrahimhizlioglu.com)
+   790→- [Ifaz Md Zahin](https://ifazzahin.vercel.app) [Full Stack Developer | ML Engineer]
+   791→- [Igor Clauss](https://igorclauss.de) [Full Stack Developer]
+   792→- [Ilham Riski Wibowo](http://ilhamriski.com) [Full Stack Developer]
+   793→- [Ilija Korodic](https://ilijakorodic.com) [Frontend & Webflow Developer]
+   794→- [Ilke Ozsekerli](https://ilkeozs.info)
+   795→- [Ilya Dyomin](https://sskd.tech) [Front-End Developer]
+   796→- [Ilya Glebov](https://ilyaglebov.dev) [Software Engineer | Tech Lead]
+   797→- [Ilyes Landolsi](https://ilandols.com)
+   798→- [Inamullah Mahar](https://inamcodes.github.io) [CS Student | AI Engineer]
+   799→- [Indra Mahkota](https://indramahkota.info) [Mobile Developer]
+   800→- [Indrajeet Nikam](https://indrajeet.me)
+   801→- [Indrayudh Dhara](https://my-portfolio-ba1h.vercel.app) [Full Stack Developer]
+   802→- [Ingus Jansons](https://ingus.co.uk)
+   803→- [Ioannis Jone-Magalhaes](https://ioannisjonemagalhaes.com) [Software Engineer | Cloud & IoT]
+   804→- [Irfan.Dev](https://irfan-devs.vercel.app) [Frontend Developer]
+   805→- [Isabella Riquetti](https://isabella-riquetti.netlify.app)
+   806→- [Ishaan Ray](https://galaxir.vercel.app) [Full Stack Developer | AI Engineer]
+   807→- [Ishaan Sheikh](https://frikishaan.com)
+   808→- [Isitha Subasinghe](https://isub.dev)
+   809→- [Ismail Ghallou Aka Smakosh](https://smakosh.com)
+   810→- [Israel Mitolu](https://israelmitolu.netlify.app)
+   811→- [Issam SENSI](https://issamsensi.com) [AI Developer | Full Stack Developer]
+   812→- [Istiuqe Ahmed](https://istiuqeahmed.vercel.app) [Front-End Developer]
+   813→- [Ivin Titus](https://ivin.site) [Full Stack Engineer]
+   814→
+   815→## J
+   816→
+   817→- [Jachin Samuel](https://jachin-portfolio.vercel.app) [Software Developer | Full Stack & AI]
+   818→- [Jack Parsons](https://jackparsonss.me)
+   819→- [Jack Phát](https://jackphat.vercel.app) [Full Stack Developer | Vibe coding]
+   820→- [Jacob Herper](https://jacobherper.com)
+   821→- [Jaen Nova](https://jaenn.netlify.app)
+   822→- [Jagadeesh](https://jagadeeshftw.netlify.app)
+   823→- [Jahidul Islam Jihad](https://jahiduljihad.netlify.app) [Full Stack Developer]
+   824→- [Jahidul Islam](https://xahidex.com) [Digital Marketing & SEO Specialist]
+   825→- [Jahir Fiquitiva](https://jahir.dev)
+   826→- [Jai Li](https://lijw07.github.io/portfolio) [Software Engineer]
+   827→- [Jaimin Bariya](https://jaimin-bariya.web.app)
+   828→- [Jainex Patel](https://jainex.vercel.app)
+   829→- [Jake Ginesin](https://jakegines.in)
+   830→- [Jake Walklate](https://svnty.is-a.dev) [Biotech Engineer]
+   831→- [Jakub Borowy](https://jakubborowy.com)
+   832→- [Jam Moonbami](https://moonbamiofficial.vercel.app)
+   833→- [James Mumo](https://jamesmumo.vercel.app)
+   834→- [James Turner](http://turnerj.com)
+   835→- [Jann Chie](https://jannchie.com/en)
+   836→- [Jason Cameron](https://jsn.cam) [Repo](https://jsn.cam/repo)]
+   837→- [Jason Flatford](https://jasonflatford.com) [Product & Engineering Leader]
+   838→- [Jatin Jadon](https://portfolio-jatin-two.vercel.app) [Full Stack Developer]
+   839→- [Jatin Jha](https://jatin0jha.github.io)
+   840→- [Jatin Kevlani](https://jatin-kevlani.vercel.app) [Full Stack Developer | AI/ML Enginner | IoT Engineer]
+   841→- [Jatin Sharma](http://j471n.in)
+   842→- [Jatin Tekam](https://jatin-tekam.netlify.app)
+   843→- [Jatin](https://jating07925.vercel.app) [Full Stack Developer | .Net + React]
+   844→- [Jay Bhavsar](https://jay.is-savvy.dev)
+   845→- [Jay Gaha](https://jaygaha.com.np) [Full Stack Developer]
+   846→- [Jay Keraliya](https://jaykeraliya.com)
+   847→- [Jay](https://jay-65.netlify.app) [Frontend Developer]
+   848→- [Jaya Vignesh](https://jayavignesh.dev) [Backend Developer]
+   849→- [Jayant Goel](http://jayantgoel001.github.io)
+   850→- [Jayant Parashar](https://jparasha.github.io)
+   851→- [Jayanth Donavalli](https://djayanth.site) [Full Stack Developer | Designer | Photographer]
+   852→- [Jayed Rafi](https://jayedrafi.com)
+   853→- [Jayvee Valenzuela](https://jayveepvalenzuela.github.io)
+   854→- [Jeayoung Jeon](https://jyje.online) [GenAi/Mlops Engineer]
+   855→- [Jeevaprakash](https://c1ph3rj.in) [Software Developer]
+   856→- [Jeff Cardinal](https://jeffcardinal.com) [Software Engineer | Designer]
+   857→- [Jeff Chiu](https://jeffchiucp.github.io/portfolio)
+   858→- [Jens Van Wijhe](https://www.beterbekend.nl)
+   859→- [Jeremiah Haastrup](https://jeremiahhaastrup.com)
+   860→- [Jeremy Erik Leong](https://www.jeremyerikleong.com)
+   861→- [Jeremy Grifski](https://jeremygrifski.com)
+   862→- [Jerin Bs](https://jerinbs.vercel.app)
+   863→- [Jerry Hirsch](https://jerryhirsch.com)
+   864→- [Jeslor Ssozi](https://www.jeslor.com) [Full Stack Engineer]
+   865→- [Jesus Santander](https://jsantanders.dev)
+   866→- [Jhal Albert Berioso](https://portfolio.dwnppo.dev)
+   867→- [Jhed Adrine Mendoza](https://jhedmendoza.is-a.dev)
+   868→- [Jim Raptis](http://www.raptis.wtf)
+   869→- [Jin Jheng Rong](https://jinrup.vercel.app)
+   870→- [Jiru Gutema](https://jirugutema.vercel.app) [Full Stack Developer, Software Engineer, Backend Developer]
+   871→- [Jithin Vijayan](https://jithin.dev) [Lead Software Engineer / Full Stack Developer (React / Node / Angular / Vue)]
+   872→- [Jo Lienhoop](https://jolienhoop.com)
+   873→- [Joel Johnson](https://www.joelcjohnson.me) [Full Stack Developer, Software Engineer]
+   874→- [John Doe](https://portfolio-john2.netlify.app)
+   875→- [John Kimeu](https://kimeu-johnn.vercel.app) [Front-End Developer & Creative]
+   876→- [John Mutua Musee](https://spongebobportfolio.framer.website) [System Admin]
+   877→- [John Petalio](https://johnreypetalio.netlify.app)
+   878→- [John Ryan Cottam](https://johnryancottam.com)
+   879→- [Johnny Chai](https://johnnychai.com) [Software Engineer]
+   880→- [Johnny Dang](https://dnh2703.work) [Full Stack Developer]
+   881→- [Johnny Gérard](https://www.jgerard.dev) [Frontend Engineer]
+   882→- [Johnson Siziba](https://www.johnsonsiziba.com)
+   883→- [Jonas Werner](https://jonaswerner.com)
+   884→- [Jonathan Peters](https://github.com/QMS85/MyPortfolio) [Front End Developer]
+   885→- [Jooeun Lee](https://jooeunlee.com) [Web Developer | UI/UX Designer]
+   886→- [Joop Munguia](https://my-portfolio1-nine-sage.vercel.app) [Full Stack Developer | cybersecurity Enthusiast]
+   887→- [Jorge Cortés](https://jorgecortes.dev) [Full Stack Developer]
+   888→- [Joshua Chinwendu](http://joshualine.github.io)
+   889→- [Joshua Izuchukwu](https://joshuaizu.vercel.app)
+   890→- [Joshua Prini](https://joshuaprini.com) [Full Stack Developer | Software Engineer]
+   891→- [Joséphin Sylvère](https://josephin-sylvere.vercel.app) [Backend Developer]
+   892→- [Joy Biswas](https://joybtw.com) [Backend Developer]
+   893→- [Jozsef Pallagi](https://jozsefpallagi.com) [Full Stack Engineer]
+   894→- [Juan Benito](https://juanbenito.vercel.app) [Full Stack Web Developer]
+   895→- [Juan Cisneros](https://portfoliojuanfranciscocisneros.web.app)
+   896→- [Juan Diaz](https://jpdiaz.dev)
+   897→- [Juan Gomes Macario](https://crashunix.nl) [Senior Full Stack Developer]
+   898→- [Juan Pablo Jimenez](https://juanpablojimenez.dev) [Front-End Developer]
+   899→- [Jubin Ayoob](https://web-portfolio-jubin369.vercel.app)
+   900→- [Judicaël Ahyi](https://judicael-ahyi.com)
+   901→- [Julia Johnson](http://juliacodes.com)
+   902→- [Julian Teofilov](https://julian-teofilov.vercel.app)
+   903→- [Junaid Irfan](https://www.junaidirfan.com) [DevOps | Full Stack Developer]
+   904→- [Juon Kawakami @Evesquare](https://me.evesq.com) [Full Stack Developer | Ui/Ux Designer]
+   905→- [Jyotirmoy Bandyopadhayaya](https://itsmebravo.dev)
+   906→
+   907→## K
+   908→
+   909→- [Kaic Salomão](https://kaicsm.dev) [Full Stack Developer]
+   910→- [Kaiyu Hsu](https://kyh.io)
+   911→- [Kajendran Alagaratnam](https://kajendran.dev) [Senior Engineer | Developer Experience & Tooling]
+   912→- [Kaleigh Scruggs](http://kaleighscruggs.com)
+   913→- [Kaligotla Sri Datta Sai Vithal](https://sridattasai18.github.io/Neo-folio/) [Full Stack Developer / Gen AI Engineer]
+   914→- [Kalp Senghani](https://kalpsenghani.com) [‍ Full Stack Developer || Ai Engineer]
+   915→- [Kamil Mazurek](https://kamilmazurek.pl)
+   916→- [Kamran Mushtaq](https://kamipresents.com) [Full Stack Developer]
+   917→- [Karan Chhunchha](https://karanchhunchha.in) [Software Developer | AI Automation]
+   918→- [Karrar Nazim](https://karrarnazim.space) [Full Stack Web Developer]
+   919→- [Karthik Menon](https://www.karthikmenon.com)
+   920→- [Karthik Shetty](http://karthikshetty.info) [Software Engineer | Full Stack Developer]
+   921→- [Kartik Jain](https://jkartik.in) [‍ Backend Developer | Cybersecurity Enthusiast]
+   922→- [Karunika](https://karunika.work)
+   923→- [Kashif Ali Bhatti](https://kashifali.dev) [Software Engineer | Mobile & Web Developer | AI Automation]
+   924→- [Kashif Ali](https://kashifalirajper.vercel.app) [Software Engineer | Full Stack Developer]
+   925→- [Katey Philip](https://portfolio-katey.vercel.app) [Frontend Developer]
+   926→- [Katie Amberg-Johnson](https://kambergjohnson.com) - `made with TechFolios`
+   927→- [Katie Haus](https://astro-portfolio-site.netlify.app)
+   928→- [Katleho Mokhele](https://mokhele.pythonanywhere.com)
+   929→- [Kaung Myat](https://kgmyat.vercel.app) [Frontend Developer]
+   930→- [Kaushal Raj Gupta](https://kaushalrajgupta.is-a.dev) [Full Stack Developer | Cybersecurity Expert]
+   931→- [Kaustubhai](https://kaustubhai.netlify.app)
+   932→- [Kavan Bhavsar](https://kavan-bhavsar.vercel.app) [Full Stack Web Developer | Ui/Ux Designer]
+   933→- [Kaveen Kumarasinghe](https://kaveenk.com) [Software Engineer | Money Movement & AI]
+   934→- [Kaveh Taheri](https://kav3.com) [🥷 JS Ninja - Software Engineer]
+   935→- [Kavi Castelo Dev](https://kavicastelo-dev.netlify.app)
+   936→- [Kavi Castelo](https://kavindukokila.netlify.app)
+   937→- [Kavin](https://devekavin.github.io/Portfolio) [Web Developer]
+   938→- [Kay Evans-Stocks](https://www.kaystocks.com) [Design Engineer]
+   939→- [Keita Yamada](https://p5aholic.me) [Designer & Web Developer]
+   940→- [Keith Guo](https://dinq.me/keith) [AI Engineer]
+   941→- [Keith Lau](https://keithlau2015.github.io/portfolio)
+   942→- [Kelvin Juma](https://kelvin-site.vercel.app) [Full Stack Engineer]
+   943→- [Kenneth Sunjaya](https://kennethsunjaya.com) [Software Engineer]
+   944→- [Kenta Yamamoto](https://ychof.com)
+   945→- [Kenzy Codex](https://kenzycodex.vercel.app) [Software Developer | Backend Engineer]
+   946→- [Ketuman Vishwakarma](https://k2maan.vercel.app)
+   947→- [Kevin Bogagne](https://kevinbg.vercel.app) [Software Engineer]
+   948→- [Kevin Kenfack](https://kenfack-me.vercel.app)
+   949→- [Kevin Nguyen](https://kevinbkdev.vercel.app) [Software Engineer | Blockchain Enthusiast]
+   950→- [Kevin Oliveira](https://kevinoliveira.com.br) [Front-end | UI Designer]
+   951→- [Khaled Ahmed](https://khaled.is-a.dev)
+   952→- [Khalid Mahmud](https://mdkhalidmahmud.com) [Full Stack Developer | AI & LLM Enthusiast]
+   953→- [Khang Nguyen](https://khangnd.info)
+   954→- [Khizar Fareed](https://khizarfareed.netlify.app) [Engineer]
+   955→- [Khokon](https://khokon.dev)
+   956→- [Khulile Nzimande](https://khulilen.github.io/Portfolio-Website/) [Software Developer]
+   957→- [Kiran Poudel](https://pkiran.com.np)
+   958→- [Kishor Jeyachandran](https://kishorrj.vercel.app)
+   959→- [Kishore](https://mkishore.is-a.dev)
+   960→- [Konan Serge](https://serge07cloud.github.io/portfolio/) [Web Developer | PERN]
+   961→- [Kosikan Nagananthakumaran](https://kosikan.vercel.app)
+   962→- [Koushik Goud Shaganti 💻](https://koushik1133.github.io/portfolio1) [Software Engineer Co-op | AI & Full Stack Dev]
+   963→- [Krishna Sathyamurthy Pokédex Portfolio](https://krshsl.github.io)
+   964→- [Krishnanand](https://krishnananda.netlify.app)
+   965→- [Krupal Fataniya](https://krupal.vercel.app) [Full Stack Developer | Python, Django & React Specialist]
+   966→- [Krupal Sanchaniya](https://krupal-portfolio.vercel.app) [Software Developer]
+   967→- [Krushna Rathod](https://krushna.gridly.xyz) [UI/UX Designer]
+   968→- [Ksv Muralidhar](https://ksvmuralidhar.in)
+   969→- [Kuchizu](https://kuchizu.com) [DevOps Engineer]
+   970→- [Kuei Poch Kuei](http://kueiyiee-portfolio.vercel.app) [Full Stack Dev and Creative Thinker]
+   971→- [Kuldeepsinh Jadeja](https://kuldeepjadeja.dev) [Full Stack Developer | MERN Stack]
+   972→- [Kumar Nishant](https://www.kumar-nishant.me) [Kumar Nishant | Backend & DevOps Engineer]
+   973→- [Kunal Passan](https://kunalpassan.vercel.app)
+   974→- [Kunal Patil](https://kunalpatil.me) [Kunal Patil | Java SpringBoot, DevOps, Generative AI]
+   975→- [Kuppili Nikhilesh Raju](https://nikhileshraju.me) [AI/ML Engineer]
+   976→- [Kushan Devarajegowda](https://ikushdev.github.io) [Software Developer | Software Engineer | Sde | Swe]
+   977→- [Kushwinth Kumar](https://iamkushwidev.vercel.app) [Software Developer | Frontend Engineer | Mern Stack Developer]
+   978→- [Kwameh Dhegbo](https://kwamehdhegbo.com) [Full Stack Developer | Software Developer | Software Engineer | Student]
+   979→- [Kyle Smith](https://yskkyle.com)
+   980→- [Kyson](https://kyson.dev)
+   981→- [kenTom](https://kentom.co.ke) [Software Developer]
+   982→
+   983→## L
+   984→
+   985→-  [Lalith Kumar](https://lalith-d-portfolio.netlify.app) [ AI Engineer | Data Scientist | Machine Learning Engineer]
+   986→-  [Lalith](https://portfolic.vercel.app/lalithdabilpuram01) [ Data Scientist]
+   987→- [Laercio Rios](https://laerciorios.com) [Full Stack Developer | Software Engineer]
+   988→- [Lai Huishan](https://shan-verse.com) [Full Stack Developer | Master Student]
+   989→- [Lakshan Rukantha](https://lakshanrukantha.github.io)
+   990→- [Lakshya Jain](https://port-folio-nine-lemon-27.vercel.app) [For Any Developer | Has Multiple Templates | Semi - Automated Data Update Feature]
+   991→- [Lamine Neggazi](https://lamine.cc) [Full Stack Developer | Algiers]
+   992→- [Lampard Kipyegon](https://lampard.netlify.app) [Data Scientist | AI/ML Engineer | Full Stack Dev | Scikit-learn, Numpy, Pandas, Matplotlib, Django etc. | Kenya]
+   993→- [Larry Xue](https://larryxue.dev)
+   994→- [Laurie Barth](http://laurieontech.dev)
+   995→- [Le Duong Hung Thinh](https://thinh.io.vn) [Front-End Engineer]
+   996→- [Leandro Qazuor Asrilevich](https://qazuor.com) [Full Stack Developer (Frontend-Focused)]
+   997→- [Leandro Simões](https://lesimoes.dev)
+   998→- [Lee Robinson](https://leerob.io)
+   999→- [Lee Warrick](http://leewarrick.com)
+  1000→- [Leo Ashcraft](https://leoashcraft.com) [Full Stack Software Developer | PHP, React, Astro]
+  1001→- [Leon Heuer](https://heuer.ovh)
+  1002→- [Leonardo Glorioso](https://crllect.dev) [Full Stack Developer | React, TS, Astro, Node, UI/UX]
+  1003→- [Leonardo Oliveira](https://leonardoliveira.com)
+  1004→- [Leonel Ngoya](https://lndev.me)
+  1005→- [Leroy Rosales](https://leroyrosales.com)
+  1006→- [Levi Kingma](https://www.levikingma.com)
+  1007→- [Lewis Hadden](https://portfolio.lewishadden.com) [Senior Full Stack Engineer | React, Typescript, Node]
+  1008→- [Lindsey Howard](https://lindseyk.dev)
+  1009→- [Liplan Lekipising](https://lekipising.com)
+  1010→- [Liran Tal](https://lirantal.com) [Developer Advocate At Snyk, Github Star, Openjs Foundation Pathfinder For Security Award]
+  1011→- [Lisa Blunt](https://lisablunt.github.io)
+  1012→- [Liz Lam](https://lizlam.github.io)
+  1013→- [Loc Le](https://looc.dev)
+  1014→- [Loic Duong](https://www.loicduong.dev)
+  1015→- [Long Do](https://longpdo.github.io)
+  1016→- [Loren Kamau](https://lorenkamau.com) [Founder of Aptifolio]
+  1017→- [Loránd Kiss](https://lorandkissdev.github.io/github-portfolio)
+  1018→- [Luca Félix](https://luca-felix.com) [Design System Engineer | Digital Product Designer & Developer]
+  1019→- [Luca Lischetti](https://sirlisko.com)
+  1020→- [Lucas Dantas](https://dantsdev.vercel.app)
+  1021→- [Lucas De Moraes](https://devlucas.website) [Full Stack Developer]
+  1022→- [Lucas Lima](https://lucas-lima.vercel.app)
+  1023→- [Luis Cacho](https://luiscachog.io)
+  1024→- [Luiz Gustavo Alves](https://www.luizgustavoalves.dev) [Full Stack Developer]
+  1025→- [Lukasz Kups](https://lukaszkups.net)
+  1026→- [Luke Liukonen](https://liukonen.dev) [Senior Software Engineer | Technical Lead, AI Strategy, Infrastructure]
+  1027→- [Luís Oliveira](https://lo-devpage.netlify.app)
+  1028→
+  1029→## M
+  1030→
+  1031→- [Maame Yaa Twumasi](https://maameyaa.vercel.app) [Full Stack Software Engineer]
+  1032→- [Maciej Pulikowski](https://pulik.dev) [Software Engineer & Security Researcher | 8 X Google Hall Of Fame]
+  1033→- [Madalina-Eleonora Gheorghe](https://madalinaeleonorag.github.io) [Frontend Developer]
+  1034→- [Madhan](https://madhank93.github.io)
+  1035→- [Madhurima Rawat](https://madhurimarawat.github.io/Portfolio-Website) [Data Scientist & Frontend Developer]
+  1036→- [Mads Hougesen](https://mhouge.dk)
+  1037→- [Maduakor Emmanuel](https://emmajs.vercel.app)
+  1038→- [Madza](https://www.madza.dev)
+  1039→- [Mahatab Hossen Sudip](https://sudipmhx.pro.bd) [MERN Stack Developer]
+  1040→- [Mahdi Hasan](https://mahdihasan.space) [Software Engineer]
+  1041→- [Mahdi.Is-A.Dev](http://mahdi.is-a.dev)
+  1042→- [Mahin Hasan](https://mahin527.vercel.app) [Shopify Expert | Full Stack Web Developer]
+  1043→- [Mahmoud Nabhan](https://mahmoudnabhan.com)
+  1044→- [Mahmoud Zalt](https://zalt.me) [Full Stack Engineer | Software Architect | Ai Engineer | Tech Consultant | Mentor]
+  1045→- [Mahtab Ahmad](https://portfolio-1-0xhg.onrender.com) [Machine Learning Engineer]
+  1046→- [Makechi Eric](https://love-makechi.web.app)
+  1047→- [Malaka Venugopal Reddy](https://malakavenu.com) [AI & Agentic Systems Engineer | Frontend Architect | Design Systems Strategist]
+  1048→- [Malay Patra](https://malaypatrav2.vercel.app) [Full Stack Developer]
+  1049→- [Malik Muhammad Safwan](https://maliksafwan.netlify.app)
+  1050→- [Malith Rukshan](https://malith.dev)
+  1051→- [Mamoon Siddiqui](https://mamoon-siddiqui.vercel.app)
+  1052→- [Manan Kanani](https://manankanani.in) [Full Stack Developer]
+  1053→- [Manan Narwal](https://manannarwal.vercel.app) [Full Stack | App | Web]
+  1054→- [Manav Chudasama](https://manav-chudasama.vercel.app) [Full Stack Developer]
+  1055→- [Mandip Umretiya](https://mandip-dev-portfolio.vercel.app) [Full Stack Developer]
+  1056→- [Manikandan Ramar](https://manikandanramar.com) [Software Engineer]
+  1057→- [Manikanta Darapureddy](https://manikantadarapureddy.in)💛[AI/ML Enginner | Full-Stack Developer]
+  1058→- [Manish Kumar Dholpuriya](https://manish-dholpuriya.netlify.app)
+  1059→- [Manish Tamang](https://www.manishtamang.com)
+  1060→- [Manjunath Bhandari](https://manjunathbhandari.vercel.app) [Full Stack Developer | React | Spring Boot]
+  1061→- [Mann Patel](https://patelmann.vercel.app) [Full Stack Developer]
+  1062→- [Manoj Hankare](https://manojhankare.in) [Full Stack Developer | AI Engineer]
+  1063→- [Manoj Kumar Mandal](https://manojmandal.com) [Full Stack Engineer | AI Engineer | Generative AI | SaaS]
+  1064→- [Manoj Thilakarathna](https://manojtharindu11.github.io/Personal_portfolio_website)
+  1065→- [Mansha Qarib](https://manshaqarib.vercel.app)
+  1066→- [Maphangwa Tshifhiwa](https://tmaphangwa.github.io/Profile)
+  1067→- [Marc Backes](http://marc.dev)
+  1068→- [Marciano Mavungo](https://marcmav.dev) [Frontend Software Engineer | vanillaJS | TailwindCSS]
+  1069→- [Marco Baldini](https://marcobaldini.pages.dev)
+  1070→- [Marcos Moura](https://marcos-moura97.github.io)
+  1071→- [Marcus Sánchez](https://marcuss.pro) [Staff Backend Engineer | Distributed Systems | AI]
+  1072→- [Marin Takanov](https://www.takanov.com) [Senior Software Engineer]
+  1073→- [Mario Kandut](https://www.mariokandut.com)
+  1074→- [Marios Sofokleous](https://msof.me)
+  1075→- [Mariya Baig](https://mariyabaig.vercel.app)
+  1076→- [Mariya Jebastin](https://mariyajebastin.netlify.app) [Full Stack Developer]
+  1077→- [Mark Ernst](https://cyntax.dev) [Freelance Senior Full Stack Software Engineer at Cyntax | .NET/PHP/TS]
+  1078→- [Marko Denic](https://markodenic.com)
+  1079→- [Markus Polzer](https://www.rapidtech1898.com)
+  1080→- [Marouane Rassili](https://mrassili.com)
+  1081→- [Martin Barker](https://martinbarker.me)
+  1082→- [Martin Lefebvre](https://martinlefebvre.com) [Senior Full Stack Developer | Tech Lead]
+  1083→- [Martin Tale](https://martintale.com) [Web, App, Game Developer]
+  1084→- [Masab Qurban](https://www.masabqurban.com) [Software Engineer | Full Stack Developer]
+  1085→- [MasirJafri](https://www.masirjafri.in) [Software Engineer | Full Stack Development | Backend System Design | Generative AI]
+  1086→- [Masud Rana Shawon Dark](https://masudranashawon.netlify.app)
+  1087→- [Masud Rana Shawon Light](https://masudranashawon.vercel.app)
+  1088→- [Mateus Felipe](https://mateusf.com)
+  1089→- [Matheus Almeida](https://almeida-matheus.com) [Frontend | Software Engineer]
+  1090→- [Matheus Misumoto](https://matheusmisumoto.dev)
+  1091→- [Matheus Victor](https://matheusvictor.vercel.app)
+  1092→- [Mathis Zeghouani](https://sitham.dev)
+  1093→- [Mathiscool](https://mathiscool.is-a.dev)
+  1094→- [Matt Filer](http://mattfiler.co.uk)
+  1095→- [Matteo Mumoli](https://matteomumoli.dev) [Full Stack | Web | App | Game Dev & Freelancer]
+  1096→- [Matus Stafura](https://stafura.dev)
+  1097→- [Matvey Kottsov](https://matvey.codes)
+  1098→- [Maxim Villivald](https://villivald.com)
+  1099→- [Maxime Haegeman](https://www.maximehaegeman.com) [Data / ML Engineer]
+  1100→- [Maxwel Khadambi](https://maxwel-khadambi.vercel.app) [Software Developer | Full Stack Developer]
+  1101→- [Maya Shavin](https://www.mayashavin.com)
+  1102→- [Mayank Aggarwal](https://mayank0255.github.io)
+  1103→- [Mayank Mehra](https://mayank-portfolio-pied.vercel.app)
+  1104→- [Maytiya Monburinon](https://gigigimay.github.io)
+  1105→- [Mayurdhvajsinh Jadeja](https://mayurdhvaj.in) [Software Engineer | Backend, AI]
+  1106→- [Md Kawsar](https://www.kawsarlog.com) [Python Developer | Web Scraping, Automation, And Development Expert]
+  1107→- [Md Muhaiminul Islam Shihab](https://muhaiminShihab.github.io) [Software Developer | Php, Laravel, Next.Js, Mysql.]
+  1108→- [Md Nuruzzaman](https://mdnuruzzamandev.web.app) [Frontend Developer]
+  1109→- [Md Rashid](https://md-rashid.vercel.app) [Software Developer]
+  1110→- [Md Sarfaraz Alam](https://mdsaifedu.eu.cc/3D-portfolio/) [Full Stack DevOps Engineer]
+  1111→- [Md Usman Ansari](https://mdusmanansari.netlify.app)
+  1112→- [Meet Prajapati](https://meetprajapati.com) [Lead Mobile Engineer | Android, AI, Flutter, React Native]
+  1113→- [Mehdi Ali](https://exoo25.github.io)
+  1114→- [Mehedi Hasan Janny](https://mhjanny.com) [Full Stack Developer]
+  1115→- [Mehedi Hasan](https://m-hasan.vercel.app) [Frontend Developer]
+  1116→- [Meicloudie](https://thucvan-portfolio.vercel.app) [Software Engineer]
+  1117→- [Mejed Alkoutaini](https://majd-portfolio.framer.website) [Software Engineer]
+  1118→- [Melvin Biju](https://melvinbiju.vercel.app) [Full Stack Dev | Graphic Designer]
+  1119→- [Melvin Jones Repol](https://mrepol742.github.io)
+  1120→- [Melvin Prince](https://melvinprince.io)
+  1121→- [Melvyn Malherbe](https://melvynx.com)
+  1122→- [Mertcan Kose](https://mertcankose.vercel.app)
+  1123→- [Michael Hoffmann Mokkapps](https://mokkapps.de)
+  1124→- [Michael King](https://www.mikeking.dev) [Frontend Developer]
+  1125→- [Michael Ongaro](https://www.michaelongaro.com) [Full Stack Developer]
+  1126→- [Michaell Alavedra](https://www.michaellalavedra.com)
+  1127→- [Michaell Lynn](https://www.mlynn.org)
+  1128→- [Michal Dziuba](https://michaldziuba.dev) [Software Developer]
+  1129→- [Michel De Freitas](https://michelfreitas.com)
+  1130→- [Michelle Brenner](https://michellebrenner.com)
+  1131→- [Miguel Rodriguez](https://migu.es)
+  1132→- [Mihir Chauhan](https://chauhan-mihir.vercel.app) [ML / AI Engineer | Data Science]
+  1133→- [Mihir Das](https://getmihir.com) [Full Stack Web Developer | Reactjs | Typescript | Node Js | Ai Enthusiast]
+  1134→- [Milan Milanovic](https://milan.milanovic.org)
+  1135→- [Min Khant Kyaw](https://min-khant-kyaw-portfolio.vercel.app) [Front-End Developer]
+  1136→- [Minmitha](https://minmitha.vercel.app)
+  1137→- [Missael Rangel](https://missaelr.com/en) [Frontend Developer | React/Typescript]
+  1138→- [Mitul Savani](http://mitulsavani.com)
+  1139→- [Mohamad Fadhil Yaacob](https://fadhil-blog.dev)
+  1140→- [Mohamed Khayyer](https://mwamed.com/portfolio/)
+  1141→- [Mohamed Zhioua](https://mohamedzhioua.vercel.app/en)
+  1142→- [Mohammad Ahmad](https://3d-portfolio-orpin-one.vercel.app) [Full Stack Developer]
+  1143→- [Mohammad Ahmad](https://ahmad-netflix-portfolio-ujir.vercel.app) [Full Stack Developer]
+  1144→- [Mohammad Araf](https://araf-portfolio.vercel.app) [Software Developer]
+  1145→- [Mohammad Gauhar](https://www.iamgauhar.in) [Full Stack Engineer | Next.js & MERN]
+  1146→- [Mohammad Goli Khatir](https://github.com/mgolikhatir) [Software Engineer | Backend Developer | .Net, Python, Rest Api]
+  1147→- [Mohammad Haaris Iqubal](http://haarisiqubal.github.io)
+  1148→- [Mohammad Hadi Siavashi](https://mhsiavashi.com) [Software Engineer | Backend Developer | .Net, Python, Rest Api]
+  1149→- [Mohammad Rahmani](https://afgprogrammer.com)
+  1150→- [Mohammad Siddique Sakib](https://ssakib-portfolio.vercel.app) [Frontend Developer | React, Nextjs, TypeScript]
+  1151→- [Mohammed Abdullah Khan](https://www.mohammedabdullahkhan.com) [React Native Developer | Full Stack Developer | Software Engineer]
+  1152→- [Mohammed Atef](https://mohammedatefportfolio.vercel.app) [.Net Full Stack Developer | Software Engineer]
+  1153→- [Mohammed Ibrahim Islam](https://macromanager.dev)
+  1154→- [Mohan Reddy](https://mohanreddy0909.github.io/MyPortfolio) [Mobile Developer]
+  1155→- [Mohd Ubaid Khan](https://mdubaid.in) [Software Engineer | Full Stack Engineer | Problem Solver]
+  1156→- [Mohit Joe](https://mohitjoe.vercel.app)
+  1157→- [Mohit Kumar](https://mohit1r.github.io/Portfolio) [Cloud Native Software Engineer | Java | Spring Boot | Azure | DevOps]
+  1158→- [Mohit Paudyal](https://findmohit.netlify.app)
+  1159→- [Mohit Shrivastava](https://iamohit.com) [Senior Full Stack Engineer | Next.js Specialist]
+  1160→- [Mohit Verma](https://mohitverma.codes)
+  1161→- [Mohsin Raz](https://www.mohsinraz.me) [Full Stack Developer | Ai Automation]
+  1162→- [Moin Sheikh](https://moinsheikh.in) [Full Stack Developer | AI Innovator]
+  1163→- [Moteeullah Azmi](https://moteeullahazmi.com) [Full Stack Developer & Freelancer]
+  1164→- [Mouad Ziani](https://mouadziani.github.io)
+  1165→- [Mp3Martin](https://mp3martin.xyz)
+  1166→- [Mubashar Hussain | Mubashar Dev](https://mubashar.dev) [Senior Full Stack Engineer | Mobile App Developer | Python & AI Specialist]
+  1167→- [Mudassir Ali](https://mudassirali.com) [Full Stack Developer | Software Engineer]
+  1168→- [Mudassir Junejo](https://mudassir-junejo.vercel.app) [AI Developer | Portfolio]
+  1169→- [Mufida Andi](https://heymufi.com) [Software Engineer | Frontend]
+  1170→- [Muhammad Aamir Malik](https://www.muhammadaamirmalik.com) [Full Stack Hybride App Developer]
+  1171→- [Muhammad Adnan](https://portfolio-orpin-nu-27.vercel.app) [Full Stack Developer | MERN, Nextjs, Nestjs]
+  1172→- [Muhammad Azlaan Zubair](https://www.mdazlaanzubair.com) [Frontend Developer]
+  1173→- [Muhammad Faheem Iqbal Faheem506Pk](https://faheem506pk.vercel.app) [Frontend Developer | Mern Stack Developer | Iot Enthusiast]
+  1174→- [Muhammad Furqan](https://iammuhammadfurqan.github.io/portfolio/) [Full Stack AI Engineer | RAG & Voice AI Specialist]
+  1175→- [Muhammad Hassan Nazar](https://hassannazar72.github.io/portfolio/)
+  1176→- [Muhammad Iqbal Nazulis](https://iqbalnzls.github.io/portfolio/) [Software Engineer | Backend]
+  1177→- [Muhammad Jahanzeb](https://jahanzeb.dev) [Mobile App Developer | React Native | Expo | Kotlin | NodeJS]
+  1178→- [Muhammad Muhaddis](https://muhaddis.info)
+  1179→- [Muhammad Murtaza](https://murtazasarwar.com)
+  1180→- [Muhammad Mustafiz Rahman](https://mustafizrahman.vercel.app) [Frontend Developer | Mern Stack Developer]
+  1181→- [Muhammad Rashid](https://iamrashy.netlify.app)
+  1182→- [Muhammad Saqib Atif](https://msaqibatifj.vercel.app) [AI/ML Engineer | Full Stack Developer]
+  1183→- [Muhammad Taha Nawab](https://taha-nawab-portfolio.vercel.app) [Full Stack Developer · AI/ML Engineer]
+  1184→- [Muhammad Tayyab](https://iamtayyab.com) [Full Stack Software Engineer]
+  1185→- [Muhammad Tufail Ahmed Khan](https://tufail.dev) [Lead Engineer | AI Engineer]
+  1186→- [Muhammad Ubaid Raza](https://mubaidr.js.org) [Sr. Software Engineer | Full Stack Developer | Chrome Extension Expert]
+  1187→- [Muhammed Ijlan](https://ijlan.dev)
+  1188→- [Muhammet Fatih Di̇Nç](https://mfatihdinc.com)
+  1189→- [Mukesh](https://themukesh.com) [Java,React, next.js, Full Stack Developer]
+  1190→- [Mukul Chugh](https://mukulchugh.com)
+  1191→- [Mushfiqur Rahman](https://mushfiq.xyz)
+  1192→- [Mustafa Yalçın](https://mylcin.vercel.app) [Front-End Developer]
+  1193→- [Mustapha El Alamy](https://alamy.vercel.app) [Full Stack Software Engineer]
+  1194→- [Mustapha Nkhili](https://mustapha-nkhili.web.app)
+  1195→- [Muzaffer Kadir Yilmaz](https://mkdir.dev)
+  1196→- [Muzammil Khalil](https://muzammalkhalil.github.io/My-personal-Portfolio/) [Wordpress Dev]
+  1197→- [Mwaki Denis](https://mwakidenis.pages.dev) [Prompt AI]
+  1198→- [Mydhily](https://mydhily-mr.github.io/portfolio/) [Embedded Developer | Electronics]
+  1199→
+  1200→## N
+  1201→
+  1202→- [Nabin Khair](https://www.nabinkhair.com.np)
+  1203→- [Nacho Caiafa](https://nachokai.github.io/rpg-cv)
+  1204→- [Nader Ferjani](https://nader.run)
+  1205→- [Nahid Hasan](https://mdnahidhasan.netlify.app)
+  1206→- [Naimur Reza](https://naimur-reza.vercel.app) [Software Engineer | Mid Level]
+  1207→- [Nandan Sai](https://nandan.engineer) [Full Stack Developer | AI Tools]
+  1208→- [Naresh Khatri](https://www.nareshkhatri.site)
+  1209→- [Naseem Khan](https://naseemkhan.dev) [Full Stack Developer | SaaS Builder | Freelancer]
+  1210→- [Natasha Pierre-Louis](https://www.natashasfolio.com) [Front-End Developer | Design Technologist | Ui/Ux Engineer]
+  1211→- [Nathan Simpson](https://nathansimpson.design)
+  1212→- [Naveed Ahmed](https://www.trixum.net)
+  1213→- [Naveed Sohail Gung](https://naveed-gung.dev) [Software Engineer]
+  1214→- [Naveen Kumar](https://naveenweb.site) [Full Stack Developer | MERN Stack]
+  1215→- [NaveenKumar](https://naveenkumarm.space) [Full Stack Developer]
+  1216→- [Nazia Shehnaz Joynab](https://geek-a-byte.github.io)
+  1217→- [Nazmus Sayad](https://sayad.dev)
+  1218→- [Neelanjan Chakraborty](https://neelanjan-chakraborty.github.io)
+  1219→- [Neev Gupta](https://neevgupta.com)
+  1220→- [Nemanja Pavlovic](https://nemanja.works) [Frontend Developer | Full Stack Developer | Software Engineer]
+  1221→- [Newton Yuan](https://newtonyuan.com) [Software Engineer | Full Stack Engineer]
+  1222→- [Nguyen Chanh Dang](https://chanhdang.com)
+  1223→- [Nicholas Gannon](https://nicholasgannon.io)
+  1224→- [Nick Gray](https://nickgray.net)
+  1225→- [Nico Bachner](https://nicobachner.com)
+  1226→- [Nico Van Zyl](https://nicovanzyl.com)
+  1227→- [Nicolas Nguyen](https://www.nic-nguyen.com)
+  1228→- [Nicolo Rebughini](https://nirebu.com)
+  1229→- [Nidal Ghonaim](https://www.nidal.dev) [Full Stack Developer | Designer]
+  1230→- [Nigam Prasad Sahoo](https://nigam-portfolio-2026.web.app) [Android & Full Stack Systems Engineer]
+  1231→- [Nikhil Kumar](https://routesguard.lovable.app/r/portfolio) [Full Stack Developer | Backend Developer]
+  1232→- [Nikhil Madaravena](https://www.nikhilmadaravena.me) [Full Stack Developer and Systems Engineer]
+  1233→- [Nikhila Koneru](https://nikhilakoneru.com) [Full Stack Developer | DevOps Engineer]
+  1234→- [Nikita Sobolev](https://sobolevn.me)
+  1235→- [Niko Soriano](https://n-cv.vercel.app)
+  1236→- [Nikunj Khitha](https://nikunj.codenex.dev) [Full Stack Gen AI Developer]
+  1237→- [Nilesh Kumar](https://nileshkumar.vercel.app)
+  1238→- [Nilesh Prajapat](https://itsnilesh.vercel.app) [App Developer]
+  1239→- [Nilkanth Patadiya](https://nilkanthpatadiya.vercel.app)
+  1240→- [Nimit Trevadiya](https://nimit-trevadiya.vercel.app) [Full Stack Developer]
+  1241→- [Nipun Jain](https://lucifernipun22.github.io)
+  1242→- [Niresh Shrestha](https://niresh.com.np)
+  1243→- [Nisarg Patel](https://nisarg.io)
+  1244→- [Nischal Dutt](https://nischaldutt.netlify.app)
+  1245→- [Nishant Banjade](https://nishantbanjade.com.np)
+  1246→- [Nishant Dewangan](https://nishantdewangan.vercel.app)
+  1247→- [Nishmika Ekanayaka](https://nishmika-dev.vercel.app) [Full Stack Developer | Junior]
+  1248→- [Nitesh Nagpal](https://niteshnagpal.com)
+  1249→- [Nitesh Seram](https://niteshseram.in)
+  1250→- [Nitika](https://my-portfolio-beryl-xi-81.vercel.app) [Graphic designer | Backend developer]
+  1251→- [Nitin Sahu](https://flawlessnitin.com) [Full Stack Engineer | Backend | Frontend]
+  1252→- [Nitish](https://nitishkr.fun)
+  1253→- [Noaman Ahmed](https://noamanahmed.com)
+  1254→- [Noel Young](https://noeljyoung.github.io/portfolio/) [Senior Software Engineer | Laravel Developer | Go Enthusiast]
+  1255→- [Nsk Reddy](https://nskr.dev) [Student | Freelancer | Aspiring Ai Engineer]
+  1256→- [Nurliman Diara](https://nurliman.dev)
+  1257→- [Nuwan Jaliyagoda](http://nuwanjaliyagoda.com)
+  1258→- [Nyamboga Hezron](https://www.nyambogahezron.dev) [Full Stack Developer | React, Node.js, TypeScript]
+  1259→
+  1260→## O
+  1261→
+  1262→- [Ohk Soe Htet](https://www.ohksoehtet.dev) [Software Engineer | Full Stack Developer]
+  1263→- [Oktay Shakirov](https://oktayshakirov.com)
+  1264→- [Oliver Granlund](https://olli.works)
+  1265→- [Olle Andreasson](https://oted.online) [Staff Engineer]
+  1266→- [Om Takale](https://omtakale.vercel.app)
+  1267→- [Om](https://omchaudhari1107.github.io)
+  1268→- [Omar Ashraf](https://portfollio-five-nu.vercel.app) [Frontend Developer]
+  1269→- [Omar Gastón Chalas](https://ogaston.com)
+  1270→- [Omargpax](https://omargpax.pages.dev)
+  1271→- [Omari Thompson-Edwards](https://omarileon.me)
+  1272→- [Opeyemi Obembe](http://obem.be/opeyemi)
+  1273→- [Oraz Gulchayew](https://orazgulcayew.vercel.app)
+  1274→- [Orion Dobos](https://oriondobos.com)
+  1275→- [Osama Islam](https://osamaislam.vercel.app)
+  1276→- [Oscar Tian](http://www.bluexguardian.com)
+  1277→- [Othmaro Fallas](https://othmaro.dev) [Software Architect | Founder of Filaxy Labs, Inc.]
+  1278→- [Oussama Bonnor](https://oussamabonnor1.github.io/portfolio)
+  1279→- [Oussama Bouchikhi](https://oussamabouchikhi.github.io)
+  1280→- [Oussama Sallak](https://www.osallak.tech)
+  1281→- [Owais Iqbal](https://iqbalowais.com) [Full Stack Developer / Generative Ai Engineer]
+  1282→- [Owono2001](https://myportfolio-b-type.onrender.com)
+  1283→
+  1284→## P
+  1285→
+  1286→- [Paal Stakvik](https://paalss.vercel.app)
+  1287→- [Pablo Conejos](https://www.pabloconejos.dev)
+  1288→- [Pablo Ramon](https://pabloramon.com.br)
+  1289→- [Pan Wei Lian](https://williamson922.github.io)
+  1290→- [Pandadev](https://pandadev.net)
+  1291→- [Pandiyan Murugan](https://pandiyancool.github.io/pandiyan.cool)
+  1292→- [Panhareach Phat](https://phatpanhareach.vercel.app)
+  1293→- [Pankaj Gaikar](https://pankajgaikar.com)
+  1294→- [Pankaj Kumar](https://pankaj-kumar-techie.github.io) [Software Engineer]
+  1295→- [Param Chaudhari](https://paramsc.dev)
+  1296→- [Parinith Mavurapu](https://parinithmavurapu.vercel.app) [Machine Learning & Full Stack Developer]
+  1297→- [Parish Khan](https://parish.cv) [Senior Software Developer | React, TypeScript, Frontend Architecture]
+  1298→- [Paritosh Khubchandani](https://paritosh-dev.vercel.app) [Full Stack Developer | React, Next.js, Django, FastAPI]
+  1299→- [Parth Kale](https://parkky.vercel.app) [AI Engineer]
+  1300→- [Parth Kaul](https://parthkaul-bit.github.io/portfolio)
+  1301→- [Parth Kothari](https://0xparthdev.netlify.app)
+  1302→- [Parth Mittal](https://parthmittal.netlify.app)
+  1303→- [Parth Sharma](https://parthh.in) [Full Stack & Ui/Ux Designer • Founder @ Rune]
+  1304→- [Pasindu Dilshan](https://pasi-d.me)
+  1305→- [Patricia Aas](https://patricia.no)
+  1306→- [Patrick Chiu](https://patrick-kw-chiu.github.io)
+  1307→- [Patrick Hyatt](https://www.patrickhyatt.com)
+  1308→- [Patrick Müller](https://p-mueller.dev) [Software Developer]
+  1309→- [Patrick Obermeier](https://www.patrickobermeier.at)
+  1310→- [Paul Henry Atienza](https://www.paulatienza.dev) [Software Engineer | Enterprise Java Developer]
+  1311→- [Paul Koeck](https://paul.koeck.dev)
+  1312→- [Paul Pietzko](https://www.paulpietzko.com)
+  1313→- [Paulo Oliveira](https://paul8liveira.is-a.dev)
+  1314→- [Pavan Srivatsav Valluru](https://pavansrivatsav.com) [Full Stack Developer]
+  1315→- [Pawaret Meungkaew](https://www.pawaret.dev)
+  1316→- [Pazindu Shane](https://pazindushane.github.io)
+  1317→- [Pep Alonso](https://pepalonso.com) [Software Engineer]
+  1318→- [Peter Kyale](https://studio44.is-a.dev) [Blockchain Developer | Web3]
+  1319→- [Peter Oravec](https://peteroravec.com) [Full Stack Developer]
+  1320→- [Peter Steinberger](https://steipete.me) (Creator of [Openclaw](https://openclaw.ai))
+  1321→- [Petros Dhespollari](https://peterdsp.dev) [iOS Engineer]
+  1322→- [Phat Tran Tan](https://portfolio-ttp.vercel.app) [Software Engineer | Frontend Developer]
+  1323→- [Philip Johnson](https://philipmjohnson.org)
+  1324→- [Philipe Almeida](https://palmeida.netlify.app)
+  1325→- [Philippe Fanaro](https://aquarifolio.vercel.app) [Full Stack Developer]
+  1326→- [Phpxcoder](https://phpxcoder.in)
+  1327→- [Phyo Min Thein](https://phyominthein.com) [Full Stack Developer | AI Engineer]
+  1328→- [Pierre Nel](https://pierre.io) [Full Stack Developer | Ux/Ui Designer]
+  1329→- [Pieter-Jan Scheir](https://www.pieterjanscheir.com)
+  1330→- [Pol Gubau Amores](https://polgubau.com)
+  1331→- [Poluianov Ivan](https://poluianov.com) [Senior Software Engineer]
+  1332→- [Poonam Chauhan](https://poo17nam.github.io/profile)
+  1333→- [Poorvaj Hinge](https://poorvajhinge.vercel.app) [DevOps and AIOps Software Engineer]
+  1334→- [Prajwol Karki](https://prajwolkarki.com.np)
+  1335→- [Prakash Jha](https://prakashjha.com) [Full Stack Dev.]
+  1336→- [Prakash Pun](https://prakashpun.me) [Software Engineer]
+  1337→- [Prakhar Mittal](https://stackbyprakhar.vercel.app) [Full Stack Developer | Problem Solver | AI & ML | React & Node.js Developer]
+  1338→- [Prakhar Yadav](https://prakharyxdev.vercel.app) [Full Stack Developer | Tech Content Creator]
+  1339→- [Pramesh Karki](https://karkipramesh.com.np)
+  1340→- [Pranav Arya](https://pranavarya.in) [Software Engineer]
+  1341→- [Pranay Bandaru](https://pranaybandaru.vercel.app) [Data Science]
+  1342→- [Pranshu Patel](https://pranshu05.vercel.app)
+  1343→- [Prashant Khandelwal](https://prashantk.dev)
+  1344→- [Prataya Silla](https://prataya-portfolio.vercel.app)
+  1345→- [Praveen Kumar Purushothaman](https://praveen.science) [Full Stack React Js Developer | Director Of Engineering]
+  1346→- [Praveen Kumar](https://praveengongada.com) [Software Development Engineer]
+  1347→- [Preet Suthar](https://preetsuthar.me)
+  1348→- [Prem Acharya](https://premacharya.vercel.app)
+  1349→- [Prem Gangadharan](https://premsg.info)
+  1350→- [Prem Prakash Sharma](https://premprakashsharma.vercel.app)
+  1351→- [Prince Bhayani](https://princeb.dev) [Full Stack Developer]
+  1352→- [Pritam Debnath](https://pridebnath.github.io/portfolio-v2) [Frontend Developer]
+  1353→- [Pritu Yadav](https://prituyadav.github.io)
+  1354→- [Priya Nayak](https://priya180975.github.io/portfolio)
+  1355→- [Priyabrata Singh](https://pmanifestoo.vercel.app)[Full Stack Developer | Ux/Ui Designer]
+  1356→- [Priyanshu Chauhan](https://priyanshuportfolioo.netlify.app) [Full Stack Developer]
+  1357→- [Priyanshu Singh](https://built-by-priyanshu.netlify.app)
+  1358→- [Pruthviraj Mundargi](https://pruthviraj-guddu.github.io)
+  1359→- [Puja Sridhar](https://pujasridhar.github.io) [Interactive Rag-Powered Terminal And Gui Portfolio.]
+  1360→- [Purnank Jadhav](https://purnankjadhav-portfolio.vercel.app) [Front-End Engineer]
+  1361→- [Purnendu Samanta](https://purnendusamanta.github.io/MyPortfolio/) [Android Application Developer | Flutter Developer]
+  1362→- [Purv Kabaria](https://purvkabaria.netlify.app)
+  1363→- [Pushkar Patel](https://thepushkarp.com)
+  1364→- [Pushpak Chhajed](https://pushpak1300.github.io)
+  1365→- [Puzant Bakjejian](https://puzant.netlify.app)
+  1366→
+  1367→## Q
+  1368→
+  1369→- [Qihang Feng](https://qfeng.beaverexp.com) [Software Engineering Student | Full Stack Development, Machine Learning]
+  1370→- [Qui Nguyen](https://www.lexnguyen.dev)
+  1371→- [Quint Wessels](https://quintwessels.com)
+  1372→
+  1373→## R
+  1374→
+  1375→- [Rabeeh](https://sayyedrabeeh.github.io/personal)
+  1376→- [Rabin Thami](https://www.rabinthami.com.np)
+  1377→- [Radiat Hossain Ridoy](https://radiat.netlify.app)
+  1378→- [Rafael Salazar](https://rafalazar.github.io)
+  1379→- [Rafael Santana](https://www.rafaelsantana.dev)
+  1380→- [Ragav](https://ragavs-profile.netlify.app)
+  1381→- [Rahul Gulabaji](https://rahulgulabaji.github.io) [Software Engineer]
+  1382→- [Rahul Gurujala](https://rahulgurujala.is-a.dev) [Full Stack Developer]
+  1383→- [Rahul Khatwani](https://rahulkhatwani.vercel.app) [Full Stack Developer]
+  1384→- [Rahul Kumar](https://rahulbaran.vercel.app)
+  1385→- [Rahul Kushwaha](https://raahullkushwaha.dev) [Full Stack Developer | Java | Spring Boot]
+  1386→- [Rahul Mehta](https://rahulmehta.dev)
+  1387→- [Rahul Sawant](http://raalzz.com)
+  1388→- [Raj Aryan](https://rajxryan.vercel.app)
+  1389→- [Raj Chhalotrte](https://raj-portfolio101.netlify.app)
+  1390→- [Raj Kalsariya](https://www.freezemoment.co.uk) [Photographer]
+  1391→- [Raj Sharma](https://www.rajsh.in) [Software Engineer]
+  1392→- [Rajan Bhattarai](https://cdrrazan.com)
+  1393→- [Rajekevin](https://rajekevin.fr)
+  1394→- [Rajesh Pal](https://rajs.app) [Full Stack Developer | AI Enthusiast]
+  1395→- [Rajiv Mahto](https://rajiv-portfolio-dev.vercel.app) [Software Engineer | Python, Django, Automation]
+  1396→- [Rajneesh Tiwari](https://myselfraj.com) [Software Developer | Creative Technologist & AI Engineer]
+  1397→- [Rajveer Singh](https://rajveersingh24.vercel.app) [AI/ML Engineer]
+  1398→- [Rakesh Adak](https://rakesh404.vercel.app) [Animated Portfolio | GSAP | Student | Backend Dev]
+  1399→- [Rakesh Kannepelli](https://portfolio-ruby-tau-62.vercel.app) [AI / ML and Full Stack Developer]
+  1400→- [Rakesh Kumar Gupta](https://rakesh.arcavio.com)
+  1401→- [Rakibul Islam](https://rakibul-islam-hasib.web.app)
+  1402→- [Ralf Müller](https://fiveandahalfstars.ninja/rdmueller.html)
+  1403→- [Raman Ramanouski](https://ratu.dev)
+  1404→- [Ramesh Kumar](https://rameskum.com)
+  1405→- [Rameshwar Bhagwat](https://www.rameshwarbhagwat.me) [Full Stack Developer]
+  1406→- [Ramin Rezaei V1](https://raminrezaei.se)
+  1407→- [Ramin Rezaei V2](https://raminr77.vercel.app)
+  1408→- [Ramiz](https://my-portfolio-pied-xi.vercel.app)
+  1409→- [Ramzi Bouzaiene](https://ramzibouzaiene.vercel.app) [Software Engineer | Full Stack Developer]
+  1410→- [Raphaël Giraud](https://toukoum.fr) [AI Sofware Engineer]
+  1411→- [Rasyid Nuruddin](https://thesimpanze.github.io/Portofolio-Rasyid) [Front-End Developer]
+  1412→- [Ravi Bhushan Kumar](https://ravibhushan-portfolio.vercel.app) [Full Stack Developer | Mern]
+  1413→- [Raymond Valdepeñas](https://raymondvaldepenas-dev.vercel.app) [Full Stack Developer | Aiot & Embedded Systems | Junior Software Engineer]
+  1414→- [Raymond Valencia](https://paolo1231.github.io)
+  1415→- [Raziel Rodrigues](https://www.razielrodrigues.dev)
+  1416→- [Reagan Hsu](https://reaganhsu.com) [Full Stack Developer]
+  1417→- [Redoyanul Haque](https://www.redoyanulhaque.me) [AI Engineer | Full Stack Developer | Python Programmer]
+  1418→- [Reeya Gupta](https://reeyadev.vercel.app) [Full Stack Developer]
+  1419→- [Remco Stoeten](https://remcostoeten.nl) [Frontend Engineer | Graphic Design Degree]
+  1420→- [Remi Jara](https://www.remi-jara.fr)
+  1421→- [Remy Jouni](https://remyjouni.dev) [Frontend Developer & Ui/Ux Designer]
+  1422→- [Renan Silva](https://devrenansilva.netlify.app) [Full Stack Developer]
+  1423→- [Renjith Abraham](https://renjith.com)
+  1424→- [Rensith Udara](https://rensithudara.github.io/portfolio)
+  1425→- [Revan Azra](https://portoku0091.dpdns.org) [Frontend Dev]
+  1426→- [Rhenz Rhenz Portfolio](https://rhenzportfolio.vercel.app)
+  1427→- [Riccardo Venturini](https://riccardoventurini.dev)
+  1428→- [Richard Hill](https://www.rhdigital.co.uk) [Digital Designer]
+  1429→- [Richard Porter](https://richardporter.dev) [Full Stack Developer | Laravel | Vue | React]
+  1430→- [Rick Hanlon](https://rickhanlonii.github.io)
+  1431→- [Ricky Serrano](https://rickyserrano.dev) [Help Desk Grunt | Next.js, React, SpringBoot, Full Stack]
+  1432→- [Ridwan Ajanaku](https://olakunle.dev) [Frontend Software Engineer]
+  1433→- [Rifat Ishtiyak](https://rifat-ishtiyak.web.app)
+  1434→- [Rifqisakha](https://www.rifqisakha.my.id) [Frontend Developer, Designer, Ui/Ux]
+  1435→- [Riley Shaw](https://rileyjshaw.com)
+  1436→- [Rimenes Ribeiro](https://rimenesribeiro.com)
+  1437→- [Rimon Chowdhury](https://rimonchowdhury.netlify.app)
+  1438→- [Rishav](https://v0idrsh.vercel.app)
+  1439→- [Ritesh Bucha](https://bucharitesh.in) [Full Stack Developer]
+  1440→- [Rito Chabalala](https://ritochabalala.github.io) [Software Engineer | Full Stack & AI / GenAI Engineer]
+  1441→- [Rituparna Warwatkar](https://rituparnawarwatkar.com) [Sde@Aws Ec2, Berlin]
+  1442→- [Rizan Bhandari](https://acchyut.com.np) [Researcher & Full Stack Developer]
+  1443→- [Rizwan Shah](https://rizwanshah9792.github.io/Portfolio)
+  1444→- [Robin Mastromari](http://robinmastromarino.com) [Ui/Ux Designer]
+  1445→- [Robiul Hasan](https://www.robiulhasan.dev)
+  1446→- [Rohit Kumar Ranjan](https://rohitkumarranjan.in) [Cyber Security]
+  1447→- [Rohit Kumar Sahoo](https://rohitksahoo.vercel.app) [Systems Architect | Backend Developer]
+  1448→- [Rohit Kushwaha](https://rohitk06.vercel.app)
+  1449→- [Rohit Raj](https://rohit-raj.netlify.app)
+  1450→- [Rohit Singh](https://rohitsinghworks.vercel.app) [Software & Web Developer | Next.js, MERN & Full Stack]
+  1451→- [Rohit Singh](https://rohitwork.vercel.app) [Software Engineer | Next.js, MERN]
+  1452→- [Rohit Solanki](https://rohitsolanki.me)
+  1453→- [Rohit Soni](https://rohitsoni007.github.io/portfolio) [Full Stack, Mern, Reactnative]
+  1454→- [Rohit Wadhwa](https://github.com/rohit-wadhwa)
+  1455→- [Roland Taylor](http://rolandixor.pro)
+  1456→- [Rolind Roy](https://rolind.me) [DevOps]
+  1457→- [Roman Sendziuk](https://portfolio-romsendz.vercel.app)
+  1458→- [Roman Smunyov](https://romanisthere.github.io)
+  1459→- [Ronak Bokaria](https://ronakjain2012.netlify.app)
+  1460→- [Ronny Coste](https://ronnycoste.com)
+  1461→- [Roshan Kr Soni](https://roshankrsoni.github.io)
+  1462→- [Roshan Kunwar](https://roshankunwar.com.np) [Researcher | Engineer]
+  1463→- [Roshan Parajuli](https://roshanparajuli.com.np) [Senior Engineer | Technical Project Manager]
+  1464→- [Ruban Gino Singh](https://www.rubangino.ca) [AI Engineer | AI Systems Builder | Full Stack AI Developer]
+  1465→- [Rumman Srummanf](https://srummanf.vercel.app)
+  1466→- [Rutansh Chawla](https://rutansh.is-a.dev) [Software Engineer]
+  1467→- [Rutik Kulkarni](https://www.crio.do/learn/portfolio/rutikkulkarni2001)
+  1468→- [Ryan Aguiar](https://my-portfolio-rho-indol-29.vercel.app)
+  1469→- [Ryan Burgess](http://ryanburgess.com)
+  1470→- [Ryan Chen](https://ryanyychen.github.io/portfolio) [Student]
+  1471→- [Ryan Fitton](https://ryanfitton.co.uk)
+  1472→- [Ryan Ma](https://yutengma.me/work-experience) [SoC Power Engineer At Apple]
+  1473→- [Ryan Maclean](http://ryanmaclean.com)
+  1474→- [Ryan Pereira](http://ryanpereira.me)
+  1475→
+  1476→## S
+  1477→
+  1478→- [SE Jihad](https://sejihad.vercel.app) [Full Stack Developer]
+  1479→- [Saad Mehmood](https://iamsaadmehmood.com) [Full Stack Software Developer]
+  1480→- [Saad](https://saadarqam.vercel.app)
+  1481→- [Saahil](https://saahild.com)
+  1482→- [Saaketh Jella](https://www.saakethj.in) [Associate Software Engineer]
+  1483→- [Saavan Gajjar](https://www.saavangajjardev.in) [Software Engineer | Full Stack]
+  1484→- [Sabarish](https://www.sabarish.in)
+  1485→- [Sabbir Ahmed Shawon](https://sabbirshawon.com) [Full Stack Software Developer]
+  1486→- [Sabbir Ahmed](https://sabbirahmed.net) [Full Stack Developer]
+  1487→- [Sabin Ranabhat](https://sawin.com.np) [Senior Mobile Developer]
+  1488→- [Sabittwa Banerjee](https://strangelytrue.vercel.app)
+  1489→- [Sachin Srinivasan](https://s8sachin.github.io)
+  1490→- [Saeid Doroudi](https://saeiddoroudi.ir)
+  1491→- [Safal Narshing Shrestha](https://safalnarshing.com.np) [ML/AI Engineer]
+  1492→- [Sagar Adulkar](https://sagar-adulkar.vercel.app)
+  1493→- [Sagar Betkar](https://sagarbetkar.netlify.app)
+  1494→- [Sagar Bhusal](https://www.sagarb.com) [Expert System Admin And DevOps Engineer.]
+  1495→- [Sagar Chopda](https://sagarchopda757.github.io/developer-portfolio) [Software Engineer - Mern,GenAi]
+  1496→- [Sagar Giri](https://girisagar46.github.io)
+  1497→- [Sagar Gupta](https://sagargupta.online/portfolio-react/) [Cloud Consultant at AWS | Full Stack Developer]
+  1498→- [Sagar Khurana](https://hellosagar.vercel.app)
+  1499→- [Sagar Mude](https://sagarmude.netlify.app)
+  1500→- [Sahib Hernández](https://www.presoftcore.com) [Software Engineer & Music Producer]
+  1501→- [Sahil Bajaj](https://sahilbajajportfolio.vercel.app) .[Full Stack Developer]
+  1502→- [Sahil Bhatane](https://sahilbhatane.vercel.app) [Ai/Ml Engineer]
+  1503→- [Sahil Kapoor](https://sahilkapoor.com)
+  1504→- [Sahil Khan](https://sahil-site-chi.vercel.app) [Full Stack Developer]
+  1505→- [Sahil](https://sahil500-portfolio.netlify.app)
+  1506→- [Sai Ganesh](https://my-portfolio-iota-mauve-22.vercel.app) [Full Stack Developer, Ui/Ux Designer And Adobe Tools]
+  1507→- [Sai Sudheer Dontha](https://github.com/saisudhir14)
+  1508→- [Sai Teja](https://saiteja13427.github.io)
+  1509→- [Sai Terukula](https://saiterukula.com) [DevOps Engineer]
+  1510→- [Saibramha Narsingoju](https://saibramhanarsingoju.github.io) [Software Engineer]
+  1511→- [Said Kharboutli](https://saidk.io)
+  1512→- [Saif Ur Rehman](https://saifwebdev.netlify.app)
+  1513→- [Saiful Alam](https://msar.me)
+  1514→- [Saikiran Somanagoudar](https://www.saikiransomanagoudar.com)
+  1515→- [Saim Shafique](https://saimshafique.com) [Frontend Developer]
+  1516→- [Sairithik Komuravelly](https://heysai.dev) [Full Stack Engineer | AI Integration & Tooling]
+  1517→- [Saitheja Komalla](https://saitheja20.github.io/Portfolio)
+  1518→- [Sakib Mansuri](https://sakib-m.me) [Software engineer/AI developer]
+  1519→- [Sakib Rahman](https://rsakib.com) [Software Engineer]
+  1520→- [Saksham Agarwal](https://skshamagarwal.github.io)
+  1521→- [Sakshi Jaiswal](https://sakshi.is-cool.dev) [Full Stack Developer | Next.Js | Ui/Ux]
+  1522→- [Sam Foreman](https://samforeman.me) [Computational Scientist]
+  1523→- [Samarth Batra](https://batrasamarth.com) [Software Developer]
+  1524→- [Samarth Kadam](https://samarthkadam.vercel.app)
+  1525→- [Samarth Kosta](https://xamarth.pp.ua)
+  1526→- [Sambhu Babu](https://sambhusbabu.com) [Frappe & ERPNext Developer]
+  1527→- [Sameer Agarwal](https://www.elite-lord.com) [Computer Science Student | Software Intern]
+  1528→- [Sameer](https://sameer27.netlify.app)
+  1529→- [Samik Malhotra](https://samikmalhotra.netlify.app)
+  1530→- [Samrat Mitra](https://lionelsamrat10.github.io)
+  1531→- [Samrin Jaji](https://samrinjaji.github.io/my-portfolio/) [Frontend Developer | Web Applications]
+  1532→- [Samrit Mukherjee](https://samrit.dev) [Full Stack Dev | AI Dev | Product Dev]
+  1533→- [Samuel Alewi](https://krash-cod3.github.io) [Backend Engineer and Web Automation Expert]
+  1534→- [Samuel Ezra](https://www.samuelezranas.codes) [Full Stack & Mobile Developer | Tech Student & Enthusiast]
+  1535→- [Sanajit Jana](https://sanajitjana.github.io)
+  1536→- [Sandeep Mallick](https://sandeepmallick.github.io/sandeepportfolio/)
+  1537→- [Sandeep Panigrahi](https://sandeepdot1.github.io)
+  1538→- [Sandeep Singh](https://portfolio-seven-bice-pdn04n7l52.vercel.app) [Full Stack Developer]
+  1539→- [Sanee Itas](https://saneeitas.netlify.app)
+  1540→- [Sangle Sudarshan](https://sanglesudarshan.vercel.app)
+  1541→- [Sanjiv Thapa](https://portfolio.sanjivthapa.com.np/home) [Backend Developer]
+  1542→- [Sankalp Tharu](https://sankalptharu.com.np)
+  1543→- [Sanket Chaudhari](https://sanketchaudhari.in) [Full Stack Developer | AI & Data Science Engineer]
+  1544→- [Sanskar Suryawanshi](https://010101-sans.is-a.dev) [Full Stack Architect]
+  1545→- [Santosh Yadav](http://santoshyadav.dev)
+  1546→- [Sanyam Kumar](https://sanyam.dev)
+  1547→- [Saptarshi Mandal](https://saptarshimandal1618.framer.ai)
+  1548→- [Sarang](https://srng.dev)
+  1549→- [Sarker Ayon](https://www.thenicedev.xyz)
+  1550→- [Sarker Mohammad Riduan](https://devfolio-riduan.vercel.app) [Software Engineer]
+  1551→- [Saroj Pradhan](https://pradhansaroj.com.np)
+  1552→- [Sarshij Karn](https://sarshijkarn.com.np) [Electronics,Communication & Information Engineer]
+  1553→- [Sartaj Alam](https://sak03.github.io/sartaj.dev)
+  1554→- [Saswata Dutta](https://saztech.org)
+  1555→- [Saswata Mondal](https://saswatamondal.me)
+  1556→- [Sathwik Yellapragada](https://www.sathwiky.dev) [Full Stack Developer]
+  1557→- [Satish Jhanwer](https://satishjhanwer.dev) [Frontend Architect | AI & ML Engineer]
+  1558→- [Satish Vaishnav](http://satishvaishnav.in)
+  1559→- [Satyam Gupta](https://imlolman.github.io)
+  1560→- [Saurabh Daware](https://www.saurabhdaware.in)
+  1561→- [Saurabh Nemade](https://www.nemade.eu) [Staff Engineer)
+  1562→- [Saurabh Patil](https://saurabhpatil.netlify.app) [Code Craftsman]
+  1563→- [Saurabh Singh](https://saurabh-works.netlify.app)
+  1564→- [Saurabh Talele](https://saurabhtalele.com) [Full Stack developer]
+  1565→- [Saurabh Verma](https://saurabhv749.github.io) [Full Stack Developer]
+  1566→- [Saurav](https://sauravmh.com)
+  1567→- [Savan Rathod](https://portfolio-8xwk.vercel.app)
+  1568→- [Sawyer Hollenshead](https://www.sawyer.soy)
+  1569→- [Sayan Adhikary](https://www.sayanadhikary.me) [Full Stack Mern]
+  1570→- [Sayan Pramanik](https://sayanpramanik2012.github.io/Portfolio)
+  1571→- [Sayandeep Majumdar](https://sayandeepmajumdar.github.io) [Software Engineer]
+  1572→- [Sayantan Basu](https://sayantan-basu.vercel.app)
+  1573→- [Sayed Anowar](https://sayedanowar.netlify.app) [Freelance Web Developer]
+  1574→- [Sayeed Shorif](https://sayeeed-shorif.vercel.app) [FrontEnd Web Developer]
+  1575→- [Sayyed](https://sayyedrabeeh.github.io/portfoliyo/) [Full Stack Developer]
+  1576→- [Sayyid Marvan](https://sayyidmarvanvt.vercel.app)
+  1577→- [Schalk Venter](https://schalkventer.me)
+  1578→- [Schleidens Dev](https://schleidens.netlify.app)
+  1579→- [Scott Spence](https://scottspence.com)
+  1580→- [Sebastian Cherny](https://sebascherny.github.io)
+  1581→- [Sebbie Chanzu](https://sebbie-chanzu.vercel.app) [Backend, DevOps And Machine Learning Engineer]
+  1582→- [Serdar Salim](https://serdarsalim.com) [Automation Engineer]
+  1583→- [Sergei Chestakov](https://sergei.com)
+  1584→- [Sergio Sanchez](https://sdsanchezm.github.io) [.Net And Java Dev]
+  1585→- [Serhii Nazarov](https://www.serhii-nazarov.com) [Senior Front-End | Full Stack Engineer]
+  1586→- [Seth Hall](https://sethhallcreative.com)
+  1587→- [Seunghun Bang](https://seunghun-website.vercel.app)
+  1588→- [Seyhun Akyurek](https://www.seyhunakyurek.com)
+  1589→- [Seyoon Puvi](https://seyoonpuvi.github.io/personal-portfolio)
+  1590→- [Sezer](https://www.imsezer.com) [Machine Learning/Robotics Engineer, Photography Amateur]
+  1591→- [Shaan Khan](https://www.shaankhan.dev)
+  1592→- [Shafiuzzaman](https://shafisma.me) [Full Stack Developer | UI/UX]
+  1593→- [Shahan Arshad](https://shahan-arshad.github.io) [Full Stack Developer]
+  1594→- [Shaheen Amjed](https://shaheen-amjed.vercel.app) [Full Stack Web Developer]
+  1595→- [Shahid Shaikh](http://shahidshaikh.com)
+  1596→- [Shahrukh Anwar](https://shahrukhanwar.vercel.app) [Senior Full Stack Developer]
+  1597→- [Shailendra Singh](https://singhshailendra.in)
+  1598→- [Shakhzhakhan Maxudbek](https://args.tech)
+  1599→- [Shakir Ali](https://shakiraliswe.com) [Full Stack Developer]
+  1600→- [Shalon Fernando](https://shalon.vercel.app) [Software Engineer]
+  1601→- [Shankumar Pitta](http://shankumar.is-a.dev)
+  1602→- [Shannon Crabill](http://shannoncrabill.com)
+  1603→- [Shanthosh Krishnakumar](https://drmsweb.com)
+  1604→- [Shanto Joseph](https://shantojoseph.com) [Full Stack | Developer]
+  1605→- [Sharif Rahat](https://sharifrahat.com) [Full Stack Developer]
+  1606→- [Sharif](https://developersharif.github.io/me/) [Full Stack Engineer]
+  1607→- [Sharon Yi](https://sharon-yi.com) [Frontend Developer]
+  1608→- [Sharuk Sayyed](https://sayyed-sharuk-portfolio.vercel.app) [Frontend Developer]
+  1609→- [Shashank Kumar Chaudhary](https://my-portfolio-shashank-crypto.vercel.app)
+  1610→- [Shashank Shet](https://shashank-shet.vercel.app)
+  1611→- [Shashi Kant](https://shashikantportfolio.web.app) [Full Stack Developer]
+  1612→- [Shaun Furtado](https://shaunfurtado.is-a.dev)
+  1613→- [Shaurya Chandhoke](https://shauryachandhoke.com/?utm_source=github&utm_medium=social&utm_campaign=portfolio) [Software Engineer | Machine Learning Engineer]
+  1614→- [Shawn Kurtnelle Lewis](https://shawnklewis.com) [Augmented Software Engineer | Systems Architect]
+  1615→- [Shazeb Khan](https://shazeb-portfolio.vercel.app) [AI Engineer | Full Stack Developer]
+  1616→- [Shefali](https://shefali.dev)
+  1617→- [Shihablabs](https://shihablabs.vercel.app) [Full Stack Developer / Software Engineer]
+  1618→- [Shikhar Gupta](https://shikhar97.github.io)
+  1619→- [Shiva Raj Paudel](https://shivarajpaudel.com.np)
+  1620→- [Shivam Garg](https://shivamgarg82.github.io/Portfolio)
+  1621→- [Shivam Kashyap](https://shivampro.vercel.app)
+  1622→- [Shivam Raj](https://shivxmr.netlify.app)
+  1623→- [Shivesh Chaturvedi](https://shivesh1606.github.io/portfolio)
+  1624→- [Shivram Sambhus](https://shivi.io)
+  1625→- [Shivy Patel](https://shivypatel.com) [Full Stack Developer]
+  1626→- [Shomi Khan](https://shomi-khan.github.io)
+  1627→- [Shourov Paul](https://shourov-paul.github.io) [Electronics Engineer | Embedded Systems]
+  1628→- [Shrestha Mishra](https://shresthamishra.vercel.app) [Software Engineer | CS @ University Of Texas At Austin]
+  1629→- [Shrey Asthana](https://shrey-asthana-portfolio.netlify.app)
+  1630→- [Shrey Varshney](https://shreyvarshney.pages.dev) [Software Engineer | Full Stack Developer]
+  1631→- [Shreya Saraswat](https://shreya-saraswat-portfolio.vercel.app) [Frontend Developer | ReactJs]
+  1632→- [Shreyas Raviprakash](https://portfolio-vfee.vercel.app) [Full Stack Developer]
+  1633→- [Shubhadeep Mahapatra](https://shubhadeepsec.github.io) [Cybersecurity]
+  1634→- [Shubham 404](https://shubham-404.vercel.app) [Crafting Code with Purpose | Student]
+  1635→- [Shubham Chaturvedi](https://shu8ham.netlify.app)
+  1636→- [Shubham Dey](https://shubhamdey01.github.io) [Student | AI/ML | Data Science]
+  1637→- [Shubham Gaur](https://shubhamessier.github.io/portfolio)
+  1638→- [Shubham Tarade](https://coder-shanks.github.io)
+  1639→- [Shubham Vandara](https://shubhamvandara.netlify.app) [Full Stack Developer]
+  1640→- [Shubhanshu Singh](https://shubhanshusingh.com) [Platform Engineer, Enterprise Architect, Founder @ exemplar.dev]
+  1641→- [Shuvam Manna](http://shuvam.xyz)
+  1642→- [Siddharth Chattoraj](https://siddharthchattoraj.com) [Full Stack Developer | Production Designer]
+  1643→- [Siddharth Roy](https://siddharthroy.com)
+  1644→- [Siddharth](https://sudosidd.dev) [Game Developer]
+  1645→- [Siem Van Bree](https://siemvanbree.nl) [Siem Van Bree - Software Developer]
+  1646→- [Silas Rodrigues](https://silasrodrigues.vercel.app)
+  1647→- [Simon Aytes](https://saytes.io) [Senior Data Scientist | AI/ML, Software Engineering]
+  1648→- [Simon Fereshetyan](https://fereshetyan.space) [Software Engineer / DevOps]
+  1649→- [Simon Knott](https://simonknott.de)
+  1650→- [Siraj AL Zahran](https://sirajalzahran.com) [Software Engineer | Tech Artisan]
+  1651→- [Siva Vignesh](https://siva-vignesh.github.io/portfolio)
+  1652→- [Sixtus Miracle Agbo](https://www.sixtusagbo.dev)
+  1653→- [Siyana Zdravkova](https://szwebdeveloper.netlify.app)
+  1654→- [Slimaeus](https://slimaeus.github.io) [.NET Developer]
+  1655→- [Soham Penshanwar](https://thesoham2203.vercel.app)
+  1656→- [Soham Sarkar](https://sohamsarkar.com) [Builder | Tech | Product]
+  1657→- [Sohanuzzaman Soad](https://ssoad.github.io) [Software Engineer | Mobile App Developer | AI Engineer]
+  1658→- [Sohayel Mahmud](https://sohayelmahmud.github.io) [Computer Science Student| Competitive Programmer]
+  1659→- [Somenath Sau](https://somenathsau.github.io) [Data Analyst | gen AI | Cloud]
+  1660→- [Sonu Hansda](https://sonu-hansda.netlify.app) [Full Stack Developer]
+  1661→- [Soufiane El Hamri](https://www.soufiane-elhamri.com) [Full Stack Developer]
+  1662→- [Souilah Moncef](https://moncef37i.github.io/portfolio/) [Full Stack Web Developer | Algeria]
+  1663→- [Soumyajit Basak](https://soumyajitbasak.netlify.app) [Software Developer]
+  1664→- [Soumyajit Behera](https://soumyajit.vercel.app)
+  1665→- [Sourabh Kothari](https://sourabhkothari.vercel.app)
+  1666→- [Sourav Dey](https://souravdey.space)
+  1667→- [Sourav Dutta](http://i-am-souravdutta.firebaseapp.com)
+  1668→- [Sree Godavarthi](http://sreegodavarthi.github.io)
+  1669→- [Sreenitya Thatikunta](https://portfolio-sreenitya.vercel.app)
+  1670→- [Sri Anjaneyam](https://srianjaneyam.me)
+  1671→- [Srihari Kulkarni](https://srihari-k-portfolio.vercel.app)
+  1672→- [Srijan Baniyal](https://srijanbaniyal.com) [Full Stack Developer]
+  1673→- [Ste O'Neill](https://steoneill.dev)
+  1674→- [Stefan Bohacek](https://fourtonfish.com)
+  1675→- [Stefan Topalovic](https://www.stefantopalovic.com)
+  1676→- [Stephanie Lin](https://lin-stephanie.github.io)
+  1677→- [Stimmie](https://www.stimmie.dev) [Software Engineer | Next.js]
+  1678→- [Stimmie – web portfolio](https://web.stimmie.dev) [Freelance Developer | Nuxt]
+  1679→- [Stuart Blackler](https://codewithstu.tv) [Principal Software Engineer | AWS | .NET]
+  1680→- [Stéphane Chan Hiou Kong](https://www.chan-stephane.me)
+  1681→- [Subhajit Kar](https://next-portfolio-tan-ten.vercel.app) [Full Stack Developer]
+  1682→- [Subhan Nadeem](https://subhan-dev-portfolio.vercel.app)
+  1683→- [Subhasish Das](https://subhasish-portfolio.vercel.app)
+  1684→- [Subrat Dwivedi](https://subratdwivedi.dev) [Software Engineer | Full Stack Developer]
+  1685→- [Sudarshan Rai](https://sudarshanrai.com.np) [Full Stack Developer]
+  1686→- [Sudeep Ranjan Sahoo](https://iamsrs.com) [Business Architecture Analysts | ERP Systems]
+  1687→- [Sudev Thapa Magar](https://www.sudevmagar.tech)
+  1688→- [Suhail Roushan](https://suhailroushan.com)
+  1689→- [Sujal Bedre](https://sujal-bedre.vercel.app) [Ai/Ml Dev && Mern-Stack Dev]
+  1690→- [Sumeet](https://full-stack-liard-eight.vercel.app)[Software Developer]
+  1691→- [Sumonta Saha Mridul](https://sumonta056.github.io)
+  1692→- [Sunil Band](https://www.sunilband.com) [Frontend Engineer]
+  1693→- [Sunil Mahato](https://mahatosunil.com.np) [Android Developer | Kotlin]
+  1694→- [Supratik Bhowal](https://supratikb23.github.io) [Ai/Ml Student | Junior Researcher]
+  1695→- [Suraj Kumar Nanda](https://www.surajkumarnanda.com) [Senior DevOps Engineer]
+  1696→- [Suraj Savle](https://surajsavle.in) [Full Stack Developer]
+  1697→- [Suraj Yadav](https://suraj-yadav0.github.io/terminal-portfolio/) [Software Engineer | Ubuntu Touch Developer]
+  1698→- [Suvojit Konar](https://portfolio-ten-olive-gldao60wxb.vercel.app) [Senior Software Engineer | Backend Developer | AI Enthusiast]
+  1699→- [Swagata Ganguly](https://swagata.tech) [Full Stack Developer with GEN AI]
+  1700→- [Swaroop Vyawahare](https://swaroop.codes) [Full Stack Developer]
+  1701→- [Swayam Kesarkar](https://nerd-swayam.vercel.app) [Nerd | Machine Learning | CyberSecurity
+  1702→- [Syauqi Suhaimi](https://portfolio-syauqi.vercel.app)
+  1703→- [Syed Aashiq Ahamed](https://www.syedahamed.in) [Software Development Engineer | Frontend Engineer]
+  1704→- [Syed Abdul Aman](https://p-r-e-m-i-u-m.github.io/AmanGenAI/) [Generative AI Developer | LLMs | Python]
+  1705→- [Syed Muhammad Abdullah Ahsan](https://linktr.ee/abdullahahsan)
+  1706→- [Syed Muhammad Saad Bukhari](https://saadbukhari.vercel.app) [Software Developer | Polygot Programmer]
+  1707→- [Syed Omer Ali](https://syedomer.me) [Software Engineer | DevSecOps Engineer]
+  1708→- [Syed Saad](https://syedsaad.dev) [Software Engineer]
+  1709→- [Syed Syab Ahmad Link Tree](https://linktr.ee/syedsyab)
+  1710→- [Syed Syab Ahmad Portfolio](https://syab.tech)
+  1711→- [Syed Zain Ul Abideen](https://www.szain.co) [Full Stack Developer]
+  1712→]
+  1713→
+  1714→## T
+  1715→
+  1716→- [Tadashi Amano](https://tadashiamano.vercel.app)
+  1717→- [Taiizor](https://github.com/Taiizor) [.Net Developer]
+  1718→- [Talha Kılıç](https://talhakilic.com.tr) [Junior Frontend Developer]
+  1719→- [Tanay Shah](https://tanayshah.dev) [AI Engineer | Agent Infrastructure · Founding-Engineer Reps · NYC]
+  1720→- [Tanish Rai](https://tanishrai.dev) [Software Developer]
+  1721→- [Tanisha Gupta](https://tanishagupta1.github.io/Tanisha-Gupta-portfolio)
+  1722→- [Tariqul Islam](https://tariqulislamrc.vercel.app) [Technical Project Manager and Tech Lead | Agile/Scrum delivery | SaaS, ERP and multi-tenant platforms | Cross-functional team leadership | Laravel, Node.js, React | Open to remote]
+  1723→- [Tarun](https://tarunms.netlify.app)
+  1724→- [Techfolios](https://techfolios.github.io)
+  1725→- [Tejas Gupta](https://www.tejas-gupta.com)
+  1726→- [Tejas Jadhav](https://teeejaey.github.io)
+  1727→- [Tek Kshetri](http://tekkshetri.com.np)
+  1728→- [Thanh Tran](https://thanhtran-portfolio.vercel.app) [Software Engineer]
+  1729→- [Thea Choem](https://thea.juniorise.com)
+  1730→- [Thea Mushambadze](https://highflyer910.github.io)
+  1731→- [Thekaushikgoswami](https://thekaushikgoswami.github.io)
+  1732→- [Thiago Sousa](https://github.com/ThiagoSousa81) [Cryptographer - Full Stack Developer]
+  1733→- [Thibaud Dervily](https://www.thibaud-dervily.fr)
+  1734→- [Thibault Mathian](https://thibault.sh)
+  1735→- [Thierry Bungaroo](https://crackedontiti.github.io) [Software Developer & Software Engineer]
+  1736→- [Thinh Ngo](https://thinhcorner.com)
+  1737→- [Thomas David](https://thomas-david-portfolio.netlify.app)
+  1738→- [Thomas Havlik](https://thavlik.dev) [Software Architect | Medical Student]
+  1739→- [Tiago Hermano](https://tiagohermano.dev)
+  1740→- [Tiago Leite](https://www.tiagocreator.com)
+  1741→- [Tibor Ignéczi](https://igneczitibor.hu) [Full Stack Developer]
+  1742→- [Tien Truong Mars Truong](https://marstruong.com) [Flutter Developer |Software Developer]
+  1743→- [Tim Jones](https://timmoth.com)
+  1744→- [Tim Maes](https://www.tim-maes.com) [Full Stack Developer]
+  1745→- [Tim Stanton](https://www.tim-stanton.dev)
+  1746→- [Timmy O'Mahony](https://timmyomahony.com) [Full Stack Developer]
+  1747→- [Tinotenda Mhedziso](https://tinotenda-mhedziso.pages.dev) [Software Developer]
+  1748→- [Tj Klint](https://tjklint.github.io)
+  1749→- [Tomás Martinez](https://tomasmartinez.xyz)
+  1750→- [Tomáš Đinh](https://tomasdinh.cz) [Full Stack Developer]
+  1751→- [Torben Korb](https://www.digital-creative.de)
+  1752→- [Travis Fischer](https://transitivebullsh.it)
+  1753→- [Triet Thai](https://katatnt.github.io/portfolio/) [Senior DevOps Engineer]
+  1754→- [Trisha Darure](https://trishadar.github.io/Portfolio/#about) [Full Stack Engineer]
+  1755→- [Tristan Chin](https://www.chintristan.io)
+  1756→- [Truong Thanh Long](https://portfolio-thanhlong.vercel.app/en) [Frontend Developer]
+  1757→- [Tsiry Sandratraina](https://tsiry-sandratraina.com)
+  1758→- [Tuncay Ölmez](https://setrathex.com.tr) [Computer Programming Student | Web Apps & Developer Tools]
+  1759→- [Tushar Kanjariya](https://tusharkanjariya.me) [Full Stack Developer]
+  1760→- [Tushar Singh Bisht](https://tusharsinghbisht.github.io)
+  1761→- [Tushar Singh](https://tusharsingh110.github.io/My-Portfolio)
+  1762→- [Tushar Umbarkar](https://tusharumbarkar.space) [Software Engineer | GenAI & Agentic Systems]
+  1763→- [Tvoosai](https://www.tvoosai.dev) [Freelance Mobile, Web & Backend Developer]
+  1764→
+  1765→## U
+  1766→
+  1767→- [Ubeyidah](https://ubeyidah.tech)
+  1768→- [Uday Ahire](https://udayahireexe.vercel.app) [Design Engineer | Frontend Developer]
+  1769→- [Uday Bagda](https://terminal-portfolio-seven-black.vercel.app)
+  1770→- [Uday Lunawat](https://udaylunawat.github.io)
+  1771→- [Uday](https://portfoliov3-puce.vercel.app) [React, Typescript, Tailwindcss, Node.Js]
+  1772→- [Ujjal Sigdel](https://www.ujjalsigdel.com.np)
+  1773→- [Ujjwal Shukla](https://ujjwalportfolio2.vercel.app)[Full Stack Developer | Ui/Ux Designer]
+  1774→- [Ujjwal Soni](https://ujjwalsoni-portfolio.vercel.app) [Full Stack Developer]
+  1775→- [Ulysse Pavloff](https://pavloffulysse.com)
+  1776→- [Umesh Nagare](https://umeshnagare.com)
+  1777→- [Utkarsh Aggarwal](https://utkarshaggarwal.vercel.app)
+  1778→- [Utkarsh Maurya](https://utkarshs-terminal.netlify.app)
+  1779→- [Utkarsh Satav](https://utkarshsatav.netlify.app) [Full Stack Developer]
+  1780→- [Utsav Adhikari](https://utsavadhikari07.com.np) [Full Stack Developer]
+  1781→- [Utsav Ghimire](https://www.utsavghimire.com.np)
+  1782→- [Uygar Polat](https://uygarpolat.com) [Software Engineer]
+  1783→- [Uğur Atmaca](https://uguratmacacv.web.app)
+  1784→
+  1785→## V
+  1786→
+  1787→- [Vaibhav Baranwal](https://vaibhavbaranwal.me) [Backend/ML Developer]
+  1788→- [Vaibhav Jaiswal](https://vaibhavjaiswal.vercel.app/#)
+  1789→- [Vaibhav Padmani](https://vi0650.github.io)
+  1790→- [Vaibhav Prajapat](https://vai-portfolio.netlify.app)
+  1791→- [Vaibhav Raj](https://vaibhav5860.vercel.app) [Full Stack Developer | MERN]
+  1792→- [Vaibhav Singh](http://vaibhavsingh97.com)
+  1793→- [Vaidhyanathan](https://vaidhyanathansm.netlify.app)
+  1794→- [Valentin Gil](https://vgil.fr) [Student]
+  1795→- [Valentin Lefrançois](https://valentinlefrancois.dev) [Senior Full Stack Engineer]
+  1796→- [Vallarasu](https://vallarasuk.com) [React, Next.Js Full Stack Developer]
+  1797→- [Valter Negreiros](https://valternegreiros.com) [Senior Mobile Software Engineer]
+  1798→- [Vamshi Kumar](https://thvvamshi-dev.onrender.com) [Software Engineer | Backend & Full Stack Developer]
+  1799→- [Vamsi Indugu](https://vamsiindugu.vercel.app)
+  1800→- [Vamsi Krishna Chandaluri](https://vamsi-krishna-portfolio.vercel.app)
+  1801→- [Vansh Agarwal](https://portfolio-2-0-murex-three.vercel.app) [Full Stack Developer | AI & Agentic Systems]
+  1802→- [Vansh Mehta](https://vansh-mehta-portfolio.vercel.app)
+  1803→- [Vanshaj Rawat](https://portfolio-vanshaj-rawat.onrender.com)
+  1804→- [Varinder Singh](https://varinder148.github.io/portfolio)
+  1805→- [Varun Dey](https://varundey.me)
+  1806→- [Varun Ragunathan](https://varunr.dev) [Full Stack Developer | AI Adoption, Velocity & 0-1]
+  1807→- [Vasudev Katariya](https://vasudev7891.github.io/Portfolio/) [Software Engineer | Java & DSA | Full Stack (MERN)]
+  1808→- [Vatsal Patel](https://vatsalpatel.vercel.app) [Software Developer | Ai/Ml Engineer]
+  1809→- [Vatsal Shah](https://vatsalshah.in)
+  1810→- [Vauth](https://vauth.github.io/hueco)
+  1811→- [Vauzher](https://vauzher.dev) [Full Stack Developer | AI]
+  1812→- [Vedant Athavale](https://vedantathavale.webflow.io)
+  1813→- [Vedant Milind Athavale](http://vedant-athavale.byethost31.com/portfolio.html?i=1)
+  1814→- [Vedas Dixit](https://vedas-desktop.vercel.app)
+  1815→- [Veerendra Dwivedi](https://veerendra-portfolio-seven.vercel.app) [ DevOps Engineer]
+  1816→- [Vertanzil](https://vertanzil.github.io)
+  1817→- [Vibhor Arya](https://vibhorarya12.vercel.app)
+  1818→- [Victor Vento](https://victorvento.net) [Software Developer | .NET and JavaScript]
+  1819→- [Vidushan Chooriyakumaran](https://vidu.sh/an)
+  1820→- [Vighnesh Raut](https://vighnesh153.dev)
+  1821→- [Vignesh Devendran](https://vigneshdevendran.pages.dev) [Software Developer | Python, Full Stack JavaScript/TypeSript, Ruby on Rails | FLOSS Enthusiast]
+  1822→- [Vijay Verma](https://vjy.me)
+  1823→- [Vikas Chauhan](https://vikaschauhan.vercel.app)
+  1824→- [Vikas Ukani](https://vikas-ukani.github.io)
+  1825→- [Vinay Katikireddy](https://vinaykatikireddy.is-a.dev) [Cybersecurity, Full Stack Developer]
+  1826→- [Vinay Kumar](https://n4ryn.com) [Full Stack Developer]
+  1827→- [Vinay Somawat](https://vinaysomawat.github.io)
+  1828→- [Vineet Saraf](https://coastalvinny.dev)
+  1829→- [Vinit Shahdeo](https://vinitshahdeo.com)
+  1830→- [Viraj Mavani](https://virajmavani.dev) [Full Stack Engineer | AI Engineer]
+  1831→- [Viren Hirpara](https://www.virenhirpara.com) [Python Developer | Digital Forensic Expert]
+  1832→- [Vishal Bhangare](https://vishalbhangare.netlify.app)
+  1833→- [Vishal Bhosle](https://vishalb.dev) [Expert Full Stack Software Developer]
+  1834→- [Vishal Kumar Singh](https://vishalvoid.com) [Full Stack Developer]
+  1835→- [Vishal Rai](https://vishalrai.netlify.app)
+  1836→- [Vishal Sharma](https://snick0128.github.io/snick0128/) [Vishal]
+  1837→- [Vishal Singh](https://vi5hal.vercel.app) [Full Stack Developer (Mern)]
+  1838→- [Vishnu Sharma](https://vs-code-cloud.github.io)
+  1839→- [Vishvaas Kumar](https://vishvaas.dev) [Cat | Chomik]
+  1840→- [Vishwanath](https://frozenhearth.vercel.app)
+  1841→- [Vishwasa Navada](https://vishwas.tech)
+  1842→- [Vitaliy Ivanov](https://vitaliy.vercel.app)
+  1843→- [Vito Sartori](https://vito.io)
+  1844→- [Vitor Forbrig](https://forbrig.github.io)
+  1845→- [Vivek Choudhary](https://vivekportfoliopersonal.vercel.app) [Full Stack Engineer | AI Engineer]
+  1846→- [Vivek Chudasama](https://vivekchudasama-2004.github.io/portfolio)
+  1847→- [Vivek Ghodadra](https://vivek-ghodadra.web.app) [React Native, ReactJs, NodeJs Developer]
+  1848→- [Vivek Jaiswal](https://www.vivekjaiswal.me) [Software Archutect | Ai/Ml Expert]
+  1849→- [Vivek Patel Ubuntu](http://vivek9patel.github.io)
+  1850→- [Vivek Patel](http://vivek9patel.com)
+  1851→- [Vivek Raval](https://mrthree.netlify.app) [App | Ios | Web | Ai & Ml Engineer]
+  1852→- [Vladimir Rybalsky](https://alevoldon.com) [AI Builder & Creative Technologist]
+  1853→- [Vladyslav Shtatskyi](https://www.techinz.dev) [Full Stack Developer]
+  1854→- [Vm](https://vmthedev.web.app)
+  1855→- [Vrushali Patil](https://vrushali.in) [QA Engineer | Manual, Automation & API Testing]
+  1856→- [Vyom Dubey](https://vmoyd.github.io/portfolio-app) [Vmoy]
+  1857→
+  1858→## W
+  1859→
+  1860→- [Wadi3 El-Wardy](https://wadi3.codes) [Full Stack Developer | Typescript, React.js, Python]
+  1861→- [Wajahat Ali Mir](https://wajahat-ali-mir-dev.github.io) [Native App Developer]
+  1862→- [Wajahat Ali Mir](https://wajahat-ali-mir-dev.vercel.app) [React Native Developer]
+  1863→- [Walker Smith](https://walkersmith.me)
+  1864→- [Walter Veriza](https://walter-veriza.vercel.app) [Senior Product Owner | Product Manager & PMO]
+  1865→- [Wasib Sattar](https://wasibsattar.com) [AI Engineer]
+  1866→- [Wesker Shek](https://weskershek.com) [Full Stack/Creative Developer]
+  1867→- [Whilmar Bitoco](https://whilmarbitoco.vercel.app) [Software Developer | Web & Cloud]
+  1868→- [William Thanh Long](https://long18.github.io) ([@Long18](https://github.com/Long18))
+  1869→- [Wilson Costa](https://wilsoncosta-portfolio.vercel.app) [Backend Engineer | Full Stack Developer]
+  1870→- [Wilson Mun](https://rebrand.ly/wilsonmun)
+  1871→- [Wilson Tu](https://dumbyoodoodo.github.io/wilsonportfolio.github.io/)
+  1872→- [Wisit Longsida](https://wisit-blog.vercel.app/about)
+  1873→- [Wyatt Hansen](https://www.wyatthansen.dev)
+  1874→
+  1875→## X
+  1876→
+  1877→- [Xqyet](https://xqyet.dev) [Full Stack Developer]
+  1878→
+  1879→## Y
+  1880→
+  1881→- [Yagyaraj Lodhi](https://yagyaraj.com) [Full Stack AI Developer]
+  1882→- [Yaksh Bambhroliya](https://yakshcore.vercel.app) [Full Stack Developer]
+  1883→- [Yared Tekileselassie](https://yared.vercel.app)
+  1884→- [Yaroslav Lebedenko](https://portfolio-nailheart.vercel.app)
+  1885→- [Yash Datir](https://yashdatir.github.io/profile-os)
+  1886→- [Yash Johri](https://yash1200.github.io)
+  1887→- [Yash Nandvana](https://yashnandvana.in) [Full Stack Developer | Software Engineer]
+  1888→- [Yash Palav](https://yashpalav.vercel.app) [Full Stack Dev]
+  1889→- [Yashas Majmudar](https://yashashm.dev) [Flutter | Full Stack | AI]
+  1890→- [Yashita Namdeo](https://yashitanamdeo.github.io)
+  1891→- [Yashwanth Patam](https://yashwanth-patam-portfolio.vercel.app) [Backend Developer | Engineer | Freelancer]
+  1892→- [Yassine Ben Zriouil](https://ybz.vercel.app) [Full Stack-Dev]
+  1893→- [Yassine Erradouani](https://yerradouani.me) [Data Engineer | Data Analyst | BI Consultant]
+  1894→- [Yassine Oularbi](https://yassineoularbi.github.io)
+  1895→- [Yatharth Dixit](https://yath.dev) [Backend/Full Stack Engineer | AI Products]
+  1896→- [Yeabsira Tarekegn](https://yeabsiras-portfolio.vercel.app)
+  1897→- [Yechiel Kalmenson](https://yechiel.me)
+  1898→- [Yeshwanth Krishna](https://yeshwanth-kr.github.io) [Full Stack Dev]
+  1899→- [Yoav](https://yoav.xyz)
+  1900→- [Yocrrz/Aditya](https://yocrrz.is-a.dev) [Js | Cybersecurity | Full Stack dev]
+  1901→- [Yog Prajapati](https://www.yogprajapati.site) [AI/ML Engineer | Full Stack]
+  1902→- [Yogesh Choudhary Paliyal](https://yogeshpaliyal.com)
+  1903→- [Yogesh Saini](https://saini-yogesh.github.io/Portfolio)
+  1904→- [Yogi Arif Widodo](https://yogiveloper.com) [Full Stack Software Engineer | Newbie Hacker]
+  1905→- [Yohannes Getachew](https://johngech.netlify.app) [Full Stack Developer | Software Engineer]
+  1906→- [Younes Megaache](https://younes-megaache.com) [Software Developer]
+  1907→- [Yubraj Khatri](https://www.yubrajkhatri.com.np) (Full Stack/Ai Developer)
+  1908→- [Yuelin Liu](https://www.liuyuelin.dev) [Full Stack Developer]
+  1909→- [Yuji Sato](https://yujisatojr.github.io/react-portfolio-template)
+  1910→- [Yuri Faria](https://windows87.github.io)
+  1911→- [Yush Bharti](https://aayushbharti.vercel.app) [Full Stack Developer | Freelancer]
+  1912→- [Yuvin Raja](https://yuvinraja.vercel.app)
+  1913→- [Yvan Noah](https://gigalab.tech)
+  1914→
+  1915→## Z
+  1916→
+  1917→- [Zachary Hamm](https://zacharyhamm.com)
+  1918→- [Zahid Mushtaq](https://devzahid.in) [Full Stack AI Developer]
+  1919→- [Zaid Rakhange](https://zaid.impiclabs.com) [Gen AI Engineer | Founder @ImpicLabs]
+  1920→- [Zangwei Zheng](https://zangwei.dev) [Full Stack Developer | Ai Researcher]
+  1921→- [Zaryab Mahmood](https://zubbihawk.netlify.app) [Full Stack Developer]
+  1922→- [Zayar Shein](https://zayarshein.com) [Full Stack Developer | Software Engineer]
+  1923→- [Zeel Bhanderi](https://zeelbhanderi.netlify.app) [Expert Flutter Developer & FlutterFlow]
+  1924→- [Zheng Robert](https://www.robert.hase-zheng.net)
+  1925→- [Zion Emond](https://zionemond.dev) [Software Engineer]
+  1926→- [Ziyad](https://ziyadsk.github.io/portfolio-V2)
+  1927→- [Zobaidul Kazi](https://zobkazi.github.io)
+  1928→- [Zonayed Ahmed](https://zonayed.me)
+  1929→- [Zubayer Hossain Patowari](https://zubayer-sigma.vercel.app) [Ai Engineer]
+  1930→- [Zulfiqar Alam](https://zulfiqaralam18.github.io)
+  1931→- [Zuned Aalim](https://zunedaalim.com) [Full Stack Web Developer]
+  1932→- [Zyon Tiangson](https://zyon-portfolio.vercel.app) [.Net Developer]
+  1933→- [Zzlly Potie](http://valentinpotie.github.io/portfolio)
+  1934→

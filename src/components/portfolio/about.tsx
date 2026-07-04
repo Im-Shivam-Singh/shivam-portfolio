@@ -17,6 +17,7 @@ import {
   experiences,
   educations,
 } from "@/lib/portfolio-data";
+import { SectionHeading } from "@/components/portfolio/section-heading";
 
 function useCountUp(target: number, run: boolean, duration = 1400) {
   const [value, setValue] = useState(0);
@@ -87,20 +88,11 @@ export function About() {
     <section id="about" className="relative px-4 py-24 sm:py-28">
       <div className="mx-auto max-w-6xl">
         {/* heading */}
-        <motion.div
-          initial={{ y: 24, opacity: 0 }}
-          whileInView={{ y: 0, opacity: 1 }}
-          viewport={{ once: true, margin: "-80px" }}
-          transition={{ duration: 0.5 }}
-          className="mb-12 text-center"
-        >
-          <p className="mb-3 text-xs font-medium uppercase tracking-[0.3em] text-primary">
-            Get to know me
-          </p>
-          <h2 className="text-3xl font-bold tracking-tight text-white sm:text-5xl">
-            About Me
-          </h2>
-        </motion.div>
+        <SectionHeading
+          eyebrow="Get to know me"
+          title="About Me"
+          className="mb-12"
+        />
 
         <div className="grid gap-10 lg:grid-cols-2 lg:gap-14">
           {/* LEFT: bio + stats */}

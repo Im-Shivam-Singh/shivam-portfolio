@@ -187,6 +187,13 @@
 }
 .animate-pulse-ring { animation: pulse-ring 2s infinite; }
 
+@keyframes fadeOut {
+  0% { opacity: 0; }
+  15% { opacity: 1; }
+  80% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
 @keyframes shimmer {
   0% { background-position: -200% 0; }
   100% { background-position: 200% 0; }

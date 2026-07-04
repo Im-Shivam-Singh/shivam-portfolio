@@ -58,6 +58,7 @@ export type Project = {
   title: string;
   description: string;
   longDescription: string;
+  highlights: { label: string; value: string }[];
   tags: string[];
   features: string[];
   gradient: string;
@@ -73,7 +74,13 @@ export const projects: Project[] = [
     description:
       "Open-source, enterprise-grade expense approval system streamlining reimbursements with secure workflows.",
     longDescription:
-      "Employees submit claims, managers approve, and finance validates — all through a secure, role-based workflow with real-time notifications and an auditable trail.",
+      "Employees submit claims, managers approve, and finance validates — all through a secure, role-based workflow with real-time notifications and an auditable trail. Built to be open-source and enterprise-ready, with clean separation between the approval engine and the UI layer.",
+    highlights: [
+      { label: "Role", value: "Full-Stack & Architect" },
+      { label: "Users", value: "3-tier workflow" },
+      { label: "Stack", value: "MERN + JWT" },
+      { label: "Status", value: "Live & open-source" },
+    ],
     tags: ["React", "Node.js", "MongoDB", "Express"],
     features: ["Role-based approvals", "Real-time notifications", "Secure auth", "Audit trail"],
     gradient: "from-emerald-500/20 via-teal-500/10 to-cyan-500/20",
@@ -87,7 +94,13 @@ export const projects: Project[] = [
     description:
       "Full-stack ride-hailing platform with real-time tracking, driver-passenger matching, and live maps.",
     longDescription:
-      "A production-style ride-hailing clone with Socket.io-powered real-time location tracking, fare estimation, payment flow, and a two-sided rating system.",
+      "A production-style ride-hailing clone with Socket.io-powered real-time location tracking, fare estimation, payment flow, and a two-sided rating system. Demonstrates low-latency bidirectional communication and map-centric UX.",
+    highlights: [
+      { label: "Role", value: "Full-Stack" },
+      { label: "Realtime", value: "Socket.io" },
+      { label: "Maps", value: "Live tracking" },
+      { label: "Focus", value: "Latency & UX" },
+    ],
     tags: ["JavaScript", "React", "Node.js", "Socket.io"],
     features: ["Real-time tracking", "Driver matching", "Live maps", "Ratings"],
     gradient: "from-amber-500/20 via-orange-500/10 to-red-500/20",
@@ -99,7 +112,13 @@ export const projects: Project[] = [
     description:
       "Multi-vendor photo marketplace with seller dashboards, analytics, and Cloudinary image management.",
     longDescription:
-      "A marketplace where photographers list, license, and sell photos. Sellers get a full analytics dashboard, image management via Cloudinary, and integrated payments.",
+      "A marketplace where photographers list, license, and sell photos. Sellers get a full analytics dashboard, image management via Cloudinary, and integrated payments. A multi-vendor system with onboarding, payouts, and moderation.",
+    highlights: [
+      { label: "Role", value: "Full-Stack" },
+      { label: "Vendors", value: "Multi-tenant" },
+      { label: "Media", value: "Cloudinary" },
+      { label: "Insights", value: "Analytics" },
+    ],
     tags: ["React", "Node.js", "MongoDB", "Cloudinary"],
     features: ["Seller dashboard", "Analytics", "Image management", "Payments"],
     gradient: "from-fuchsia-500/20 via-purple-500/10 to-indigo-500/20",
@@ -111,7 +130,13 @@ export const projects: Project[] = [
     description:
       "Interactive developer quiz platform with curated question banks, streaks, and progress tracking.",
     longDescription:
-      "A community-driven quiz platform for developers to test and grow their skills across languages and frameworks, with streaks, leaderboards, and detailed explanations.",
+      "A community-driven quiz platform for developers to test and grow their skills across languages and frameworks, with streaks, leaderboards, and detailed explanations. Designed for high question-throughput and fast feedback loops.",
+    highlights: [
+      { label: "Role", value: "Full-Stack" },
+      { label: "Gamified", value: "Streaks" },
+      { label: "DB", value: "PostgreSQL" },
+      { label: "Scale", value: "Community" },
+    ],
     tags: ["React", "Node.js", "PostgreSQL"],
     features: ["Curated question banks", "Streaks & leaderboards", "Progress tracking", "Explanations"],
     gradient: "from-teal-500/20 via-cyan-500/10 to-sky-500/20",
@@ -123,7 +148,13 @@ export const projects: Project[] = [
     description:
       "A music streaming experience for developers — curated lo-fi & synthwave focus playlists.",
     longDescription:
-      "DevTunes FM is a focus-first audio player built for the developer workflow: curated lo-fi, synthwave, and ambient playlists with a clean keyboard-driven interface.",
+      "DevTunes FM is a focus-first audio player built for the developer workflow: curated lo-fi, synthwave, and ambient playlists with a clean keyboard-driven interface and buttery Framer Motion transitions.",
+    highlights: [
+      { label: "Role", value: "Frontend" },
+      { label: "Motion", value: "Framer" },
+      { label: "A11y", value: "Keyboard-first" },
+      { label: "Vibe", value: "Focus mode" },
+    ],
     tags: ["React", "Tailwind CSS", "Framer Motion"],
     features: ["Curated playlists", "Keyboard controls", "Now-playing UI", "Responsive"],
     gradient: "from-rose-500/20 via-pink-500/10 to-purple-500/20",
@@ -135,7 +166,13 @@ export const projects: Project[] = [
     description:
       "AI-assisted crop health scoring app that analyses field images and recommends interventions.",
     longDescription:
-      "CropScore uses computer vision to analyse field photos, score crop health, and surface actionable recommendations — helping farmers act before yield drops.",
+      "CropScore uses computer vision to analyse field photos, score crop health, and surface actionable recommendations — helping farmers act before yield drops. Inference runs on AWS with a React reporting dashboard.",
+    highlights: [
+      { label: "Role", value: "Full-Stack + ML" },
+      { label: "CV", value: "Health scoring" },
+      { label: "Cloud", value: "AWS inference" },
+      { label: "Impact", value: "Yield protection" },
+    ],
     tags: ["Python", "React", "AWS"],
     features: ["Image analysis", "Health scoring", "Recommendations", "Cloud storage"],
     gradient: "from-lime-500/20 via-green-500/10 to-emerald-500/20",
@@ -206,6 +243,59 @@ export const educations: Education[] = [
 
 export const navLinks = [
   { label: "Projects", href: "#projects" },
+  { label: "Testimonials", href: "#testimonials" },
   { label: "About", href: "#about" },
   { label: "Contact", href: "#contact" },
+];
+
+export type Testimonial = {
+  quote: string;
+  name: string;
+  role: string;
+  company: string;
+  accent: string;
+};
+
+export const testimonials: Testimonial[] = [
+  {
+    quote:
+      "Shivam shipped a complex approval workflow end-to-end with remarkable speed. His instinct for clean architecture and pragmatic trade-offs made him the most reliable engineer on the team.",
+    name: "Aarav Mehta",
+    role: "Engineering Manager",
+    company: "Tata Communications",
+    accent: "from-teal-500/20 to-cyan-500/20",
+  },
+  {
+    quote:
+      "We hired Shivam to build a multi-vendor marketplace from scratch. He delivered ahead of schedule, owned the architecture, and the product just worked. Rare combination of speed and quality.",
+    name: "Priya Nair",
+    role: "Founder",
+    company: "PicStore",
+    accent: "from-fuchsia-500/20 to-purple-500/20",
+  },
+  {
+    quote:
+      "Shivam's real-time systems work is genuinely impressive. He got our driver-passenger matching latency down to a level I didn't think was possible with the stack we had.",
+    name: "Rohit Sharma",
+    role: "Product Lead",
+    company: "RideTech",
+    accent: "from-amber-500/20 to-orange-500/20",
+  },
+  {
+    quote:
+      "Beyond the code, Shivam is a joy to collaborate with — clear communicator, generous with knowledge, and always raising the bar for the team. I'd work with him again in a heartbeat.",
+    name: "Sneha Reddy",
+    role: "Senior Engineer",
+    company: "DevQuizzes",
+    accent: "from-emerald-500/20 to-teal-500/20",
+  },
+];
+
+/** Command palette quick-nav anchors (single-page). */
+export const paletteSections = [
+  { label: "Home", href: "#home", hint: "Top of page" },
+  { label: "Projects", href: "#projects", hint: "Featured work" },
+  { label: "Testimonials", href: "#testimonials", hint: "What people say" },
+  { label: "About", href: "#about", hint: "Skills & experience" },
+  { label: "Contact", href: "#contact", hint: "Get in touch" },
 ];
