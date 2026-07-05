@@ -1,73 +1,33 @@
 "use client";
 
 /**
- * Scroll-following Three.js energy beam shaped like a REALISTIC cursive
- * "shivam" signature, drawn HORIZONTALLY across the center of the viewport.
+ * Scroll-following Three.js energy beam shaped EXACTLY like the handwritten
+ * "shivam" signature (traced from upload/shivam.png).
  *
- * The signature is authored as a single continuous, flowing cursive stroke
- * (connected letters + a separate i-dot + a trailing flourish). It is sampled
- * into 3D points and laid out horizontally (writing direction → world X).
+ * The signature's ink centerline was extracted (skeletonized + gap-bridged +
+ * simplified + resampled) into `SIGNATURE_PATH` in src/lib/signature-path.ts.
+ * This component builds a TubeGeometry along those points and drives:
+ *   - a bright orb that travels the path as you scroll (the signature
+ *     "writes itself" from start to end),
+ *   - a separate i-dot that lights up the moment the orb passes it,
+ *   - leaking white particles,
+ *   - a flaring pulse + burst at each section boundary.
  *
- * As you scroll, a bright energy orb travels along the signature left → right.
- * The "lit" portion of the signature grows from the start to the orb — the
- * name literally writes itself in glowing white light. The orb leaks white
- * particles and, as it crosses each section boundary, fires a flaring pulse
- * ring + particle burst. The i-dot lights up the moment the orb passes it.
- *
- * Monochrome (white/silver) to match the premium black & white theme.
- * Desktop-only (>= 768px) and disabled for prefers-reduced-motion.
+ * Premium black & white. Desktop-only (>= 768px), respects reduced-motion.
  */
 
-import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
+import { useEffect, useMemo, useRef, useSyncExternalStore } from "react";
 import { Canvas, useFrame } from "@react-three/fiber";
 import * as THREE from "three";
+import {
+  SIGNATURE_PATH,
+  SIGNATURE_DOT,
+  SIGNATURE_DOT_INDEX,
+} from "@/lib/signature-path";
 
 const SECTION_IDS = ["home", "projects", "testimonials", "about", "contact"];
 const NODE_COUNT = SECTION_IDS.length;
 const PARTICLE_COUNT = 380;
-const SAMPLE_N = 220;
-const XSPAN = 6.0; // signature half-width in world units
-const HEIGHT_AMP = 0.62; // signature half-height in world units
-
-/**
- * A single continuous, flowing cursive stroke for "shivam" (horizontal).
- * Baseline y≈100, x-height y≈58, ascender y≈34. Flourish swoosh at the end.
- * The i-dot is rendered separately (see `iDot`).
- */
-const SHIVAM_PATH =
-  // s: open spiral
-  "M 30 70 " +
-  "C 10 70 6 48 26 46 " +
-  "C 48 44 46 76 28 80 " +
-  "C 12 84 18 60 36 58 " +
-  // rise into h (tall ascender)
-  "C 50 56 60 36 84 38 " +
-  "C 106 40 100 98 94 110 " +
-  // h arch
-  "C 88 122 70 114 78 100 " +
-  "C 86 86 94 106 114 104 " +
-  // i body (small bump; dot drawn separately)
-  "C 126 103 124 86 138 90 " +
-  "C 150 93 146 108 160 104 " +
-  // v: dip to a point and back up
-  "C 174 100 182 130 206 130 " +
-  "C 230 130 222 100 246 94 " +
-  // a: oval bowl + right stem
-  "C 262 88 274 78 284 90 " +
-  "C 294 102 276 112 270 100 " +
-  "C 266 92 282 88 292 86 " +
-  "C 302 84 306 100 312 108 " +
-  // m: three humps
-  "C 320 96 330 88 336 102 " +
-  "C 342 88 352 88 358 102 " +
-  "C 364 88 374 88 380 102 " +
-  // flourish underline swoosh — long, rises then loops back
-  "C 390 116 440 124 488 118 " +
-  "C 528 113 556 130 578 112 " +
-  "C 596 98 566 140 532 130";
-
-/** svg coordinates of the i-dot (sits above the i body). */
-const I_DOT_SVG = { x: 132, y: 44 };
 
 type ScrollState = { progress: number; sections: number[] };
 const scroll: ScrollState = { progress: 0, sections: [] };
@@ -128,79 +88,6 @@ function makeCircleTexture(): THREE.Texture {
   return tex;
 }
 
-type Sampled = { points: THREE.Vector3[]; dot: THREE.Vector3; dotIdx: number };
-
-/**
- * Samples the cursive "shivam" SVG path into ordered 3D points laid out
- * horizontally: writing direction → world X, letter height → world Y.
- * Also maps the separate i-dot into world space and finds its nearest
- * sample index (so it can light up as the orb passes).
- */
-function sampleShivamPath(): Sampled {
-  const ns = "http://www.w3.org/2000/svg";
-  const svg = document.createElementNS(ns, "svg");
-  svg.setAttribute("width", "0");
-  svg.setAttribute("height", "0");
-  svg.style.position = "absolute";
-  svg.style.left = "-9999px";
-  svg.style.top = "0";
-  const path = document.createElementNS(ns, "path");
-  path.setAttribute("d", SHIVAM_PATH);
-  svg.appendChild(path);
-  document.body.appendChild(svg);
-
-  let len = 0;
-  try {
-    len = path.getTotalLength();
-  } finally {
-    /* keep attached until measured */
-  }
-  if (!len || !isFinite(len)) len = 1000;
-
-  const raw: { x: number; y: number }[] = [];
-  for (let i = 0; i < SAMPLE_N; i++) {
-    const pt = path.getPointAtLength((i / (SAMPLE_N - 1)) * len);
-    raw.push({ x: pt.x, y: pt.y });
-  }
-  document.body.removeChild(svg);
-
-  let minX = Infinity,
-    maxX = -Infinity,
-    minY = Infinity,
-    maxY = -Infinity;
-  for (const p of raw) {
-    if (p.x < minX) minX = p.x;
-    if (p.x > maxX) maxX = p.x;
-    if (p.y < minY) minY = p.y;
-    if (p.y > maxY) maxY = p.y;
-  }
-  const spanX = Math.max(1, maxX - minX);
-  const midY = (minY + maxY) / 2;
-  const halfH = Math.max(1, (maxY - minY) / 2);
-
-  const mapX = (sx: number) => ((sx - minX) / spanX) * (2 * XSPAN) - XSPAN;
-  const mapY = (sy: number) => -((sy - midY) / halfH) * HEIGHT_AMP;
-
-  const points = raw.map(
-    (p) => new THREE.Vector3(mapX(p.x), mapY(p.y), 0)
-  );
-
-  const dot = new THREE.Vector3(mapX(I_DOT_SVG.x), mapY(I_DOT_SVG.y), 0);
-
-  // nearest sample index to the dot's X (used to light the dot as orb passes)
-  let dotIdx = 0;
-  let best = Infinity;
-  for (let i = 0; i < points.length; i++) {
-    const d = Math.abs(points[i].x - dot.x);
-    if (d < best) {
-      best = d;
-      dotIdx = i;
-    }
-  }
-
-  return { points, dot, dotIdx };
-}
-
 type Sim = {
   velocities: Float32Array;
   life: Float32Array;
@@ -208,14 +95,15 @@ type Sim = {
   base: Float32Array;
 };
 
-function Scene({ sampled }: { sampled: Sampled }) {
-  const { points, dot, dotIdx } = sampled;
+const DOT_POS = new THREE.Vector3(SIGNATURE_DOT[0], SIGNATURE_DOT[1], 0);
+
+function Scene({ points }: { points: THREE.Vector3[] }) {
   const N = points.length;
 
   const particleGeo = useMemo(() => {
     const positions = new Float32Array(PARTICLE_COUNT * 3);
     const colors = new Float32Array(PARTICLE_COUNT * 3);
-    const start = points[0] ?? new THREE.Vector3(-XSPAN, 0, 0);
+    const start = points[0] ?? new THREE.Vector3(0, 0, 0);
     for (let i = 0; i < PARTICLE_COUNT; i++) {
       positions[i * 3] = start.x;
       positions[i * 3 + 1] = start.y;
@@ -285,7 +173,7 @@ function Scene({ sampled }: { sampled: Sampled }) {
   const lastNode = useRef(-1);
   const burst = useRef(0);
   const lastBuilt = useRef(-1);
-  const orbPos = useRef(new THREE.Vector3(-XSPAN, 0, 0));
+  const orbPos = useRef(new THREE.Vector3(points[0]?.x ?? 0, points[0]?.y ?? 0, 0));
   const tmpA = useRef(new THREE.Vector3());
   const tmpB = useRef(new THREE.Vector3());
 
@@ -304,14 +192,14 @@ function Scene({ sampled }: { sampled: Sampled }) {
     orbPos.current.lerpVectors(tmpA.current, tmpB.current, f);
     const oy = orbPos.current;
 
-    // Rebuild bright (lit) tube as the orb advances (writes-itself L→R).
+    // Rebuild bright (lit) tube as the orb advances (writes-itself).
     const buildIdx = Math.min(N - 1, i0 + 1);
     if (buildIdx !== lastBuilt.current && buildIdx >= 1) {
       lastBuilt.current = buildIdx;
       const sub = points.slice(0, buildIdx + 1);
       if (sub.length >= 2) {
         const curve = new THREE.CatmullRomCurve3(sub);
-        const seg = Math.min(140, Math.max(8, sub.length * 2));
+        const seg = Math.min(160, Math.max(8, sub.length * 2));
         const coreGeo = new THREE.TubeGeometry(curve, seg, 0.03, 8, false);
         const glowGeo = new THREE.TubeGeometry(curve, seg, 0.1, 8, false);
         if (brightRef.current) {
@@ -339,15 +227,14 @@ function Scene({ sampled }: { sampled: Sampled }) {
       orbGlowRef.current.scale.setScalar(s);
     }
 
-    // i-dot — lights up as the orb passes its position
+    // i-dot — lights up as the orb passes its index
     if (dotRef.current) {
-      const lit = tParam >= dotIdx - 0.5;
-      const near = Math.abs(tParam - dotIdx) < 6;
+      const lit = tParam >= SIGNATURE_DOT_INDEX - 0.5;
+      const near = Math.abs(tParam - SIGNATURE_DOT_INDEX) < 6;
       const mat = dotRef.current.material as THREE.MeshBasicMaterial;
       mat.opacity = lit ? 0.95 : near ? 0.5 : 0.15;
-      dotRef.current.position.copy(dot);
-      const sc = lit ? 0.06 : 0.045;
-      dotRef.current.scale.setScalar(sc);
+      dotRef.current.position.copy(DOT_POS);
+      dotRef.current.scale.setScalar(lit ? 0.06 : 0.045);
     }
 
     // Section nodes along the signature.
@@ -535,7 +422,7 @@ function Scene({ sampled }: { sampled: Sampled }) {
       </mesh>
 
       {/* i-dot */}
-      <mesh ref={dotRef} position={dot} scale={[0.045, 0.045, 0.045]}>
+      <mesh ref={dotRef} position={DOT_POS} scale={[0.045, 0.045, 0.045]}>
         <sphereGeometry args={[1, 16, 16]} />
         <meshBasicMaterial
           color="#ffffff"
@@ -627,6 +514,11 @@ function getBeamServerSnapshot() {
   return false;
 }
 
+// Build the Vector3 points once (module-level, stable).
+const PATH_POINTS: THREE.Vector3[] = SIGNATURE_PATH.map(
+  ([x, y]) => new THREE.Vector3(x, y, 0)
+);
+
 export function EnergyBeam() {
   useScrollTracker();
   const show = useSyncExternalStore(
@@ -634,31 +526,19 @@ export function EnergyBeam() {
     getBeamSnapshot,
     getBeamServerSnapshot
   );
-  const [sampled, setSampled] = useState<Sampled | null>(null);
-
-  useEffect(() => {
-    if (!show) return;
-    const id = requestAnimationFrame(() => {
-      try {
-        setSampled(sampleShivamPath());
-      } catch (e) {
-        console.error("[energy-beam] failed to sample signature path", e);
-      }
-    });
-    return () => cancelAnimationFrame(id);
-  }, [show]);
-
-  if (!show || !sampled) return null;
+  // `show` is false on the server (getBeamServerSnapshot) and correct on the
+  // client, so the Canvas only mounts after hydration — no extra guard needed.
+  if (!show) return null;
 
   return (
     <div className="pointer-events-none fixed inset-0 z-0" aria-hidden>
       <Canvas
-        camera={{ position: [0, 0, 11], fov: 55 }}
+        camera={{ position: [0, 0, 12.8], fov: 55 }}
         dpr={[1, 2]}
         gl={{ antialias: true, alpha: true }}
         style={{ background: "transparent" }}
       >
-        <Scene sampled={sampled} />
+        <Scene points={PATH_POINTS} />
       </Canvas>
     </div>
   );
