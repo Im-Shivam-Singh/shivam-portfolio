@@ -44,42 +44,42 @@
 }
 
 /* ============================================================
-   Premium Black & White theme — Apple-inspired.
-   Pure black canvas, white type, glassmorphism, soft gradients.
+   Premium COLORED theme — violet → fuchsia glassy gradients.
+   Deep near-black violet canvas, vivid glassmorphism, soft glow.
    ============================================================ */
 :root {
   --radius: 0.85rem;
-  --background: oklch(0 0 0);                 /* #000000 pure black */
-  --foreground: oklch(0.98 0 0);              /* #fafafa */
-  --card: oklch(0.1 0 0);                     /* glass base */
-  --card-foreground: oklch(0.98 0 0);
-  --popover: oklch(0.08 0 0);
-  --popover-foreground: oklch(0.98 0 0);
-  --primary: oklch(1 0 0);                    /* white */
-  --primary-foreground: oklch(0 0 0);         /* black */
-  --secondary: oklch(0.16 0 0);
-  --secondary-foreground: oklch(0.98 0 0);
-  --muted: oklch(0.13 0 0);
-  --muted-foreground: oklch(0.62 0 0);        /* gray */
-  --accent: oklch(0.18 0 0);
-  --accent-foreground: oklch(0.98 0 0);
-  --destructive: oklch(0.65 0.22 25);
+  --background: oklch(0.09 0.018 300);            /* deep near-black violet */
+  --foreground: oklch(0.97 0.005 300);            /* near-white */
+  --card: oklch(0.14 0.025 300);                  /* glass base, violet tint */
+  --card-foreground: oklch(0.97 0.005 300);
+  --popover: oklch(0.12 0.022 300);
+  --popover-foreground: oklch(0.97 0.005 300);
+  --primary: oklch(0.7 0.2 300);                  /* vivid violet #a855f7 */
+  --primary-foreground: oklch(0.12 0.03 300);
+  --secondary: oklch(0.2 0.03 300);
+  --secondary-foreground: oklch(0.97 0.005 300);
+  --muted: oklch(0.17 0.022 300);
+  --muted-foreground: oklch(0.68 0.02 300);       /* soft lavender gray */
+  --accent: oklch(0.72 0.22 340);                 /* fuchsia/magenta accent */
+  --accent-foreground: oklch(0.12 0.03 300);
+  --destructive: oklch(0.65 0.24 25);
   --border: oklch(1 0 0 / 10%);
   --input: oklch(1 0 0 / 14%);
-  --ring: oklch(1 0 0 / 45%);
-  --chart-1: oklch(0.95 0 0);
-  --chart-2: oklch(0.7 0 0);
-  --chart-3: oklch(0.5 0 0);
-  --chart-4: oklch(0.8 0 0);
-  --chart-5: oklch(0.6 0 0);
-  --sidebar: oklch(0.08 0 0);
-  --sidebar-foreground: oklch(0.98 0 0);
-  --sidebar-primary: oklch(1 0 0);
-  --sidebar-primary-foreground: oklch(0 0 0);
-  --sidebar-accent: oklch(0.16 0 0);
-  --sidebar-accent-foreground: oklch(0.98 0 0);
+  --ring: oklch(0.7 0.2 300);
+  --chart-1: oklch(0.7 0.2 300);
+  --chart-2: oklch(0.72 0.22 340);
+  --chart-3: oklch(0.7 0.18 200);
+  --chart-4: oklch(0.78 0.19 90);
+  --chart-5: oklch(0.65 0.25 280);
+  --sidebar: oklch(0.12 0.022 300);
+  --sidebar-foreground: oklch(0.97 0.005 300);
+  --sidebar-primary: oklch(0.7 0.2 300);
+  --sidebar-primary-foreground: oklch(0.12 0.03 300);
+  --sidebar-accent: oklch(0.18 0.03 300);
+  --sidebar-accent-foreground: oklch(0.97 0.005 300);
   --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(1 0 0 / 45%);
+  --sidebar-ring: oklch(0.7 0.2 300);
 }
 
 @layer base {
@@ -93,10 +93,11 @@
   body {
     @apply bg-background text-foreground;
     font-feature-settings: "cv11", "ss01";
-    /* Apple-like layered black with a faint top spotlight */
+    /* Layered violet canvas with violet + fuchsia top spotlight */
     background-image:
-      radial-gradient(120% 80% at 50% -10%, rgba(255, 255, 255, 0.08) 0%, transparent 55%),
-      radial-gradient(80% 60% at 50% 110%, rgba(255, 255, 255, 0.04) 0%, transparent 60%);
+      radial-gradient(120% 80% at 50% -10%, rgba(168, 85, 247, 0.16) 0%, transparent 55%),
+      radial-gradient(80% 60% at 100% 10%, rgba(232, 121, 249, 0.10) 0%, transparent 55%),
+      radial-gradient(80% 60% at 0% 90%, rgba(168, 85, 247, 0.08) 0%, transparent 60%);
     background-attachment: fixed;
   }
 }
@@ -104,42 +105,42 @@
 /* ===== Custom utilities ===== */
 @layer utilities {
   .text-gradient {
-    background: linear-gradient(135deg, #ffffff 0%, #a1a1aa 100%);
+    background: linear-gradient(135deg, #c4b5fd 0%, #f0abfc 50%, #f9a8d4 100%);
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
     color: transparent;
   }
   .text-gradient-soft {
-    background: linear-gradient(135deg, #f4f4f5 0%, #d4d4d8 100%);
+    background: linear-gradient(135deg, #ddd6fe 0%, #f5d0fe 100%);
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
     color: transparent;
   }
   .glass {
-    background: rgba(255, 255, 255, 0.05);
+    background: rgba(168, 85, 247, 0.06);
     backdrop-filter: blur(16px) saturate(160%);
     -webkit-backdrop-filter: blur(16px) saturate(160%);
-    border: 1px solid rgba(255, 255, 255, 0.09);
+    border: 1px solid rgba(232, 121, 249, 0.14);
   }
   .glass-card {
     background: rgba(255, 255, 255, 0.04);
     backdrop-filter: blur(14px) saturate(150%);
     -webkit-backdrop-filter: blur(14px) saturate(150%);
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(232, 121, 249, 0.12);
   }
-  .soft-glow {
-    box-shadow: 0 0 60px -12px rgba(255, 255, 255, 0.28);
+  .violet-glow {
+    box-shadow: 0 0 60px -10px rgba(168, 85, 247, 0.5);
   }
-  .soft-glow-sm {
-    box-shadow: 0 0 30px -8px rgba(255, 255, 255, 0.22);
+  .violet-glow-sm {
+    box-shadow: 0 0 30px -8px rgba(168, 85, 247, 0.45);
   }
   .mesh-bg {
     background-image:
-      radial-gradient(at 20% 20%, rgba(255, 255, 255, 0.06) 0px, transparent 50%),
-      radial-gradient(at 80% 0%, rgba(255, 255, 255, 0.04) 0px, transparent 50%),
-      radial-gradient(at 50% 100%, rgba(255, 255, 255, 0.04) 0px, transparent 50%);
+      radial-gradient(at 20% 20%, rgba(168, 85, 247, 0.14) 0px, transparent 50%),
+      radial-gradient(at 80% 0%, rgba(232, 121, 249, 0.12) 0px, transparent 50%),
+      radial-gradient(at 50% 100%, rgba(168, 85, 247, 0.10) 0px, transparent 50%);
   }
 }
 
@@ -172,12 +173,12 @@
 }
 
 @keyframes spotlight-left {
-  0%, 100% { transform: translate(-20%, -20%); opacity: 0.4; }
-  50% { transform: translate(10%, 20%); opacity: 0.7; }
+  0%, 100% { transform: translate(-20%, -20%); opacity: 0.45; }
+  50% { transform: translate(10%, 20%); opacity: 0.75; }
 }
 @keyframes spotlight-right {
-  0%, 100% { transform: translate(20%, 10%); opacity: 0.3; }
-  50% { transform: translate(-10%, -20%); opacity: 0.6; }
+  0%, 100% { transform: translate(20%, 10%); opacity: 0.35; }
+  50% { transform: translate(-10%, -20%); opacity: 0.65; }
 }
 .animate-spotlight-left { animation: spotlight-left 16s ease-in-out infinite; }
 .animate-spotlight-right { animation: spotlight-right 18s ease-in-out infinite; }
@@ -189,9 +190,9 @@
 .animate-bounce-down { animation: bounce-down 1.8s ease-in-out infinite; }
 
 @keyframes pulse-ring {
-  0% { box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.5); }
-  70% { box-shadow: 0 0 0 12px rgba(255, 255, 255, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(255, 255, 255, 0); }
+  0% { box-shadow: 0 0 0 0 rgba(168, 85, 247, 0.5); }
+  70% { box-shadow: 0 0 0 12px rgba(168, 85, 247, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(168, 85, 247, 0); }
 }
 .animate-pulse-ring { animation: pulse-ring 2s infinite; }
 
@@ -207,27 +208,27 @@
   100% { background-position: 200% 0; }
 }
 
-/* ===== Custom scrollbar (monochrome) ===== */
+/* ===== Custom scrollbar (violet → fuchsia) ===== */
 ::-webkit-scrollbar {
   width: 10px;
   height: 10px;
 }
 ::-webkit-scrollbar-track {
-  background: #000;
+  background: #0a0612;
 }
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(180deg, #ffffff, #6b7280);
+  background: linear-gradient(180deg, #a855f7, #e879f9);
   border-radius: 10px;
-  border: 2px solid #000;
+  border: 2px solid #0a0612;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient(180deg, #ffffff, #9ca3af);
+  background: linear-gradient(180deg, #c084fc, #f0abfc);
 }
 
-/* Selection — white on black, very Apple */
+/* Selection — violet */
 ::selection {
-  background: rgba(255, 255, 255, 0.9);
-  color: #000;
+  background: rgba(168, 85, 247, 0.4);
+  color: #ffffff;
 }
 
 /* Reduced motion */

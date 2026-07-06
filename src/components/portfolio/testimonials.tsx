@@ -56,7 +56,7 @@ export function Testimonials() {
                 “{t.quote}”
               </blockquote>
               <figcaption className="relative mt-5 flex items-center gap-3">
-                <div className="grid h-11 w-11 place-items-center rounded-full border border-primary/30 bg-gradient-to-br from-primary/30 to-cyan-500/20 text-sm font-semibold text-white">
+                <div className="grid h-11 w-11 place-items-center rounded-full border border-fuchsia-300/30 bg-gradient-to-br from-violet-500/40 to-fuchsia-500/25 text-sm font-semibold text-white">
                   {initials(t.name)}
                 </div>
                 <div>

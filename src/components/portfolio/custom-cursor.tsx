@@ -89,7 +89,7 @@ export function CustomCursor() {
           marginLeft: -size / 2,
           marginTop: -size / 2,
           background:
-            "radial-gradient(circle, rgba(255,255,255,0.5) 0%, rgba(255,255,255,0.14) 45%, transparent 70%)",
+            "radial-gradient(circle, rgba(232,121,249,0.55) 0%, rgba(168,85,247,0.2) 45%, transparent 70%)",
           mixBlendMode: "screen",
         }}
         animate={{ scale: down ? 0.8 : 1 }}
@@ -97,7 +97,7 @@ export function CustomCursor() {
       />
       {/* crisp center dot */}
       <div
-        className="absolute left-0 top-0 h-1.5 w-1.5 -translate-x-1/2 -translate-y-1/2 rounded-full bg-primary"
+        className="absolute left-0 top-0 h-1.5 w-1.5 -translate-x-1/2 -translate-y-1/2 rounded-full bg-fuchsia-300"
         style={{ opacity: hovering ? 0 : 0.9 }}
       />
     </motion.div>

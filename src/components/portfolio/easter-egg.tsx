@@ -23,7 +23,7 @@ const SEQUENCE = [
   "a",
 ];
 
-const COLORS = ["#ffffff", "#e5e7eb", "#cbd5e1", "#9ca3af", "#f3f4f6"];
+const COLORS = ["#a855f7", "#e879f9", "#f0abfc", "#c084fc", "#f9a8d4"];
 
 export function EasterEgg() {
   const [active, setActive] = useState(false);

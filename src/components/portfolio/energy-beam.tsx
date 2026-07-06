@@ -137,12 +137,14 @@ function Scene({ points }: { points: THREE.Vector3[] }) {
     const life = new Float32Array(PARTICLE_COUNT);
     const maxLife = new Float32Array(PARTICLE_COUNT);
     const base = new Float32Array(PARTICLE_COUNT * 3);
-    const white = new THREE.Color("#ffffff");
-    const silver = new THREE.Color("#cbd5e1");
+    const violet = new THREE.Color("#a855f7");
+    const fuchsia = new THREE.Color("#e879f9");
+    const pink = new THREE.Color("#f9a8d4");
     for (let i = 0; i < PARTICLE_COUNT; i++) {
       life[i] = 0;
       maxLife[i] = 1;
-      const c = Math.random() > 0.5 ? white : silver;
+      const r = Math.random();
+      const c = r > 0.66 ? violet : r > 0.33 ? fuchsia : pink;
       base[i * 3] = c.r;
       base[i * 3 + 1] = c.g;
       base[i * 3 + 2] = c.b;
@@ -232,9 +234,9 @@ function Scene({ points }: { points: THREE.Vector3[] }) {
       const lit = tParam >= SIGNATURE_DOT_INDEX - 0.5;
       const near = Math.abs(tParam - SIGNATURE_DOT_INDEX) < 6;
       const mat = dotRef.current.material as THREE.MeshBasicMaterial;
-      mat.opacity = lit ? 0.95 : near ? 0.5 : 0.15;
+      mat.opacity = lit ? 1 : near ? 0.6 : 0.28;
       dotRef.current.position.copy(DOT_POS);
-      dotRef.current.scale.setScalar(lit ? 0.06 : 0.045);
+      dotRef.current.scale.setScalar(lit ? 0.075 : 0.055);
     }
 
     // Section nodes along the signature.
@@ -379,55 +381,57 @@ function Scene({ points }: { points: THREE.Vector3[] }) {
 
   return (
     <group>
-      {/* Dim full signature (glow + core) */}
+      {/* Dim full signature (glow + core) — visible, readable trace of the
+          whole signature in soft violet so the full shape is always readable. */}
       <mesh geometry={dimGeoGlow}>
         <meshBasicMaterial
-          color="#ffffff"
+          color="#a855f7"
           transparent
-          opacity={0.035}
+          opacity={0.14}
           blending={THREE.AdditiveBlending}
           depthWrite={false}
         />
       </mesh>
       <mesh geometry={dimGeo}>
         <meshBasicMaterial
-          color="#ffffff"
+          color="#c084fc"
           transparent
-          opacity={0.1}
+          opacity={0.32}
           blending={THREE.AdditiveBlending}
           depthWrite={false}
         />
       </mesh>
 
-      {/* Bright lit portion (rebuilt as the orb advances) */}
+      {/* Bright lit portion (rebuilt as the orb advances) — vivid violet→
+          fuchsia ink, clearly readable as it "writes itself". */}
       <mesh ref={brightGlowRef}>
-        <tubeGeometry args={[new THREE.CatmullRomCurve3([points[0], points[1]]), 8, 0.1, 8, false]} />
+        <tubeGeometry args={[new THREE.CatmullRomCurve3([points[0], points[1]]), 8, 0.13, 8, false]} />
         <meshBasicMaterial
-          color="#ffffff"
+          color="#e879f9"
           transparent
-          opacity={0.06}
+          opacity={0.16}
           blending={THREE.AdditiveBlending}
           depthWrite={false}
         />
       </mesh>
       <mesh ref={brightRef}>
-        <tubeGeometry args={[new THREE.CatmullRomCurve3([points[0], points[1]]), 8, 0.03, 8, false]} />
+        <tubeGeometry args={[new THREE.CatmullRomCurve3([points[0], points[1]]), 8, 0.04, 8, false]} />
         <meshBasicMaterial
-          color="#ffffff"
+          color="#f5d0fe"
           transparent
-          opacity={0.6}
+          opacity={0.85}
           blending={THREE.AdditiveBlending}
           depthWrite={false}
         />
       </mesh>
 
       {/* i-dot */}
-      <mesh ref={dotRef} position={DOT_POS} scale={[0.045, 0.045, 0.045]}>
+      <mesh ref={dotRef} position={DOT_POS} scale={[0.055, 0.055, 0.055]}>
         <sphereGeometry args={[1, 16, 16]} />
         <meshBasicMaterial
-          color="#ffffff"
+          color="#f0abfc"
           transparent
-          opacity={0.15}
+          opacity={0.2}
           blending={THREE.AdditiveBlending}
           depthWrite={false}
         />
@@ -435,21 +439,21 @@ function Scene({ points }: { points: THREE.Vector3[] }) {
 
       {/* Orb core */}
       <mesh ref={orbRef}>
-        <sphereGeometry args={[0.075, 20, 20]} />
+        <sphereGeometry args={[0.085, 20, 20]} />
         <meshBasicMaterial
-          color="#ffffff"
+          color="#fdf4ff"
           transparent
-          opacity={0.95}
+          opacity={1}
           blending={THREE.AdditiveBlending}
           depthWrite={false}
         />
       </mesh>
-      <sprite ref={orbGlowRef} scale={[0.6, 0.6, 0.6]}>
+      <sprite ref={orbGlowRef} scale={[0.8, 0.8, 0.8]}>
         <spriteMaterial
           map={circleTex}
-          color="#ffffff"
+          color="#e879f9"
           transparent
-          opacity={0.7}
+          opacity={0.85}
           blending={THREE.AdditiveBlending}
           depthWrite={false}
         />
@@ -465,9 +469,9 @@ function Scene({ points }: { points: THREE.Vector3[] }) {
         >
           <torusGeometry args={[0.13, 0.02, 12, 32]} />
           <meshBasicMaterial
-            color="#ffffff"
+            color="#e879f9"
             transparent
-            opacity={0.2}
+            opacity={0.25}
             blending={THREE.AdditiveBlending}
             depthWrite={false}
           />
@@ -478,7 +482,7 @@ function Scene({ points }: { points: THREE.Vector3[] }) {
       <mesh ref={pulseRef} scale={[0.01, 0.01, 0.01]}>
         <torusGeometry args={[0.2, 0.015, 12, 40]} />
         <meshBasicMaterial
-          color="#ffffff"
+          color="#f0abfc"
           transparent
           opacity={0}
           blending={THREE.AdditiveBlending}
