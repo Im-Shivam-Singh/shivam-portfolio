@@ -18,6 +18,7 @@ import {
   educations,
 } from "@/lib/portfolio-data";
 import { SectionHeading } from "@/components/portfolio/section-heading";
+import { ContributionGraph } from "@/components/portfolio/contribution-graph";
 
 function useCountUp(target: number, run: boolean, duration = 1400) {
   const [value, setValue] = useState(0);
@@ -155,6 +156,17 @@ export function About() {
                 );
               })}
             </div>
+
+            {/* GitHub-style contribution graph */}
+            <motion.div
+              initial={{ y: 20, opacity: 0 }}
+              whileInView={{ y: 0, opacity: 1 }}
+              viewport={{ once: true, margin: "-40px" }}
+              transition={{ duration: 0.5 }}
+              className="mt-8"
+            >
+              <ContributionGraph />
+            </motion.div>
           </div>
 
           {/* RIGHT: experience + education */}

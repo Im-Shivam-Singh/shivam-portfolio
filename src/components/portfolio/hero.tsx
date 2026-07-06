@@ -11,10 +11,12 @@ import {
   MapPin,
   Briefcase,
   Sparkles,
-  Terminal,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { profile, techStack } from "@/lib/portfolio-data";
+import { profile } from "@/lib/portfolio-data";
+import { GlitchText } from "@/components/portfolio/glitch-text";
+import { MatrixRain } from "@/components/portfolio/matrix-rain";
+import { InteractiveTerminal } from "@/components/portfolio/interactive-terminal";
 
 function useTypewriter(
   words: string[],
@@ -56,174 +58,19 @@ function useTypewriter(
   return words[index].slice(0, count);
 }
 
-/** Animated terminal that types `whoami` + a JSON profile + `./connect`. */
-function HeroTerminal() {
-  const [step, setStep] = useState(0);
-  // step 0: type `whoami`
-  // step 1: show output
-  // step 2: type `cat profile.json`
-  // step 3: show json (typed)
-  // step 4: type `./connect`
-
-  const cmd1 = "whoami";
-  const cmd2 = "cat profile.json";
-  const cmd3 = "./connect";
-  const jsonLines = [
-    '{',
-    '  "name": "Shivam Singh",',
-    '  "role": "Full-Stack Developer",',
-    '  "company": "Tata Communications",',
-    '  "location": "India",',
-    '  "experience": "5+ years",',
-    '  "status": "available",',
-    '  "stack": ["React","Node","AWS","Python"]',
-    '}',
-  ];
-
-  const [typed1, setTyped1] = useState("");
-  const [typed2, setTyped2] = useState("");
-  const [typed3, setTyped3] = useState("");
-  const [jsonShown, setJsonShown] = useState(0);
-
-  // type cmd1
-  useEffect(() => {
-    if (step !== 0) return;
-    if (typed1.length >= cmd1.length) {
-      const t = setTimeout(() => setStep(1), 350);
-      return () => clearTimeout(t);
-    }
-    const t = setTimeout(() => setTyped1(cmd1.slice(0, typed1.length + 1)), 70);
-    return () => clearTimeout(t);
-  }, [step, typed1]);
-
-  // after output, type cmd2
-  useEffect(() => {
-    if (step !== 1) return;
-    if (typed2.length >= cmd2.length) {
-      const t = setTimeout(() => setStep(2), 450);
-      return () => clearTimeout(t);
-    }
-    const t = setTimeout(() => setTyped2(cmd2.slice(0, typed2.length + 1)), 60);
-    return () => clearTimeout(t);
-  }, [step, typed2]);
-
-  // reveal json lines
-  useEffect(() => {
-    if (step !== 2) return;
-    if (jsonShown >= jsonLines.length) {
-      const t = setTimeout(() => setStep(3), 500);
-      return () => clearTimeout(t);
-    }
-    const t = setTimeout(() => setJsonShown((n) => n + 1), 110);
-    return () => clearTimeout(t);
-  }, [step, jsonShown]);
-
-  // type cmd3
-  useEffect(() => {
-    if (step !== 3) return;
-    if (typed3.length >= cmd3.length) return;
-    const t = setTimeout(() => setTyped3(cmd3.slice(0, typed3.length + 1)), 80);
-    return () => clearTimeout(t);
-  }, [step, typed3]);
-
-  return (
-    <motion.div
-      initial={{ opacity: 0, y: 24, rotateX: 8 }}
-      animate={{ opacity: 1, y: 0, rotateX: 0 }}
-      transition={{ delay: 0.5, duration: 0.6, ease: "easeOut" }}
-      className="relative w-full max-w-md"
-      style={{ perspective: 1000 }}
-    >
-      {/* glow behind */}
-      <div className="absolute -inset-4 rounded-2xl bg-fuchsia-500/15 blur-2xl" />
-
-      <div className="relative overflow-hidden rounded-xl border border-fuchsia-300/15 bg-[#0c0817]/90 shadow-2xl backdrop-blur-md">
-        {/* title bar */}
-        <div className="flex items-center gap-2 border-b border-white/8 bg-white/[0.03] px-4 py-2.5">
-          <span className="h-3 w-3 rounded-full bg-red-500/80" />
-          <span className="h-3 w-3 rounded-full bg-amber-500/80" />
-          <span className="h-3 w-3 rounded-full bg-emerald-500/80" />
-          <span className="ml-2 flex items-center gap-1.5 font-mono text-xs text-muted-foreground">
-            <Terminal className="h-3 w-3" />
-            shivam@portfolio:~
-          </span>
-        </div>
-
-        {/* terminal body */}
-        <div className="min-h-[290px] p-4 font-mono text-[12.5px] leading-relaxed sm:text-[13px]">
-          {/* cmd1 */}
-          <div className="flex gap-2">
-            <span className="text-fuchsia-400">$</span>
-            <span className="text-foreground/90">{typed1}</span>
-            {step === 0 && (
-              <span className="inline-block h-3.5 w-2 animate-pulse bg-fuchsia-400 align-middle" />
-            )}
-          </div>
-          {/* cmd1 output */}
-          {step >= 1 && (
-            <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              className="mb-3 text-violet-300"
-            >
-              shivam-singh
-            </motion.div>
-          )}
-          {/* cmd2 */}
-          {step >= 1 && (
-            <div className="flex gap-2">
-              <span className="text-fuchsia-400">$</span>
-              <span className="text-foreground/90">{typed2}</span>
-              {step === 1 && (
-                <span className="inline-block h-3.5 w-2 animate-pulse bg-fuchsia-400 align-middle" />
-              )}
-            </div>
-          )}
-          {/* json output */}
-          {step >= 2 &&
-            jsonLines.slice(0, jsonShown).map((line, i) => (
-              <motion.div
-                key={i}
-                initial={{ opacity: 0 }}
-                animate={{ opacity: 1 }}
-                className="whitespace-pre text-emerald-300/90"
-              >
-                {line}
-              </motion.div>
-            ))}
-          {/* cmd3 */}
-          {step >= 3 && (
-            <div className="mt-3 flex gap-2">
-              <span className="text-fuchsia-400">$</span>
-              <span className="text-foreground/90">{typed3}</span>
-              <span className="inline-block h-3.5 w-2 animate-pulse bg-fuchsia-400 align-middle" />
-            </div>
-          )}
-          {step >= 3 && typed3.length >= cmd3.length && (
-            <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ delay: 0.3 }}
-              className="mt-1 text-emerald-400"
-            >
-              ✓ connection established — ready to build
-            </motion.div>
-          )}
-        </div>
-      </div>
-    </motion.div>
-  );
-}
-
 export function Hero() {
   const typed = useTypewriter(profile.roles);
 
   return (
     <section
       id="home"
-      className="relative flex min-h-screen items-center justify-center px-4 pt-28 pb-16"
+      className="relative flex min-h-screen items-center justify-center overflow-hidden px-4 pt-28 pb-16"
     >
-      <div className="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-2 lg:gap-10">
+      {/* Matrix rain backdrop (subtle) */}
+      <MatrixRain opacity={0.16} />
+      <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[#0a0612]" />
+
+      <div className="relative mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-2 lg:gap-10">
         {/* LEFT: identity */}
         <div className="flex flex-col items-center text-center lg:items-start lg:text-left">
           {/* Status badges */}
@@ -267,7 +114,7 @@ export function Hero() {
             transition={{ delay: 0.22, duration: 0.5 }}
             className="text-4xl font-bold tracking-tight text-white sm:text-6xl md:text-7xl"
           >
-            {profile.name}
+            <GlitchText>{profile.name}</GlitchText>
           </motion.h1>
 
           {/* Rotating role */}
@@ -362,9 +209,9 @@ export function Hero() {
           </motion.div>
         </div>
 
-        {/* RIGHT: terminal */}
-        <div className="flex justify-center lg:justify-end">
-          <HeroTerminal />
+        {/* RIGHT: interactive terminal */}
+        <div className="relative flex justify-center lg:justify-end">
+          <InteractiveTerminal />
         </div>
       </div>
 
