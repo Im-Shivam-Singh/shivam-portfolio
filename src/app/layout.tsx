@@ -5,14 +5,12 @@ import { Toaster } from "@/components/ui/toaster";
 import { Toaster as SonnerToaster } from "@/components/ui/sonner";
 import { SpotlightBg } from "@/components/portfolio/spotlight-bg";
 import { CustomCursor } from "@/components/portfolio/custom-cursor";
-import { ScrollProgress } from "@/components/portfolio/scroll-progress";
 import {
   CommandPalette,
   CommandHint,
 } from "@/components/portfolio/command-palette";
 import { EasterEgg } from "@/components/portfolio/easter-egg";
 import { ProjectModal } from "@/components/portfolio/project-modal";
-import { SignatureLoader } from "@/components/portfolio/signature-loader";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -67,9 +65,7 @@ export default function RootLayout({
       >
         <SpotlightBg />
         <CustomCursor />
-        <ScrollProgress />
         <CommandHint />
-        <SignatureLoader />
         {children}
         <ProjectModal />
         <CommandPalette />
