@@ -4,7 +4,6 @@ import "./globals.css";
 import { Toaster } from "@/components/ui/toaster";
 import { Toaster as SonnerToaster } from "@/components/ui/sonner";
 import { SpotlightBg } from "@/components/portfolio/spotlight-bg";
-import { EnergyBeam } from "@/components/portfolio/energy-beam";
 import { CustomCursor } from "@/components/portfolio/custom-cursor";
 import { ScrollProgress } from "@/components/portfolio/scroll-progress";
 import {
@@ -13,7 +12,7 @@ import {
 } from "@/components/portfolio/command-palette";
 import { EasterEgg } from "@/components/portfolio/easter-egg";
 import { ProjectModal } from "@/components/portfolio/project-modal";
-import { BootPreloader } from "@/components/portfolio/boot-preloader";
+import { SignatureLoader } from "@/components/portfolio/signature-loader";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -67,11 +66,10 @@ export default function RootLayout({
         className={`${inter.variable} ${geistMono.variable} min-h-screen bg-background font-sans text-foreground antialiased`}
       >
         <SpotlightBg />
-        <EnergyBeam />
         <CustomCursor />
         <ScrollProgress />
         <CommandHint />
-        <BootPreloader />
+        <SignatureLoader />
         {children}
         <ProjectModal />
         <CommandPalette />
