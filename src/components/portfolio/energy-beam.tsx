@@ -537,7 +537,7 @@ export function EnergyBeam() {
   return (
     <div className="pointer-events-none fixed inset-0 z-0" aria-hidden>
       <Canvas
-        camera={{ position: [0, 0, 12.8], fov: 55 }}
+        camera={{ position: [0, 0, 11], fov: 50 }}
         dpr={[1, 2]}
         gl={{ antialias: true, alpha: true }}
         style={{ background: "transparent" }}

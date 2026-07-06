@@ -226,25 +226,6 @@ export function Hero() {
       <div className="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-2 lg:gap-10">
         {/* LEFT: identity */}
         <div className="flex flex-col items-center text-center lg:items-start lg:text-left">
-          {/* Avatar */}
-          <motion.div
-            initial={{ scale: 0.8, opacity: 0 }}
-            animate={{ scale: 1, opacity: 1 }}
-            transition={{ duration: 0.6, ease: "easeOut" }}
-            className="relative mb-6"
-          >
-            <div className="absolute -inset-3 rounded-full bg-fuchsia-500/25 blur-2xl" />
-            <div className="animate-float relative grid h-28 w-28 place-items-center rounded-full border border-fuchsia-300/20 bg-gradient-to-br from-violet-500/30 via-card to-fuchsia-500/20 violet-glow sm:h-32 sm:w-32">
-              <span className="bg-gradient-to-br from-fuchsia-200 to-violet-300 bg-clip-text font-mono text-4xl font-bold text-transparent sm:text-5xl">
-                SS
-              </span>
-              <span className="absolute bottom-2.5 right-2.5 flex h-4 w-4">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-fuchsia-400 opacity-75" />
-                <span className="relative inline-flex h-4 w-4 rounded-full border-2 border-[#0a0612] bg-fuchsia-400" />
-              </span>
-            </div>
-          </motion.div>
-
           {/* Status badges */}
           <motion.div
             initial={{ y: 12, opacity: 0 }}
