@@ -13,6 +13,7 @@ import {
 } from "@/components/portfolio/command-palette";
 import { EasterEgg } from "@/components/portfolio/easter-egg";
 import { ProjectModal } from "@/components/portfolio/project-modal";
+import { BootPreloader } from "@/components/portfolio/boot-preloader";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -70,6 +71,7 @@ export default function RootLayout({
         <CustomCursor />
         <ScrollProgress />
         <CommandHint />
+        <BootPreloader />
         {children}
         <ProjectModal />
         <CommandPalette />
