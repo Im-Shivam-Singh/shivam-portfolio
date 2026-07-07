@@ -60,8 +60,8 @@ export function Footer() {
         <div className="mt-8 flex flex-col items-center justify-between gap-4 border-t border-white/5 pt-6 text-center sm:flex-row sm:text-left">
           <p className="text-xs text-muted-foreground">
             &copy; {year} {profile.name}. Crafted with{" "}
-            <span className="text-fuchsia-300">Next.js</span> &amp;{" "}
-            <span className="text-violet-300">passion</span>.
+            <span className="text-sky-300">Next.js</span> &amp;{" "}
+            <span className="text-sky-300">passion</span>.
           </p>
           <a
             href="#home"

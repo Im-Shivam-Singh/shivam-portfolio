@@ -68,7 +68,7 @@ export function Hero() {
     >
       {/* Matrix rain backdrop (subtle) */}
       <MatrixRain opacity={0.16} />
-      <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[#0a0612]" />
+      <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[#060912]" />
 
       <div className="relative mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-2 lg:gap-10">
         {/* LEFT: identity */}
@@ -80,10 +80,10 @@ export function Hero() {
             transition={{ delay: 0.1, duration: 0.5 }}
             className="mb-4 flex flex-wrap items-center justify-center gap-2 lg:justify-start"
           >
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-fuchsia-400/40 bg-fuchsia-500/15 px-3 py-1 text-xs font-medium text-fuchsia-200">
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-sky-400/40 bg-sky-500/15 px-3 py-1 text-xs font-medium text-sky-200">
               <span className="relative flex h-2 w-2">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-fuchsia-400 opacity-75" />
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-fuchsia-400" />
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-sky-400 opacity-75" />
+                <span className="relative inline-flex h-2 w-2 rounded-full bg-sky-400" />
               </span>
               {profile.availability}
             </span>
@@ -200,7 +200,7 @@ export function Hero() {
               ))}
             </div>
             <div className="hidden items-center gap-2 text-xs text-muted-foreground lg:flex">
-              <Sparkles className="h-3.5 w-3.5 text-fuchsia-300" />
+              <Sparkles className="h-3.5 w-3.5 text-sky-300" />
               <span>Also try</span>
               <kbd className="rounded border border-white/15 bg-white/5 px-1.5 py-0.5 font-mono text-[10px]">
                 ⌘K

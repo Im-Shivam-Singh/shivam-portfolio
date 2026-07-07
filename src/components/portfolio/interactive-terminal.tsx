@@ -152,9 +152,9 @@ export function InteractiveTerminal() {
       transition={{ delay: 0.4, duration: 0.6, ease: "easeOut" }}
       className="relative w-full max-w-md"
     >
-      <div className="absolute -inset-4 rounded-2xl bg-fuchsia-500/15 blur-2xl" />
+      <div className="absolute -inset-4 rounded-2xl bg-sky-500/15 blur-2xl" />
       <div
-        className="relative overflow-hidden rounded-xl border border-fuchsia-300/15 bg-[#0c0817]/90 shadow-2xl backdrop-blur-md"
+        className="relative overflow-hidden rounded-xl border border-sky-300/15 bg-[#0a121e]/90 shadow-2xl backdrop-blur-md"
         onClick={() => inputRef.current?.focus()}
       >
         {/* title bar */}
@@ -177,11 +177,11 @@ export function InteractiveTerminal() {
             <div key={i} className="whitespace-pre-wrap break-words">
               {l.type === "in" ? (
                 <span>
-                  <span className="text-fuchsia-400">{PROMPT}</span>{" "}
+                  <span className="text-sky-400">{PROMPT}</span>{" "}
                   <span className="text-foreground/90">{l.text}</span>
                 </span>
               ) : l.type === "sys" ? (
-                <span className="text-violet-300/80">{l.text}</span>
+                <span className="text-sky-300/80">{l.text}</span>
               ) : (
                 <span className="text-foreground/75">{l.text}</span>
               )}
@@ -190,7 +190,7 @@ export function InteractiveTerminal() {
 
           {/* live input line */}
           <div className="flex items-center">
-            <span className="text-fuchsia-400">{PROMPT}</span>
+            <span className="text-sky-400">{PROMPT}</span>
             <input
               ref={inputRef}
               value={input}
@@ -201,15 +201,15 @@ export function InteractiveTerminal() {
               autoCapitalize="off"
               autoComplete="off"
               aria-label="Terminal input"
-              className="ml-2 flex-1 bg-transparent font-mono text-foreground/90 caret-fuchsia-400 outline-none"
+              className="ml-2 flex-1 bg-transparent font-mono text-foreground/90 caret-sky-400 outline-none"
             />
           </div>
         </div>
       </div>
       <p className="mt-2 text-center font-mono text-[10px] text-muted-foreground/60">
-        try: <span className="text-fuchsia-300">help</span> ·{" "}
-        <span className="text-fuchsia-300">whoami</span> ·{" "}
-        <span className="text-fuchsia-300">skills</span> · ↑↓ history
+        try: <span className="text-sky-300">help</span> ·{" "}
+        <span className="text-sky-300">whoami</span> ·{" "}
+        <span className="text-sky-300">skills</span> · ↑↓ history
       </p>
     </motion.div>
   );

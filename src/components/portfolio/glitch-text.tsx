@@ -41,7 +41,7 @@ export function GlitchText({
         <>
           <span
             aria-hidden
-            className="absolute inset-0 z-20 text-fuchsia-400 mix-blend-screen"
+            className="absolute inset-0 z-20 text-sky-400 mix-blend-screen"
             style={{
               clipPath:
                 "polygon(0 0, 100% 0, 100% 33%, 0 33%)",
@@ -53,7 +53,7 @@ export function GlitchText({
           </span>
           <span
             aria-hidden
-            className="absolute inset-0 z-20 text-violet-400 mix-blend-screen"
+            className="absolute inset-0 z-20 text-sky-400 mix-blend-screen"
             style={{
               clipPath: "polygon(0 66%, 100% 66%, 100% 100%, 0 100%)",
               transform: "translate(2px, 1px)",

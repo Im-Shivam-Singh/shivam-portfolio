@@ -186,12 +186,12 @@ export function About() {
                 {experiences.map((exp) => (
                   <div key={exp.role} className="relative">
                     <span
-                      className={`absolute -left-[31px] top-1.5 h-3 w-3 rounded-full border-2 border-[#0a0612] ${
-                        exp.current ? "bg-fuchsia-400" : "bg-muted-foreground"
+                      className={`absolute -left-[31px] top-1.5 h-3 w-3 rounded-full border-2 border-[#060912] ${
+                        exp.current ? "bg-sky-400" : "bg-muted-foreground"
                       }`}
                     />
                     {exp.current && (
-                      <span className="absolute -left-[37px] top-0.5 h-5 w-5 animate-ping rounded-full bg-fuchsia-400/30" />
+                      <span className="absolute -left-[37px] top-0.5 h-5 w-5 animate-ping rounded-full bg-sky-400/30" />
                     )}
                     <div className="flex flex-wrap items-baseline justify-between gap-2">
                       <h4 className="font-semibold text-white">{exp.role}</h4>
@@ -224,7 +224,7 @@ export function About() {
               <div className="relative space-y-6 border-l border-white/10 pl-6">
                 {educations.map((edu) => (
                   <div key={edu.degree} className="relative">
-                    <span className="absolute -left-[31px] top-1.5 h-3 w-3 rounded-full border-2 border-[#0a0612] bg-fuchsia-400" />
+                    <span className="absolute -left-[31px] top-1.5 h-3 w-3 rounded-full border-2 border-[#060912] bg-sky-400" />
                     <div className="flex flex-wrap items-baseline justify-between gap-2">
                       <h4 className="font-semibold text-white">{edu.degree}</h4>
                       <span className="text-xs text-muted-foreground">

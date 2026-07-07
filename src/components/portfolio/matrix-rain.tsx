@@ -75,9 +75,9 @@ export function MatrixRain({
         const y = drops[i] * fontSize;
         // leading glyph is bright white-violet; trail is violet/fuchsia
         if (Math.random() > 0.975) {
-          ctx.fillStyle = "#f5d0fe";
+          ctx.fillStyle = "#e0f2fe";
         } else if (Math.random() > 0.9) {
-          ctx.fillStyle = "#e879f9";
+          ctx.fillStyle = "#7dd3fc";
         } else {
           ctx.fillStyle = "#7e22ce";
         }

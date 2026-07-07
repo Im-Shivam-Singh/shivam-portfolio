@@ -25,10 +25,10 @@ const DAYS = 7;
 // 5 levels: 0 (empty) → 4 (most active). Violet→fuchsia scale.
 const LEVEL_COLOR = [
   "bg-white/[0.04]",
-  "bg-violet-500/30",
-  "bg-violet-500/55",
-  "bg-fuchsia-500/70",
-  "bg-fuchsia-400",
+  "bg-sky-500/30",
+  "bg-sky-500/55",
+  "bg-sky-500/70",
+  "bg-sky-400",
 ];
 
 export function ContributionGraph() {
@@ -62,7 +62,7 @@ export function ContributionGraph() {
     <div className="rounded-2xl border border-white/8 bg-card/50 p-5 backdrop-blur-sm">
       <div className="mb-4 flex items-center justify-between">
         <h3 className="flex items-center gap-2 text-sm font-semibold text-white">
-          <span className="text-fuchsia-300">⬢</span> Contribution activity
+          <span className="text-sky-300">⬢</span> Contribution activity
         </h3>
         <span className="font-mono text-xs text-muted-foreground">
           {commits.toLocaleString()} contributions in the last year

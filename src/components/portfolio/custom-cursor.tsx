@@ -97,7 +97,7 @@ export function CustomCursor() {
       />
       {/* crisp center dot */}
       <div
-        className="absolute left-0 top-0 h-1.5 w-1.5 -translate-x-1/2 -translate-y-1/2 rounded-full bg-fuchsia-300"
+        className="absolute left-0 top-0 h-1.5 w-1.5 -translate-x-1/2 -translate-y-1/2 rounded-full bg-sky-300"
         style={{ opacity: hovering ? 0 : 0.9 }}
       />
     </motion.div>

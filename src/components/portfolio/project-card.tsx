@@ -85,7 +85,7 @@ export function ProjectCard({ project }: { project: Project }) {
           className="pointer-events-none absolute inset-0 z-10 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
           style={{
             background:
-              "radial-gradient(220px circle at var(--mx) var(--my), rgba(232,121,249,0.18), transparent 60%)",
+              "radial-gradient(220px circle at var(--mx) var(--my), rgba(125,211,252,0.18), transparent 60%)",
           }}
         />
 
@@ -168,7 +168,7 @@ export function ProjectCard({ project }: { project: Project }) {
         </div>
 
         {/* glow border on hover */}
-        <div className="pointer-events-none absolute inset-0 rounded-2xl opacity-0 transition-opacity duration-300 group-hover:opacity-100 [box-shadow:inset_0_0_0_1px_rgba(232,121,249,0.4),0_12px_40px_-12px_rgba(168,85,247,0.4)]" />
+        <div className="pointer-events-none absolute inset-0 rounded-2xl opacity-0 transition-opacity duration-300 group-hover:opacity-100 [box-shadow:inset_0_0_0_1px_rgba(125,211,252,0.4),0_12px_40px_-12px_rgba(56,189,248,0.4)]" />
       </motion.article>
     </motion.div>
   );
