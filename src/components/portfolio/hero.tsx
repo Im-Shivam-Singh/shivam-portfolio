@@ -16,6 +16,7 @@ import { Button } from "@/components/ui/button";
 import { profile } from "@/lib/portfolio-data";
 import { GlitchText } from "@/components/portfolio/glitch-text";
 import { MatrixRain } from "@/components/portfolio/matrix-rain";
+import { NeuralNetwork } from "@/components/portfolio/neural-network";
 import { InteractiveTerminal } from "@/components/portfolio/interactive-terminal";
 
 function useTypewriter(
@@ -67,7 +68,9 @@ export function Hero() {
       className="relative flex min-h-screen items-center justify-center overflow-hidden px-4 pt-28 pb-16"
     >
       {/* Matrix rain backdrop (subtle) */}
-      <MatrixRain opacity={0.16} />
+      <MatrixRain opacity={0.14} />
+      {/* AI neural network layer (nodes + synaptic data pulses) */}
+      <NeuralNetwork opacity={0.7} />
       <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[#060912]" />
 
       <div className="relative mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-2 lg:gap-10">
