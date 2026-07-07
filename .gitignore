@@ -57,3 +57,6 @@ server.log
 /upload/
 # scratch screenshots created during development
 /*.png
+
+# zscripts (local dev tooling)
+/.zscripts/
